@@ -1,27 +1,27 @@
 {
-  "run_id": "20261130T200349Z",
-  "started_at": "2026-11-30T20:03:49.271672+00:00",
-  "duration_s": 122.0,
+  "run_id": "20261130T234802Z",
+  "started_at": "2026-11-30T23:48:02.268347+00:00",
+  "duration_s": 60.96,
   "sources": [
     {
       "name": "simplify-newgrad",
       "ok": true,
-      "fetched": 1717,
-      "raw_fetched": 2226,
-      "new": 4,
+      "fetched": 1715,
+      "raw_fetched": 2229,
+      "new": 3,
       "errors": [],
-      "latency_ms": 153,
+      "latency_ms": 202,
       "not_modified": false,
-      "filtered_out": 509,
-      "baselined": 320,
+      "filtered_out": 514,
+      "baselined": 318,
       "term_unknown_rate": 0.0,
       "responding": null,
       "units": null,
-      "dated": 1717,
-      "midnight": 424,
-      "midnight_share": 0.247,
+      "dated": 1715,
+      "midnight": 421,
+      "midnight_share": 0.245,
       "warnings": [
-        "18202 records, 15107 inactive, 869 off-category, 2226 kept"
+        "18213 records, 15122 inactive, 862 off-category, 2229 kept"
       ]
     },
     {
@@ -31,7 +31,7 @@
       "raw_fetched": 0,
       "new": 0,
       "errors": [],
-      "latency_ms": 22,
+      "latency_ms": 32,
       "not_modified": true,
       "filtered_out": 0,
       "baselined": 0,
@@ -50,7 +50,7 @@
       "raw_fetched": 0,
       "new": 0,
       "errors": [],
-      "latency_ms": 16,
+      "latency_ms": 111,
       "not_modified": true,
       "filtered_out": 0,
       "baselined": 0,
@@ -65,36 +65,36 @@
     {
       "name": "ats",
       "ok": true,
-      "fetched": 739,
-      "raw_fetched": 17673,
-      "new": 4,
+      "fetched": 694,
+      "raw_fetched": 17539,
+      "new": 3,
       "errors": [],
-      "latency_ms": 39603,
+      "latency_ms": 16545,
       "not_modified": false,
-      "filtered_out": 16934,
-      "baselined": 126,
-      "term_unknown_rate": 0.509,
-      "responding": 69,
+      "filtered_out": 16845,
+      "baselined": 80,
+      "term_unknown_rate": 0.51,
+      "responding": 68,
       "units": 71,
-      "dated": 739,
+      "dated": 694,
       "midnight": 0,
       "midnight_share": 0.0,
       "warnings": [
-        "2 board(s) returned 404/403 - token likely wrong or the company moved ATS: Amplitude (greenhouse:amplitude), Plaid (lever:plaid)"
+        "3 board(s) returned 404/403 - token likely wrong or the company moved ATS: Amplitude (greenhouse:amplitude), Cursor (ashby:cursor), Plaid (lever:plaid)"
       ]
     }
   ],
-  "deduped_out": 2002,
+  "deduped_out": 2005,
   "tiers": {
     "1": 0,
-    "2": 1,
-    "3": 7
+    "2": 0,
+    "3": 6
   },
   "notifications": {
     "sent": 0,
     "suppressed_rate_cap": 0,
     "suppressed_quiet_hours": 0,
-    "suppressed_backpressure": 1
+    "suppressed_backpressure": 0
   },
   "backlog_unapplied": 128,
   "warnings": [
@@ -102,15 +102,15 @@
   ],
   "dry_run": false,
   "baseline_size": 2274,
-  "excluded_recorded": 17443,
-  "suppressed_by_baseline": 446,
+  "excluded_recorded": 17359,
+  "suppressed_by_baseline": 398,
   "expired": 0,
-  "retired": 2,
+  "retired": 0,
   "healthcheck_ok": true,
   "links": {
     "blocked": 818,
     "dead": 35,
-    "ok": 8793,
+    "ok": 8799,
     "unchecked": 1423,
     "unreachable": 92,
     "redirected_to_index": 20
@@ -119,13 +119,13 @@
     "ats": {
       "blocked": 9,
       "dead": 6,
-      "ok": 958,
+      "ok": 961,
       "unchecked": 117,
       "unreachable": 18
     },
     "simplify-newgrad": {
       "blocked": 223,
-      "ok": 2865,
+      "ok": 2868,
       "redirected_to_index": 7,
       "unchecked": 392,
       "unreachable": 36
@@ -147,20 +147,20 @@
       "unreachable": 19
     }
   },
-  "url_upgrades": 212,
+  "url_upgrades": 208,
   "scorer": {
     "calls": 0,
     "cached": 0,
     "fallbacks": 0,
-    "heuristic_only": 8,
+    "heuristic_only": 6,
     "latency_ms_total": 0,
     "latency_ms_mean": 0,
     "errors": []
   },
   "sheets": {},
   "audit": {
-    "exclusions": 16683,
-    "suppressions": 393,
+    "exclusions": 16578,
+    "suppressions": 346,
     "collapse_flags": 5
   },
   "export_changed": true,
