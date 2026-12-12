@@ -1,27 +1,27 @@
 {
-  "run_id": "20261212T175837Z",
-  "started_at": "2026-12-12T17:58:37.319843+00:00",
-  "duration_s": 57.14,
+  "run_id": "20261212T224858Z",
+  "started_at": "2026-12-12T22:48:58.894965+00:00",
+  "duration_s": 68.65,
   "sources": [
     {
       "name": "simplify-newgrad",
       "ok": true,
-      "fetched": 1693,
-      "raw_fetched": 2176,
+      "fetched": 1692,
+      "raw_fetched": 2175,
       "new": 0,
       "errors": [],
-      "latency_ms": 209,
+      "latency_ms": 165,
       "not_modified": false,
       "filtered_out": 483,
       "baselined": 278,
       "term_unknown_rate": 0.0,
       "responding": null,
       "units": null,
-      "dated": 1693,
-      "midnight": 449,
+      "dated": 1692,
+      "midnight": 448,
       "midnight_share": 0.265,
       "warnings": [
-        "18017 records, 14961 inactive, 880 off-category, 2176 kept"
+        "17965 records, 14910 inactive, 880 off-category, 2175 kept"
       ]
     },
     {
@@ -31,7 +31,7 @@
       "raw_fetched": 0,
       "new": 0,
       "errors": [],
-      "latency_ms": 36,
+      "latency_ms": 16,
       "not_modified": true,
       "filtered_out": 0,
       "baselined": 0,
@@ -50,7 +50,7 @@
       "raw_fetched": 0,
       "new": 0,
       "errors": [],
-      "latency_ms": 108,
+      "latency_ms": 14,
       "not_modified": true,
       "filtered_out": 0,
       "baselined": 0,
@@ -66,12 +66,12 @@
       "name": "ats",
       "ok": true,
       "fetched": 514,
-      "raw_fetched": 15237,
+      "raw_fetched": 15226,
       "new": 0,
       "errors": [],
-      "latency_ms": 14291,
+      "latency_ms": 15886,
       "not_modified": false,
-      "filtered_out": 14723,
+      "filtered_out": 14712,
       "baselined": 60,
       "term_unknown_rate": 0.42,
       "responding": 67,
@@ -84,7 +84,7 @@
       ]
     }
   ],
-  "deduped_out": 1869,
+  "deduped_out": 1868,
   "tiers": {
     "1": 0,
     "2": 0,
@@ -102,7 +102,7 @@
   ],
   "dry_run": false,
   "baseline_size": 2258,
-  "excluded_recorded": 15206,
+  "excluded_recorded": 15195,
   "suppressed_by_baseline": 338,
   "expired": 0,
   "retired": 0,
@@ -160,7 +160,7 @@
   },
   "sheets": {},
   "audit": {
-    "exclusions": 14471,
+    "exclusions": 14460,
     "suppressions": 297,
     "collapse_flags": 5
   },
