@@ -1,7 +1,7 @@
 {
-  "run_id": "20261212T224858Z",
-  "started_at": "2026-12-12T22:48:58.894965+00:00",
-  "duration_s": 68.65,
+  "run_id": "20261213T023823Z",
+  "started_at": "2026-12-13T02:38:23.303457+00:00",
+  "duration_s": 48.38,
   "sources": [
     {
       "name": "simplify-newgrad",
@@ -10,7 +10,7 @@
       "raw_fetched": 2175,
       "new": 0,
       "errors": [],
-      "latency_ms": 165,
+      "latency_ms": 118,
       "not_modified": false,
       "filtered_out": 483,
       "baselined": 278,
@@ -21,7 +21,7 @@
       "midnight": 448,
       "midnight_share": 0.265,
       "warnings": [
-        "17965 records, 14910 inactive, 880 off-category, 2175 kept"
+        "17961 records, 14906 inactive, 880 off-category, 2175 kept"
       ]
     },
     {
@@ -31,7 +31,7 @@
       "raw_fetched": 0,
       "new": 0,
       "errors": [],
-      "latency_ms": 16,
+      "latency_ms": 9,
       "not_modified": true,
       "filtered_out": 0,
       "baselined": 0,
@@ -50,7 +50,7 @@
       "raw_fetched": 0,
       "new": 0,
       "errors": [],
-      "latency_ms": 14,
+      "latency_ms": 13,
       "not_modified": true,
       "filtered_out": 0,
       "baselined": 0,
@@ -65,18 +65,18 @@
     {
       "name": "ats",
       "ok": true,
-      "fetched": 514,
-      "raw_fetched": 15226,
+      "fetched": 523,
+      "raw_fetched": 16127,
       "new": 0,
       "errors": [],
-      "latency_ms": 15886,
+      "latency_ms": 13732,
       "not_modified": false,
-      "filtered_out": 14712,
+      "filtered_out": 15604,
       "baselined": 60,
-      "term_unknown_rate": 0.42,
+      "term_unknown_rate": 0.43,
       "responding": 67,
       "units": 71,
-      "dated": 514,
+      "dated": 523,
       "midnight": 0,
       "midnight_share": 0.0,
       "warnings": [
@@ -84,7 +84,7 @@
       ]
     }
   ],
-  "deduped_out": 1868,
+  "deduped_out": 1877,
   "tiers": {
     "1": 0,
     "2": 0,
@@ -98,11 +98,11 @@
   },
   "backlog_unapplied": 130,
   "warnings": [
-    "ats: term unknown for 42% of postings (>10%)"
+    "ats: term unknown for 43% of postings (>10%)"
   ],
   "dry_run": false,
   "baseline_size": 2258,
-  "excluded_recorded": 15195,
+  "excluded_recorded": 16087,
   "suppressed_by_baseline": 338,
   "expired": 0,
   "retired": 0,
@@ -160,7 +160,7 @@
   },
   "sheets": {},
   "audit": {
-    "exclusions": 14460,
+    "exclusions": 15345,
     "suppressions": 297,
     "collapse_flags": 5
   },
