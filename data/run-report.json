@@ -1,27 +1,27 @@
 {
-  "run_id": "20261215T131223Z",
-  "started_at": "2026-12-15T13:12:23.990585+00:00",
-  "duration_s": 62.05,
+  "run_id": "20261215T225507Z",
+  "started_at": "2026-12-15T22:55:07.638225+00:00",
+  "duration_s": 66.26,
   "sources": [
     {
       "name": "simplify-newgrad",
       "ok": true,
       "fetched": 1708,
-      "raw_fetched": 2193,
-      "new": 3,
+      "raw_fetched": 2192,
+      "new": 14,
       "errors": [],
-      "latency_ms": 214,
+      "latency_ms": 154,
       "not_modified": false,
-      "filtered_out": 485,
-      "baselined": 272,
+      "filtered_out": 484,
+      "baselined": 271,
       "term_unknown_rate": 0.0,
       "responding": null,
       "units": null,
       "dated": 1708,
-      "midnight": 454,
-      "midnight_share": 0.266,
+      "midnight": 458,
+      "midnight_share": 0.268,
       "warnings": [
-        "17856 records, 14768 inactive, 895 off-category, 2193 kept"
+        "17900 records, 14801 inactive, 907 off-category, 2192 kept"
       ]
     },
     {
@@ -31,7 +31,7 @@
       "raw_fetched": 0,
       "new": 0,
       "errors": [],
-      "latency_ms": 32,
+      "latency_ms": 23,
       "not_modified": true,
       "filtered_out": 0,
       "baselined": 0,
@@ -50,7 +50,7 @@
       "raw_fetched": 0,
       "new": 0,
       "errors": [],
-      "latency_ms": 32,
+      "latency_ms": 20,
       "not_modified": true,
       "filtered_out": 0,
       "baselined": 0,
@@ -65,18 +65,18 @@
     {
       "name": "ats",
       "ok": true,
-      "fetched": 254,
-      "raw_fetched": 8255,
-      "new": 0,
+      "fetched": 706,
+      "raw_fetched": 18588,
+      "new": 2,
       "errors": [],
-      "latency_ms": 23749,
+      "latency_ms": 26018,
       "not_modified": false,
-      "filtered_out": 8001,
-      "baselined": 11,
-      "term_unknown_rate": 0.354,
+      "filtered_out": 17882,
+      "baselined": 100,
+      "term_unknown_rate": 0.503,
       "responding": 67,
       "units": 71,
-      "dated": 254,
+      "dated": 706,
       "midnight": 0,
       "midnight_share": 0.0,
       "warnings": [
@@ -84,33 +84,33 @@
       ]
     }
   ],
-  "deduped_out": 1676,
+  "deduped_out": 2027,
   "tiers": {
     "1": 0,
-    "2": 1,
-    "3": 2
+    "2": 9,
+    "3": 7
   },
   "notifications": {
     "sent": 0,
     "suppressed_rate_cap": 0,
     "suppressed_quiet_hours": 0,
-    "suppressed_backpressure": 1
+    "suppressed_backpressure": 9
   },
   "backlog_unapplied": 130,
   "warnings": [
-    "ats: term unknown for 35% of postings (>10%)"
+    "ats: term unknown for 50% of postings (>10%)"
   ],
   "dry_run": false,
-  "baseline_size": 2258,
-  "excluded_recorded": 8486,
-  "suppressed_by_baseline": 283,
+  "baseline_size": 2259,
+  "excluded_recorded": 18366,
+  "suppressed_by_baseline": 371,
   "expired": 0,
-  "retired": 0,
+  "retired": 1,
   "healthcheck_ok": true,
   "links": {
     "blocked": 917,
-    "dead": 43,
-    "ok": 9657,
+    "dead": 42,
+    "ok": 9673,
     "unchecked": 1597,
     "unreachable": 99,
     "redirected_to_index": 19
@@ -119,14 +119,14 @@
     "ats": {
       "blocked": 10,
       "dead": 9,
-      "ok": 1003,
+      "ok": 1005,
       "unchecked": 124,
       "unreachable": 18
     },
     "simplify-newgrad": {
       "blocked": 236,
       "dead": 1,
-      "ok": 3120,
+      "ok": 3134,
       "redirected_to_index": 5,
       "unchecked": 433,
       "unreachable": 36
@@ -141,28 +141,28 @@
     },
     "speedyapply-swe": {
       "blocked": 359,
-      "dead": 22,
+      "dead": 21,
       "ok": 3294,
       "redirected_to_index": 11,
       "unchecked": 718,
       "unreachable": 21
     }
   },
-  "url_upgrades": 191,
+  "url_upgrades": 200,
   "scorer": {
     "calls": 0,
     "cached": 0,
     "fallbacks": 0,
-    "heuristic_only": 3,
+    "heuristic_only": 14,
     "latency_ms_total": 0,
     "latency_ms_mean": 0,
     "errors": []
   },
   "sheets": {},
   "audit": {
-    "exclusions": 8088,
-    "suppressions": 243,
-    "collapse_flags": 4
+    "exclusions": 17571,
+    "suppressions": 331,
+    "collapse_flags": 5
   },
   "export_changed": true,
   "scheduled_for": null,
