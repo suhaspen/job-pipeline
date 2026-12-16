@@ -1,6 +1,6 @@
 # Live postings by score
 
-12351 open · highest score first, newest as the tiebreak · regenerated every run · last updated 2026-12-16 06:55 UTC
+12351 open · highest score first, newest as the tiebreak · regenerated every run · last updated 2026-12-16 07:53 UTC
 
 Ordered by recency instead: [INDEX.md](INDEX.md)
 
@@ -17,163 +17,163 @@ _120 of these carry a `~` age: the source states a whole day or a date, so membe
 | Term | Company | Title | Location | Posted | Age | Score | Link | Status |
 |---|---|---|---|---|---|--:|---|---|
 | New grad 2027 | MongoDB | Software Engineer 2 - Atlas Growth Partner Integrations | nyc | 2026-12-15 | ~just posted | 78 | [apply](https://www.mongodb.com/careers/job/?gh_jid=8383896) | ok |
-| New grad 2027 | Roblox | Machine Learning Engineer – Early Career | sf bay | 2026-12-15 | 7h old | 74 | [apply](https://careers.roblox.com/jobs/8486186?gh_jid=8486186) | blocked |
+| New grad 2027 | Roblox | Machine Learning Engineer – Early Career | sf bay | 2026-12-15 | 8h old | 74 | [apply](https://careers.roblox.com/jobs/8486186?gh_jid=8486186) | blocked |
 | New grad 2027 | Google | Research Engineer - Polaris | sf bay | 2026-12-14 | 1d old | 72 | [apply](https://www.google.com/about/careers/applications/jobs/results/93417524359504582) | ok |
 | Term unknown | Anthropic | Staff+ Research Engineer, RL Data | sf bay | 2026-12-14 | 1d old | 72 | [apply](https://job-boards.greenhouse.io/anthropic/jobs/5509744008) | ok |
-| New grad 2027 | Provectus | Junior AI Engineer | nyc | 2026-12-15 | ~19h old | 68 | [apply](https://jobs.lever.co/provectus/0ace7e70-b83d-44e1-b895-b9176662fbf2) | ok |
+| New grad 2027 | Provectus | Junior AI Engineer | nyc | 2026-12-15 | ~20h old | 68 | [apply](https://jobs.lever.co/provectus/0ace7e70-b83d-44e1-b895-b9176662fbf2) | ok |
 | New grad 2027 | Capgemini | Junior AI-Native Software Engineer | nyc | 2026-12-14 | 1d old | 68 | [apply](https://careers.capgemini.com/job/New-York-Junior-AI-Native-Software-Engineer/1466031033/?ats=successfactors) | ok |
 | New grad 2027 | eClerx | AI Engineer | nyc | 2026-12-14 | 1d old | 68 | [apply](https://fa-ewji-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/86124) | ok |
 | New grad 2027 | Accenture | AI Native Engineer - Technology | boston | 2026-12-15 | ~1d old | 67 | [apply](https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/IL---Chicago/Entry-Level-Technology-Development-Program---Full-Time-AI-Native-Analyst---NAELFY27_R00372691) | ok |
 | New grad 2027 | GitHub | Software Engineer I - Managed Identity | remote / remote | 2026-12-15 | ~just posted | 66 | [apply](https://www.github.careers/careers-home/jobs/9615) | ok |
 | New grad 2027 | CoW DAO | Software/Data Engineer | remote / remote | 2026-12-15 | ~1d old | 66 | [apply](https://jobs.ashbyhq.com/cow-dao/c4e8320d-9032-4777-84d5-95abc29f8ad8/application?embed=true) | ok |
 | New grad 2027 | Weekday AI | Software Engineer - AI Expert | us in / remote | 2026-12-14 | 1d old | 66 | [apply](https://apply.workable.com/weekday-1/j/06CE642BF0/apply) | ok |
-| New grad 2027 | Roblox | (2027) Security Software Engineer, Early Career | sf bay | 2026-12-15 | 7h old | 64 | [apply](https://careers.roblox.com/jobs/8431693?gh_jid=8431693) | blocked |
+| New grad 2027 | Roblox | (2027) Security Software Engineer, Early Career | sf bay | 2026-12-15 | 8h old | 64 | [apply](https://careers.roblox.com/jobs/8431693?gh_jid=8431693) | blocked |
 | New grad 2027 | Radical Health | Software Engineer | sf bay | 2026-12-15 | ~1d old | 64 | [apply](https://jobs.ashbyhq.com/radical-health/b45a4041-309a-4086-ad51-ecba054f2d9c/application?embed=true) | ok |
-| New grad 2027 | Roblox | Frontend Software Engineer – Early Career | sf bay | 2026-12-15 | 7h old | 64 | [apply](https://careers.roblox.com/jobs/8430269?gh_jid=8430269) | blocked |
-| New grad 2027 | Roblox | (2027) Engine Software Engineer, Early Career | sf bay | 2026-12-15 | 7h old | 64 | [apply](https://careers.roblox.com/jobs/8435831?gh_jid=8435831) | blocked |
+| New grad 2027 | Roblox | Frontend Software Engineer – Early Career | sf bay | 2026-12-15 | 8h old | 64 | [apply](https://careers.roblox.com/jobs/8430269?gh_jid=8430269) | blocked |
+| New grad 2027 | Roblox | (2027) Engine Software Engineer, Early Career | sf bay | 2026-12-15 | 8h old | 64 | [apply](https://careers.roblox.com/jobs/8435831?gh_jid=8435831) | blocked |
 | New grad 2027 | Super Micro Computer | Software Engineer - Switch Design | sf bay | 2026-12-14 | 1d old | 64 | [apply](https://jobs.supermicro.com/job/San-Jose-Software-Engineer-Switch-Design-Cali/1458631000/?ats=successfactors) | ok |
 | New grad 2027 | Labcorp | Associate Data Scientist | remote / remote | 2026-12-14 | ~1d old | 64 | [apply](https://labcorp.wd1.myworkdayjobs.com/en-US/external/job/USA---Remote---Michigan---Eastern-Time/Associate-Data-Scientist_2642402) | ok |
-| New grad 2027 | Apple | Embedded Systems Engineer | austin | 2026-12-15 | ~19h old | 63 | [apply](https://jobs.apple.com/en-us/details/200698884-0157) | blocked |
-| New grad 2027 | Haskell | Construction Technology Specialist - AI Researcher | us fl | 2026-12-15 | 10h old | 62 | [apply](https://careers.haskell.com/jobs/8832?icims=1&lang=en-us) | - |
+| New grad 2027 | Apple | Embedded Systems Engineer | austin | 2026-12-15 | ~20h old | 63 | [apply](https://jobs.apple.com/en-us/details/200698884-0157) | blocked |
+| New grad 2027 | Haskell | Construction Technology Specialist - AI Researcher | us fl | 2026-12-15 | 11h old | 62 | [apply](https://careers.haskell.com/jobs/8832?icims=1&lang=en-us) | - |
 | New grad 2027 | DMA | AI Solutions Engineer | us in | 2026-12-14 | ~1d old | 62 | [apply](https://dmainc.wd5.myworkdayjobs.com/en-US/dma/job/Fort-Wayne-IN/AI-Solutions-Engineer_REQ826) | ok |
 | New grad 2027 | Ryan | Full Stack AI Engineer | washington | 2026-12-14 | 1d old | 62 | [apply](https://ryan.wd1.myworkdayjobs.com/RyanCareers/job/Plano/Full-Stack-AI-Engineer_R0019979-1) | ok |
 | New grad 2027 | Qnity | AI Productivity and Engineering Specialist | us de | 2026-12-14 | ~2d old | 62 | [apply](https://qnity.wd503.myworkdayjobs.com/Jobs/job/Wimington-Delaware/AI-Productivity-and-Engineering-Specialist_254363W-1) | ok |
-| New grad 2027 | Amazon | Software Dev Engineer II - AMZ10563933 | seattle | 2026-12-14 | ~23h old | 62 | [apply](https://www.amazon.jobs/jobs/10628822/apply) | blocked |
+| New grad 2027 | Amazon | Software Dev Engineer II - AMZ10563933 | seattle | 2026-12-14 | ~1d old | 62 | [apply](https://www.amazon.jobs/jobs/10628822/apply) | blocked |
 | New grad 2027 | Conagra Brands | Associate Automation & AI Engineer | us ne | 2026-12-14 | ~1d old | 62 | [apply](https://conagrabrands.wd1.myworkdayjobs.com/en-US/careers_us/job/Omaha-Nebraska/Associate-Automation---AI-Engineer_Req-041581-1) | ok |
-| New grad 2027 | Amazon | Software Dev Engineer II - AMZ10563993 | seattle | 2026-12-14 | ~23h old | 62 | [apply](https://www.amazon.jobs/jobs/10628823/apply) | blocked |
+| New grad 2027 | Amazon | Software Dev Engineer II - AMZ10563993 | seattle | 2026-12-14 | ~1d old | 62 | [apply](https://www.amazon.jobs/jobs/10628823/apply) | blocked |
 | New grad 2027 | Sompo International Holdings | AI Solutions Developer Trainee | london | 2026-12-14 | ~2d old | 62 | [apply](https://endurance.wd103.myworkdayjobs.com/SompoInternational/job/London-United-Kingdom/AI-Solutions-Developer-Trainee_R5160) | ok |
 | New grad 2027 | SEL | Associate Software Engineer - AI/ML | dc metro | 2026-12-14 | ~1d old | 62 | [apply](https://selinc.wd1.myworkdayjobs.com/en-US/sel/job/Washington---Pullman/Associate-Software-Engineer---AI-ML_2026-21421) | ok |
 | New grad 2027 | EUROPEAN DYNAMICS | Junior Java Web Developer with German | remote / remote | 2026-12-14 | 1d old | 60 | [apply](https://apply.workable.com/european-dynamics/j/FB5FEAB4D8/apply) | ok |
-| New grad 2027 | Medical College of Wisconsin | Research Scientist I - Pediatric Infectious Disease | us wi | 2026-12-14 | ~23h old | 60 | [apply](https://mcw.wd503.myworkdayjobs.com/en-US/externalcareers/job/Milwaukee-WI/Research-Scientist-I---Pediatric-Infectious-Disease_JR104561) | ok |
-| New grad 2027 | Robinhood | Android Engineer - Crypto Core Trading | sf bay | 2026-12-15 | ~19h old | 58 | [apply](https://boards.greenhouse.io/robinhood/jobs/8477674?t=gh_src=&gh_jid=8477674) | ok |
-| New grad 2027 | RFA Engineering | Systems Engineer | us ia | 2026-12-15 | 15h old | 58 | [apply](https://recruiting2.ultipro.com/RFA1000RFAE/JobBoard/c6360fd1-bd6a-45b8-984f-6d7b65050c8b/OpportunityDetail?opportunityId=91136134-b3e5-41a8-8514-d25755be0dcc) | ok |
+| New grad 2027 | Medical College of Wisconsin | Research Scientist I - Pediatric Infectious Disease | us wi | 2026-12-14 | ~1d old | 60 | [apply](https://mcw.wd503.myworkdayjobs.com/en-US/externalcareers/job/Milwaukee-WI/Research-Scientist-I---Pediatric-Infectious-Disease_JR104561) | ok |
+| New grad 2027 | Robinhood | Android Engineer - Crypto Core Trading | sf bay | 2026-12-15 | ~20h old | 58 | [apply](https://boards.greenhouse.io/robinhood/jobs/8477674?t=gh_src=&gh_jid=8477674) | ok |
+| New grad 2027 | RFA Engineering | Systems Engineer | us ia | 2026-12-15 | 16h old | 58 | [apply](https://recruiting2.ultipro.com/RFA1000RFAE/JobBoard/c6360fd1-bd6a-45b8-984f-6d7b65050c8b/OpportunityDetail?opportunityId=91136134-b3e5-41a8-8514-d25755be0dcc) | ok |
 | New grad 2027 | MiniMed | Software Engineer 1 - Mobile Apps | san diego | 2026-12-15 | ~1d old | 58 | [apply](https://mdtkangaroo.wd108.myworkdayjobs.com/MiniMedCareers/job/San-Diego-California-United-States-of-America/Software-Engineer-I---Mobile-Apps_R-802737) | ok |
-| New grad 2027 | Stuller | Digital Systems Engineer | us la | 2026-12-15 | 10h old | 58 | [apply](https://secure4.saashr.com/ta/6052029.careers?ShowJob=1057276932&lang=en-US) | ok |
-| New grad 2027 | Oracle | Core Infrastructure Engineer 2 | nashville | 2026-12-15 | 7h old | 58 | [apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352953) | - |
+| New grad 2027 | Stuller | Digital Systems Engineer | us la | 2026-12-15 | 11h old | 58 | [apply](https://secure4.saashr.com/ta/6052029.careers?ShowJob=1057276932&lang=en-US) | ok |
+| New grad 2027 | Oracle | Core Infrastructure Engineer 2 | nashville | 2026-12-15 | 8h old | 58 | [apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352953) | - |
 | New grad 2027 | Nordson | Software Engineer 1 | san diego | 2026-12-15 | ~1d old | 58 | [apply](https://nordsonhcm.wd501.myworkdayjobs.com/nordsoncareers/job/USA---California---Carlsbad/Software-Engineer-I_REQ54101) | ok |
-| New grad 2027 | MiniMed | Software Engineer I - Mobile Apps | san diego | 2026-12-14 | ~23h old | 58 | [apply](https://mdtkangaroo.wd108.myworkdayjobs.com/en-US/minimedcareers/job/San-Diego-California-United-States-of-America/Software-Engineer-I---Mobile-Apps_R-802737) | ok |
+| New grad 2027 | MiniMed | Software Engineer I - Mobile Apps | san diego | 2026-12-14 | ~1d old | 58 | [apply](https://mdtkangaroo.wd108.myworkdayjobs.com/en-US/minimedcareers/job/San-Diego-California-United-States-of-America/Software-Engineer-I---Mobile-Apps_R-802737) | ok |
 | New grad 2027 | Northrop Grumman | Associate Software Systems Engineer - Engineering Knowledge Systems | us md | 2026-12-14 | ~2d old | 58 | [apply](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Maryland-Linthicum/XMLNAME-2027-Associate-Software-Systems-Engineer---Engineering-Knowledge-Systems---Linthicum-MD_R10264117) | ok |
 | New grad 2027 | Amplitude | Software Engineer 1 - Session Replay - Infrastructure | vancouver | 2026-12-14 | ~2d old | 58 | [apply](https://jobs.ashbyhq.com/amplitude/6188144e-15cc-4044-aba8-6f5e9e33291f/application?embed=true) | ok |
 | New grad 2027 | Northrop Grumman | 2027 Associate Software Systems Engineer - Engineering Knowledge Systems - Linthicum MD | us md | 2026-12-14 | ~1d old | 58 | [apply](https://ngc.wd1.myworkdayjobs.com/en-US/northrop_grumman_external_site/job/United-States-Maryland-Linthicum/XMLNAME-2027-Associate-Software-Systems-Engineer---Engineering-Knowledge-Systems---Linthicum-MD_R10264117) | ok |
 | New grad 2027 | Procore | Software Engineer | austin | 2026-12-14 | ~1d old | 57 | [apply](https://procore.wd12.myworkdayjobs.com/en-US/procore_external_careers/job/US---Texas---Austin/Software-Engineer_R0019205) | ok |
-| New grad 2027 | Draper | Hardware Embedded Software Engineer | boston | 2026-12-14 | ~23h old | 57 | [apply](https://draper.wd5.myworkdayjobs.com/en-US/draper_careers/job/Cambridge-MA/Hardware-Embedded-Software-Engineer_JR003251) | ok |
-| New grad 2027 | Amazon | Software Dev Engineer II - AMZ005918 | austin | 2026-12-14 | ~23h old | 57 | [apply](https://www.amazon.jobs/jobs/10629324/apply) | blocked |
+| New grad 2027 | Draper | Hardware Embedded Software Engineer | boston | 2026-12-14 | ~1d old | 57 | [apply](https://draper.wd5.myworkdayjobs.com/en-US/draper_careers/job/Cambridge-MA/Hardware-Embedded-Software-Engineer_JR003251) | ok |
+| New grad 2027 | Amazon | Software Dev Engineer II - AMZ005918 | austin | 2026-12-14 | ~1d old | 57 | [apply](https://www.amazon.jobs/jobs/10629324/apply) | blocked |
 | New grad 2027 | Celestica | Software Engineer Graduate Development Program - Software | austin | 2026-12-14 | 1d old | 57 | [apply](https://careers.celestica.com/job/Austin-Engineer,-Software-Graduate-Development-Program-TX-73301/1458031533/?ats=successfactors) | ok |
-| New grad 2027 | Amazon | Software Dev Engineer II - AMZ10593773 | boston | 2026-12-14 | ~23h old | 57 | [apply](https://www.amazon.jobs/jobs/10629477/apply) | blocked |
+| New grad 2027 | Amazon | Software Dev Engineer II - AMZ10593773 | boston | 2026-12-14 | ~1d old | 57 | [apply](https://www.amazon.jobs/jobs/10629477/apply) | blocked |
 | New grad 2027 | Procore Technologies | Software Engineer - UIAM Permissions | austin | 2026-12-14 | ~2d old | 57 | [apply](https://procore.wd12.myworkdayjobs.com/Procore_External_Careers/job/US---Texas---Austin/Software-Engineer_R0019205) | ok |
 | New grad 2027 | Vermeer | IT Software Engineer | us in / remote | 2026-12-15 | ~1d old | 56 | [apply](https://vermeer.wd5.myworkdayjobs.com/externalcareersite/job/USA---Remote/IT-Software-Engineer_REQ-22659) | ok |
-| Term unknown | Instacart | Machine Learning Engineer, PhD Intern | remote / remote | 2026-12-15 | 9h old | 56 | [apply](https://instacart.careers/job/?gh_jid=8487902) | ok |
-| Term unknown | Instacart | Machine Learning PhD Intern, Economics | remote / remote | 2026-12-15 | 9h old | 56 | [apply](https://instacart.careers/job/?gh_jid=8487972) | ok |
-| New grad 2027 | Impiricus | Software Engineer | us in / remote | 2026-12-15 | 9h old | 56 | [apply](https://job-boards.greenhouse.io/impiricus/jobs/5511994008) | ok |
-| Term unknown | Vertex | AI & Automation Intern - People + Culture | remote / remote | 2026-12-14 | ~23h old | 56 | [apply](https://vertexinc.wd1.myworkdayjobs.com/en-US/vertexinc/job/Remote-USA/AI---Automation-Intern--People---Culture_JR102890-1) | ok |
+| Term unknown | Instacart | Machine Learning Engineer, PhD Intern | remote / remote | 2026-12-15 | 10h old | 56 | [apply](https://instacart.careers/job/?gh_jid=8487902) | ok |
+| Term unknown | Instacart | Machine Learning PhD Intern, Economics | remote / remote | 2026-12-15 | 10h old | 56 | [apply](https://instacart.careers/job/?gh_jid=8487972) | ok |
+| New grad 2027 | Impiricus | Software Engineer | us in / remote | 2026-12-15 | 10h old | 56 | [apply](https://job-boards.greenhouse.io/impiricus/jobs/5511994008) | ok |
+| Term unknown | Vertex | AI & Automation Intern - People + Culture | remote / remote | 2026-12-14 | ~1d old | 56 | [apply](https://vertexinc.wd1.myworkdayjobs.com/en-US/vertexinc/job/Remote-USA/AI---Automation-Intern--People---Culture_JR102890-1) | ok |
 | New grad 2027 | KLA | Full Stack Software Engineer | detroit | 2026-12-15 | ~1d old | 54 | [apply](https://kla.wd1.myworkdayjobs.com/Search/job/Ann-Arbor-MI/Full-Stack-Software-Engineer_2644649) | ok |
-| New grad 2027 | Versar | Software Developer - Full Stack | dc metro | 2026-12-15 | ~19h old | 54 | [apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=77f1c5f3-df61-4649-affe-4ca5f56a0b5b&jobId=626221) | ok |
+| New grad 2027 | Versar | Software Developer - Full Stack | dc metro | 2026-12-15 | ~20h old | 54 | [apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=77f1c5f3-df61-4649-affe-4ca5f56a0b5b&jobId=626221) | ok |
 | Term unknown | Woven by Toyota | Machine Learning Platform Engineer - Internship | sf bay | 2026-12-15 | ~just posted | 54 | [apply](https://jobs.lever.co/woven-by-toyota/bdfc9bba-b623-4c73-a45e-88341a15bc4c) | ok |
-| New grad 2027 | SpaceX | Full Stack Software Engineer (CI/CD) - CI/CD | us ca | 2026-12-15 | 10h old | 54 | [apply](https://boards.greenhouse.io/spacex/jobs/8987261002) | ok |
+| New grad 2027 | SpaceX | Full Stack Software Engineer (CI/CD) - CI/CD | us ca | 2026-12-15 | 11h old | 54 | [apply](https://boards.greenhouse.io/spacex/jobs/8987261002) | ok |
 | New grad 2027 | LabCorp | Associate Data Scientist | us in / remote | 2026-12-14 | ~2d old | 54 | [apply](https://labcorp.wd1.myworkdayjobs.com/external/job/USA---Remote---Michigan---Eastern-Time/Associate-Data-Scientist_2642402) | ok |
 | Term unknown | Microsoft | Research Intern - AI GPU Optimization for Inference | seattle | 2026-12-15 | ~just posted | 52 | [apply](https://apply.careers.microsoft.com/careers/job/1970393557138831) | blocked |
-| Term unknown | Mistral AI | Applied Scientist - Internship | sf bay | 2026-12-15 | ~19h old | 52 | [apply](https://jobs.ashbyhq.com/mistral.ai/5aad1970-d552-4de6-a677-4ecee946508e) | ok |
-| New grad 2027 | Appian | Software Engineer II - Cloud Operations | dc metro | 2026-12-15 | ~19h old | 52 | [apply](https://job-boards.greenhouse.io/appian/jobs/8476867) | ok |
+| Term unknown | Mistral AI | Applied Scientist - Internship | sf bay | 2026-12-15 | ~20h old | 52 | [apply](https://jobs.ashbyhq.com/mistral.ai/5aad1970-d552-4de6-a677-4ecee946508e) | ok |
+| New grad 2027 | Appian | Software Engineer II - Cloud Operations | dc metro | 2026-12-15 | ~20h old | 52 | [apply](https://job-boards.greenhouse.io/appian/jobs/8476867) | ok |
 | New grad 2027 | Forj Medical | Software Engineer II | minneapolis | 2026-12-15 | ~just posted | 52 | [apply](https://jobs.dayforcehcm.com/en-US/minnetronix/candidateportal/jobs/1031) | ok |
-| New grad 2027 | Coats | Embedded Software Engineer I | us tn | 2026-12-15 | ~19h old | 52 | [apply](https://coatscompany.applytojob.com/apply/xmIXUT9gOS/Embedded-Software-Engineer-I) | ok |
-| New grad 2027 | Roblox | Software Engineer – Early Career - Rendering | vancouver | 2026-12-15 | 7h old | 52 | [apply](https://careers.roblox.com/jobs/8435829?gh_jid=8435829) | blocked |
+| New grad 2027 | Coats | Embedded Software Engineer I | us tn | 2026-12-15 | ~20h old | 52 | [apply](https://coatscompany.applytojob.com/apply/xmIXUT9gOS/Embedded-Software-Engineer-I) | ok |
+| New grad 2027 | Roblox | Software Engineer – Early Career - Rendering | vancouver | 2026-12-15 | 8h old | 52 | [apply](https://careers.roblox.com/jobs/8435829?gh_jid=8435829) | blocked |
 | Term unknown | Meta | Research Science Intern - Optimization and ML | seattle | 2026-12-15 | ~just posted | 52 | [apply](https://www.metacareers.com/jobs/1209043004893414) | blocked |
-| New grad 2027 | ManTech | Associate Software Engineer | dc metro | 2026-12-15 | 7h old | 52 | [apply](https://mantech.avature.net/en_US/careers/JobDetail/67590) | - |
+| New grad 2027 | ManTech | Associate Software Engineer | dc metro | 2026-12-15 | 8h old | 52 | [apply](https://mantech.avature.net/en_US/careers/JobDetail/67590) | - |
 | New grad 2027 | Versar | Junior Software Developer | dc metro | 2026-12-15 | ~just posted | 52 | [apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=77f1c5f3-df61-4649-affe-4ca5f56a0b5b&jobId=626221) | ok |
-| New grad 2027 | Peraton | Physical Scientist/Software Developer | us ms | 2026-12-15 | 16h old | 52 | [apply](https://careers-peraton.icims.com/jobs/184572/job?mobile=true&needsRedirect=false) | - |
-| New grad 2027 | Lazarus | Forward Deployed Software Engineer | us | 2026-12-15 | ~19h old | 52 | [apply](https://job-boards.greenhouse.io/lazarusenterprises/jobs/5325992007) | ok |
-| New grad 2027 | Engrain | Junior Software Engineer | us co | 2026-12-15 | ~19h old | 52 | [apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4733474) | ok |
+| New grad 2027 | Peraton | Physical Scientist/Software Developer | us ms | 2026-12-15 | 17h old | 52 | [apply](https://careers-peraton.icims.com/jobs/184572/job?mobile=true&needsRedirect=false) | - |
+| New grad 2027 | Lazarus | Forward Deployed Software Engineer | us | 2026-12-15 | ~20h old | 52 | [apply](https://job-boards.greenhouse.io/lazarusenterprises/jobs/5325992007) | ok |
+| New grad 2027 | Engrain | Junior Software Engineer | us co | 2026-12-15 | ~20h old | 52 | [apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4733474) | ok |
 | New grad 2027 | Netcompany | Software Developer - .NET | birmingham uk | 2026-12-14 | 1d old | 52 | [apply](https://jobs.smartrecruiters.com/Netcompany1/744000166953494) | blocked |
 | New grad 2027 | NetJets | Software Engineer - Associate - Njus | us oh | 2026-12-14 | 1d old | 52 | [apply](https://netjets.jobs.hr.cloud.sap/us/job/Columbus-Software-Engineer,-Associate-(NJUS)-OH-43219/1438403200/?ats=successfactors) | ok |
 | New grad 2027 | Peraton | Software Engineer | us il | 2026-12-14 | ~1d old | 52 | [apply](https://careers-peraton.icims.com/jobs/184207/software-engineer/job) | ok |
-| New grad 2027 | AspenTech | Software Quality Engineer I | us mn | 2026-12-14 | ~23h old | 52 | [apply](https://aspentech.wd5.myworkdayjobs.com/en-US/aspentech/job/Medina-Minnesota/Software-Quality-Engineer-I_R9719) | ok |
-| New grad 2027 | Amazon | Software Dev Engineer II - AMZ10617562 | atlanta | 2026-12-14 | ~23h old | 52 | [apply](https://www.amazon.jobs/jobs/10629473/apply) | blocked |
+| New grad 2027 | AspenTech | Software Quality Engineer I | us mn | 2026-12-14 | ~1d old | 52 | [apply](https://aspentech.wd5.myworkdayjobs.com/en-US/aspentech/job/Medina-Minnesota/Software-Quality-Engineer-I_R9719) | ok |
+| New grad 2027 | Amazon | Software Dev Engineer II - AMZ10617562 | atlanta | 2026-12-14 | ~1d old | 52 | [apply](https://www.amazon.jobs/jobs/10629473/apply) | blocked |
 | New grad 2027 | Amplitude | Software Engineer 1 - Session Replay - Product Engineering | vancouver | 2026-12-14 | ~2d old | 52 | [apply](https://jobs.ashbyhq.com/amplitude/7b701a7d-c084-4688-9952-ae69981ab9bc/application?embed=true) | ok |
 | New grad 2027 | NetJets | Software Engineer | us oh | 2026-12-14 | 1d old | 52 | [apply](https://netjets.jobs.hr.cloud.sap/us/job/Columbus-Software-Engineer,-Associate-(NJUS)-OH-43219/1452541200/?ats=successfactors) | ok |
 | New grad 2027 | Johns Hopkins Applied Physics Laboratory | Quantum Software Engineer New Grad | us md | 2026-12-14 | 1d old | 52 | [apply](https://careers.jhuapl.edu/jobs/61484?icims=1&lang=en-us) | ok |
-| New grad 2027 | Ford Motor Company | DAT2.X AEB Software Integration Engineer | detroit | 2026-12-14 | ~23h old | 52 | [apply](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/73257) | ok |
+| New grad 2027 | Ford Motor Company | DAT2.X AEB Software Integration Engineer | detroit | 2026-12-14 | ~1d old | 52 | [apply](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/73257) | ok |
 | New grad 2027 | Leidos | Software Developer | us mn | 2026-12-14 | ~2d old | 52 | [apply](https://leidos.wd5.myworkdayjobs.com/External/job/Eagan-MN/Software-Developer_R-00199173) | ok |
 | New grad 2027 | Morningstar | Associate Software Engineer | chicago | 2026-12-14 | ~1d old | 52 | [apply](https://morningstar.wd5.myworkdayjobs.com/en-US/confidential/job/Chicago/Associate-Software-Engineer_AP-25460954-2) | ok |
 | New grad 2027 | Intel | Firmware Development Undergraduate Engineer | sf bay | 2026-12-14 | ~1d old | 52 | [apply](https://intel.wd1.myworkdayjobs.com/en-US/external/job/US-California-Santa-Clara/Firmware-Development-Undergraduate-Engineer_JR0290066) | ok |
-| New grad 2027 | Nordson | Software Engineer I | us ca | 2026-12-14 | ~23h old | 52 | [apply](https://nordsonhcm.wd501.myworkdayjobs.com/en-US/nordsoncareers/job/USA---California---Carlsbad/Software-Engineer-I_REQ54101) | ok |
+| New grad 2027 | Nordson | Software Engineer I | us ca | 2026-12-14 | ~1d old | 52 | [apply](https://nordsonhcm.wd501.myworkdayjobs.com/en-US/nordsoncareers/job/USA---California---Carlsbad/Software-Engineer-I_REQ54101) | ok |
 | New grad 2027 | Leidos | Software Engineer | us fl | 2026-12-14 | ~1d old | 52 | [apply](https://leidos.wd5.myworkdayjobs.com/en-US/external/job/Orlando-FL/Software-Engineer_R-00199169) | ok |
 | New grad 2027 | Peraton | Junior Software Engineer - Java - Space Missions | dc metro | 2026-12-14 | ~1d old | 52 | [apply](https://careers-peraton.icims.com/jobs/183654/junior-software-engineer---java---space-missions/job) | ok |
 | Term unknown | Collaborative Robotics | SWE Intern - Platform | sf bay | 2026-12-15 | ~just posted | 50 | [apply](https://jobs.ashbyhq.com/cobot/e51cd317-2fa5-4f58-8bd7-e3cd1e6d1f8a) | ok |
-| New grad 2027 | Starbucks | data engineer II - Starbucks Technology - Nashville - TN | nashville | 2026-12-15 | ~19h old | 50 | [apply](https://apply.starbucks.com/careers/job/481082419962) | ok |
-| New grad 2027 | Actfore | Junior Data Scientist | dc metro | 2026-12-15 | 15h old | 50 | [apply](https://actfore.bamboohr.com/careers/58/) | ok |
-| New grad 2027 | Accredited Insurance | Associate Data Engineer | london | 2026-12-15 | 21h old | 50 | [apply](https://accredited.pinpointhq.com/en/postings/9ea49363-6e75-4929-80fa-ae4d42a4d857?ats=pinpointhq) | ok |
+| New grad 2027 | Starbucks | data engineer II - Starbucks Technology - Nashville - TN | nashville | 2026-12-15 | ~20h old | 50 | [apply](https://apply.starbucks.com/careers/job/481082419962) | ok |
+| New grad 2027 | Actfore | Junior Data Scientist | dc metro | 2026-12-15 | 16h old | 50 | [apply](https://actfore.bamboohr.com/careers/58/) | ok |
+| New grad 2027 | Accredited Insurance | Associate Data Engineer | london | 2026-12-15 | 22h old | 50 | [apply](https://accredited.pinpointhq.com/en/postings/9ea49363-6e75-4929-80fa-ae4d42a4d857?ats=pinpointhq) | ok |
 | Term unknown | Meta | Research Scientist Intern - Physical Foundational Model - PhD | seattle | 2026-12-15 | ~just posted | 50 | [apply](https://www.metacareers.com/jobs/2220426085498247) | blocked |
 | New grad 2027 | Pekin Insurance | Data Engineer 1 | us il | 2026-12-14 | 1d old | 50 | [apply](https://recruiting.ultipro.com/PEK1000PEKIN/JobBoard/f50c3047-3e5f-4b04-8da7-b988adac0b54/OpportunityDetail?opportunityId=4261ebac-0628-477a-ae44-c75b12c3837a) | ok |
 | New grad 2027 | Xfinity | Data Engineer 2 - Reston - VA - Freewheel | dc metro | 2026-12-14 | ~1d old | 50 | [apply](https://comcast.wd115.myworkdayjobs.com/en-US/comcast_careers/job/VA---Reston-11951-Freedom-Dr-Ste-900/Data-Engineer-2---Reston--VA---Freewheel_R450338-1) | ok |
-| Term unknown | Meta | Research Scientist Intern - Flexible and Stretchable Electronics - PhD | seattle | 2026-12-14 | ~23h old | 50 | [apply](https://www.metacareers.com/jobs/1455976896722903) | blocked |
+| Term unknown | Meta | Research Scientist Intern - Flexible and Stretchable Electronics - PhD | seattle | 2026-12-14 | ~1d old | 50 | [apply](https://www.metacareers.com/jobs/1455976896722903) | blocked |
 | Term unknown | Silna Health | Applied AI Engineer Intern | nyc | 2026-12-15 | ~just posted | 48 | [apply](https://jobs.ashbyhq.com/silnahealth.com/46da25e7-e7c7-48e2-9973-4df9fe1bcd5f) | ok |
 | Term unknown | Empire State Realty Trust | AI Intern | nyc | 2026-12-15 | ~just posted | 48 | [apply](https://jobs.lever.co/esrtreit/86ac6ccc-33d8-4130-8cf2-969a9a78c18d) | ok |
 | Spring 2027 (co-op) | Point72 | Macro Data Analyst Internship | london | 2026-12-14 | 1d old | 48 | [apply](https://boards.greenhouse.io/point72/jobs/8985097002?gh_jid=8985097002) | ok |
 | Term unknown | Analog Devices | AI/ML Research Intern - Physical Intelligence - PhD | boston | 2026-12-14 | ~1d old | 47 | [apply](https://analogdevices.wd1.myworkdayjobs.com/en-US/external/job/US-MA-Boston/AI-ML-Research-Intern--Physical-Intelligence--PhD-_R269545) | ok |
 | Term unknown | State Street | State Street Enterprise Risk Management - AI Risk Governance - Summer Internship 2027 | boston | 2026-12-14 | ~1d old | 47 | [apply](https://statestreet.wd1.myworkdayjobs.com/en-US/global/job/Boston-Massachusetts/State-Street-Enterprise-Risk-Management---AI-Risk-Governance---Summer-Internship-2027_R-802324) | ok |
-| New grad 2027 | OmegaHires | Azure Cloud Security Engineer | nyc | 2026-12-15 | ~19h old | 46 | [apply](https://omegahires.applytojob.com/apply/hTaXTmzU26/Azure-Cloud-Security-Engineer) | ok |
+| New grad 2027 | OmegaHires | Azure Cloud Security Engineer | nyc | 2026-12-15 | ~20h old | 46 | [apply](https://omegahires.applytojob.com/apply/hTaXTmzU26/Azure-Cloud-Security-Engineer) | ok |
 | Term unknown | Businessolver | Software Engineering Internship - Java - Work-from-Home | remote / remote | 2026-12-15 | ~just posted | 46 | [apply](https://www.businessolver.com/careers/openings/?gh_jid=8487756) | ok |
-| Summer 2027 | NVIDIA | Applied Physics ML Research Intern - Summer 2027 | sf bay | 2026-12-14 | ~23h old | 46 | [apply](https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Applied-Physics-ML-Research-Intern---Summer-2027_JR2031239) | ok |
-| Summer 2027 | Genentech | 2027 Summer Intern - CSCoE - AI for Drug Discovery - Machine Learning Infrastructure | sf bay | 2026-12-14 | ~23h old | 46 | [apply](https://roche.wd3.myworkdayjobs.com/en-US/rog-a2o-gene/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---CSCoE---AI-for-Drug-Discovery---Machine-Learning-Infrastructure_202612-130847) | ok |
-| Summer 2027 | Genentech | 2027 Summer Intern - AI Biology & Translation - Data Science & Statistics | sf bay | 2026-12-14 | ~23h old | 46 | [apply](https://roche.wd3.myworkdayjobs.com/en-US/rog-a2o-gene/job/South-San-Francisco/XMLNAME--2027-Summer-Intern---AI-Biology---Translation--Data-Science---Statistics_202612-131986) | ok |
+| Summer 2027 | NVIDIA | Applied Physics ML Research Intern - Summer 2027 | sf bay | 2026-12-14 | ~1d old | 46 | [apply](https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Applied-Physics-ML-Research-Intern---Summer-2027_JR2031239) | ok |
+| Summer 2027 | Genentech | 2027 Summer Intern - CSCoE - AI for Drug Discovery - Machine Learning Infrastructure | sf bay | 2026-12-14 | ~1d old | 46 | [apply](https://roche.wd3.myworkdayjobs.com/en-US/rog-a2o-gene/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---CSCoE---AI-for-Drug-Discovery---Machine-Learning-Infrastructure_202612-130847) | ok |
+| Summer 2027 | Genentech | 2027 Summer Intern - AI Biology & Translation - Data Science & Statistics | sf bay | 2026-12-14 | ~1d old | 46 | [apply](https://roche.wd3.myworkdayjobs.com/en-US/rog-a2o-gene/job/South-San-Francisco/XMLNAME--2027-Summer-Intern---AI-Biology---Translation--Data-Science---Statistics_202612-131986) | ok |
 | Summer 2027 | Genentech | 2027 Summer Machine Learning Scientist Intern - AI for Drug Discovery - AIDD | sf bay | 2026-12-14 | ~1d old | 46 | [apply](https://roche.wd3.myworkdayjobs.com/en-US/rog-a2o-gene/job/South-San-Francisco/XMLNAME-2027-Summer-Machine-Learning-Scientist-Intern---AI-for-Drug-Discovery--AIDD-_202612-130852) | ok |
 | Summer 2027 | Genentech | 2027 Summer Intern - AIBT CsCoE - Agentic AI for Drug Discovery | sf bay | 2026-12-14 | ~1d old | 46 | [apply](https://roche.wd3.myworkdayjobs.com/en-US/rog-a2o-gene/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---AIBT-CsCoE--Agentic-AI-for-Drug-Discovery-_202612-131832) | ok |
-| New grad 2027 | Walden Robotics | Member of Technical Staff - Engineer - RL and Control | boston | 2026-12-15 | 15h old | 45 | [apply](https://ats.rippling.com/walden-robotics/jobs/79d3b808-9763-4028-880e-30b5487af9d3) | ok |
-| New grad 2027 | Holman | Developer I | us nj / remote | 2026-12-14 | ~23h old | 44 | [apply](https://holmanautogroup.wd1.myworkdayjobs.com/en-US/holmanenterprisescareers/job/Remote-NJ-US/Developer-I_R0057860) | ok |
+| New grad 2027 | Walden Robotics | Member of Technical Staff - Engineer - RL and Control | boston | 2026-12-15 | 16h old | 45 | [apply](https://ats.rippling.com/walden-robotics/jobs/79d3b808-9763-4028-880e-30b5487af9d3) | ok |
+| New grad 2027 | Holman | Developer I | us nj / remote | 2026-12-14 | ~1d old | 44 | [apply](https://holmanautogroup.wd1.myworkdayjobs.com/en-US/holmanenterprisescareers/job/Remote-NJ-US/Developer-I_R0057860) | ok |
 | New grad 2027 | Kafene | Revenue Operations Automation Engineer | us in / remote | 2026-12-14 | ~2d old | 44 | [apply](https://jobs.ashbyhq.com/kafene/31972f87-adeb-482f-a44e-1af758ff1d7c/application?embed=true) | ok |
 | New grad 2027 | Lamb Weston | Associate Developer | us id / remote | 2026-12-14 | ~1d old | 44 | [apply](https://lambweston.wd1.myworkdayjobs.com/en-US/lamb_external/job/Eagle-ID-USA-Global-Headquarters/Associate-Developer_Req-272429) | ok |
 | Term unknown | Maya Hotels | AI & Automation Intern | us nc | 2026-12-15 | ~just posted | 42 | [apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=fd4ce269-65ec-4166-b8a6-1a84cd9a5db4&jobId=574355) | ok |
 | Term unknown | HERE Technologies | Intern - Physical-AI Research | chicago | 2026-12-14 | ~1d old | 42 | [apply](https://careers-here.icims.com/jobs/85991/intern---physical-ai-research/job) | ok |
 | Summer 2027 | Snap | Machine Learning Engineer Intern - Summer 2027 | la | 2026-12-14 | ~1d old | 42 | [apply](https://snapchat.wd1.myworkdayjobs.com/en-US/sourced/job/Los-Angeles-California/Machine-Learning-Engineer-Intern--Summer-2027_H127SWEMLEI) | ok |
-| Term unknown | Daimler Truck | Supply Chain Artificial Intelligence & Digital Transformation Intern | portland | 2026-12-14 | ~23h old | 42 | [apply](https://dtna.wd5.myworkdayjobs.com/en-US/dtna_affiliate/job/Portland-OR-US/Supply-Chain-Artificial-Intelligence---Digital-Transformation-Intern_DT-21054-1) | ok |
+| Term unknown | Daimler Truck | Supply Chain Artificial Intelligence & Digital Transformation Intern | portland | 2026-12-14 | ~1d old | 42 | [apply](https://dtna.wd5.myworkdayjobs.com/en-US/dtna_affiliate/job/Portland-OR-US/Supply-Chain-Artificial-Intelligence---Digital-Transformation-Intern_DT-21054-1) | ok |
 | Term unknown | Institute for Building Technology and Safety | Intern - AI Customer Contact Testing | us va | 2026-12-14 | ~1d old | 42 | [apply](https://careers-ibts.icims.com/jobs/2951/intern---ai-customer-contact-testing/job) | ok |
-| Term unknown | Intel | Agentic AI - Data Science & Analytics - Graduate Intern | portland | 2026-12-14 | ~23h old | 42 | [apply](https://intel.wd1.myworkdayjobs.com/en-US/external/job/US-Oregon-Hillsboro/Agentic-AI---Data-Science---Analytics--Graduate-Intern-_JR0290044) | ok |
+| Term unknown | Intel | Agentic AI - Data Science & Analytics - Graduate Intern | portland | 2026-12-14 | ~1d old | 42 | [apply](https://intel.wd1.myworkdayjobs.com/en-US/external/job/US-Oregon-Hillsboro/Agentic-AI---Data-Science---Analytics--Graduate-Intern-_JR0290044) | ok |
 | Term unknown | Invenergy | Intern - Applied AI - Enterprise Analytics & AI | chicago | 2026-12-14 | ~1d old | 42 | [apply](https://invenergyllc.wd1.myworkdayjobs.com/en-US/invenergycareers/job/Chicago-IL/Intern--Applied-AI--Enterprise-Analytics---AI-_R11904-1) | ok |
-| New grad 2027 | Future Technologies | Junior Engineer/Analyst | us va | 2026-12-15 | 11h old | 40 | [apply](https://secure7.saashr.com/ta/6208390.careers?ShowJob=654816043&lang=en-US) | ok |
+| New grad 2027 | Future Technologies | Junior Engineer/Analyst | us va | 2026-12-15 | 12h old | 40 | [apply](https://secure7.saashr.com/ta/6208390.careers?ShowJob=654816043&lang=en-US) | ok |
 | New grad 2027 | PathStone | Placement & Career Services Developer | us nj | 2026-12-15 | ~just posted | 40 | [apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=89066319-3d2d-43f2-88e4-ea45aa701c73&jobId=601512) | ok |
 | New grad 2027 | Dr. Squatch | Fragrance Product Developer | us ca | 2026-12-15 | ~just posted | 40 | [apply](https://job-boards.greenhouse.io/drsquatch/jobs/6294059004) | ok |
 | New grad 2027 | Barclays | Customer and Digital Data Science Graduate Programme | london | 2026-12-15 | ~1d old | 40 | [apply](https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Canary-Wharf-1-Churchill-Place/XMLNAME-2027-Customer-and-Digital---Data-Science-Graduate-Programme-London_JR-0000129330) | ok |
-| New grad 2027 | Triple Point | Junior Developer | london | 2026-12-15 | 22h old | 40 | [apply](https://job-boards.eu.greenhouse.io/triplepointllp/jobs/5073624101) | ok |
+| New grad 2027 | Triple Point | Junior Developer | london | 2026-12-15 | 23h old | 40 | [apply](https://job-boards.eu.greenhouse.io/triplepointllp/jobs/5073624101) | ok |
 | Summer 2027 | Salesforce | Summer 2027 Intern - AI Builder | nyc | 2026-12-14 | ~1d old | 40 | [apply](https://salesforce.wd12.myworkdayjobs.com/en-US/external_career_site/job/New-York---New-York/Summer-2027-Intern---AI-Builder_JR372300-1) | ok |
 | New grad 2027 | HSBC | Data Graduate | sheffield uk | 2026-12-14 | 1d old | 40 | [apply](https://apply.careers.hsbc.com/emergingtalent/job/Sheffield-Data-Graduate-S1-4NB/1379804357/?ats=successfactors) | ok |
 | Term unknown | Anduril Industries | Research Scientist, Path Planning | denver | 2026-12-14 | 1d old | 40 | [apply](https://boards.greenhouse.io/andurilindustries/jobs/5326542007?gh_jid=5326542007) | ok |
 | New grad 2027 | TXSE | Core Exchange Developer | dallas | 2026-12-14 | 1d old | 40 | [apply](https://jobs.lever.co/txse/5853e3e9-24d2-4c36-b23f-d527fa911a21/apply) | ok |
 | New grad 2027 | Scotiabank | Developer | toronto | 2026-12-14 | 1d old | 40 | [apply](https://jobs.scotiabank.com/job/Scarborough-Developer-ON-M1L4S2/606157917/?ats=successfactors) | ok |
 | New grad 2027 | SOCOTEC UK & Ireland | GIS Engineer | derby uk | 2026-12-14 | 1d old | 40 | [apply](https://jobs.smartrecruiters.com/SOCOTECUKIreland/744000166995245) | blocked |
-| New grad 2027 | American Family Insurance | Associate Technical Engineer - Data Science - Hybrid | madison | 2026-12-14 | ~23h old | 40 | [apply](https://amfam.wd1.myworkdayjobs.com/en-US/amfam-private/job/WI-Madison/Associate-Technical-Engineer---Data-Science--Hybrid-_R39916) | ok |
+| New grad 2027 | American Family Insurance | Associate Technical Engineer - Data Science - Hybrid | madison | 2026-12-14 | ~1d old | 40 | [apply](https://amfam.wd1.myworkdayjobs.com/en-US/amfam-private/job/WI-Madison/Associate-Technical-Engineer---Data-Science--Hybrid-_R39916) | ok |
 | Term unknown | Baxter | Intern - Software Systems Engineer | rtp | 2026-12-14 | ~1d old | 38 | [apply](https://baxter.wd1.myworkdayjobs.com/en-US/baxter/job/Raleigh-North-Carolina/Intern---Software-Systems-Engineer_JR-214592-1) | ok |
-| Summer 2027 | Skydio | Wireless Software Engineer Intern - Summer 2027 | sf bay | 2026-12-15 | ~19h old | 36 | [apply](https://jobs.ashbyhq.com/skydio/2282be30-b1b5-41d5-b0b3-d72215338639) | ok |
+| Summer 2027 | Skydio | Wireless Software Engineer Intern - Summer 2027 | sf bay | 2026-12-15 | ~20h old | 36 | [apply](https://jobs.ashbyhq.com/skydio/2282be30-b1b5-41d5-b0b3-d72215338639) | ok |
 | Term unknown | Corcept Therapeutics | Data Science & Engineering Intern - Market Planning & Operations | sf bay | 2026-12-15 | ~just posted | 32 | [apply](https://www.corcept.com/careers/current-opportunities/?gh_jid=6290310004) | ok |
-| Term unknown | Foot Locker | Technology - IOS Mobile Engineering - Intern | nyc | 2026-12-15 | ~19h old | 32 | [apply](https://us-corp-footlocker.icims.com/jobs/75798/job) | ok |
-| Term unknown | Xscape Photonics | Firmware Development Internship | sf bay | 2026-12-15 | ~19h old | 32 | [apply](https://www.xscapephotonics.com/join-us?gh_jid=4551491009) | ok |
+| Term unknown | Foot Locker | Technology - IOS Mobile Engineering - Intern | nyc | 2026-12-15 | ~20h old | 32 | [apply](https://us-corp-footlocker.icims.com/jobs/75798/job) | ok |
+| Term unknown | Xscape Photonics | Firmware Development Internship | sf bay | 2026-12-15 | ~20h old | 32 | [apply](https://www.xscapephotonics.com/join-us?gh_jid=4551491009) | ok |
 | Term unknown | Keysight Technologies | Software Verification Engineering Intern | us ca | 2026-12-15 | ~just posted | 32 | [apply](https://careers-keysight.icims.com/jobs/61986/job) | ok |
 | Term unknown | Neptune Medical | FPGA & Embedded Vision Engineer Co-op | sf bay | 2026-12-15 | ~just posted | 32 | [apply](https://job-boards.greenhouse.io/neptunemedical/jobs/4764895005) | ok |
-| Term unknown | Unisys | Software Engineer Intern | us mn | 2026-12-14 | ~23h old | 32 | [apply](https://unisys.wd5.myworkdayjobs.com/en-US/external/job/Eagan-MN-United-States-of-America/Software-Engineer-Intern_REQ575422) | ok |
+| Term unknown | Unisys | Software Engineer Intern | us mn | 2026-12-14 | ~1d old | 32 | [apply](https://unisys.wd5.myworkdayjobs.com/en-US/external/job/Eagan-MN-United-States-of-America/Software-Engineer-Intern_REQ575422) | ok |
 | Term unknown | KLA | Software Engineering Intern - Tooling Analytics & Automation | detroit | 2026-12-14 | ~1d old | 32 | [apply](https://kla.wd1.myworkdayjobs.com/en-US/search/job/Ann-Arbor-MI/Software-Engineering-Intern---Tooling-Analytics---Automation_2643517-1) | - |
 | Term unknown | Trimble | Hardware/Software Test Engineer Intern | us oh | 2026-12-14 | ~1d old | 32 | [apply](https://trimble.wd1.myworkdayjobs.com/en-US/trimblecareers/job/US---OH-Dayton/Hardware-Software-Test-Engineer-Intern_R58763) | ok |
 | Summer 2027 | Snap | Software Engineer Intern - Summer 2027 | la | 2026-12-14 | ~1d old | 32 | [apply](https://snapchat.wd1.myworkdayjobs.com/en-US/sourced/job/Los-Angeles-California/Software-Engineer-Intern--Summer-2027_H127SWEI) | ok |
 | Term unknown | Intel | Software Engineer Undergraduate Intern | portland | 2026-12-14 | ~1d old | 32 | [apply](https://intel.wd1.myworkdayjobs.com/en-US/external/job/US-Oregon-Hillsboro/Software-Engineer-Undergraduate-Intern_JR0290009) | ok |
 | Term unknown | Northrop Grumman | 2027 Software Engineer Intern - Baltimore MD | us md | 2026-12-14 | ~1d old | 32 | [apply](https://ngc.wd1.myworkdayjobs.com/en-US/northrop_grumman_external_site/job/United-States-Maryland-Linthicum/XMLNAME-2027-Software-Engineer-Intern---Baltimore-MD_R10264008) | ok |
 | Term unknown | Baxter | Intern - R&D Software | rtp | 2026-12-14 | ~1d old | 32 | [apply](https://baxter.wd1.myworkdayjobs.com/en-US/baxter/job/Raleigh-North-Carolina/Intern--R-D-Software_JR-214588-1) | ok |
-| Term unknown | RAVE Aerospace | Intern - Manufacturing Software Engineering | us ca | 2026-12-14 | ~23h old | 32 | [apply](https://apply.workable.com/raveaerospace/j/D583C1C288/) | ok |
+| Term unknown | RAVE Aerospace | Intern - Manufacturing Software Engineering | us ca | 2026-12-14 | ~1d old | 32 | [apply](https://apply.workable.com/raveaerospace/j/D583C1C288/) | ok |
 | Term unknown | Angi | Data Engineering Intern | denver | 2026-12-15 | ~just posted | 30 | [apply](https://jobs.ashbyhq.com/angi/e8e186ed-5d32-4783-9c6a-7d5ad706a531) | ok |
-| Summer 2027 | Infleqtion | Summer 2027 Embedded Systems Intern - Distributed Online Decoders | denver | 2026-12-14 | ~23h old | 30 | [apply](https://apply.workable.com/coldquanta/j/27D1E1EC6A/) | ok |
-| Summer 2027 | Infleqtion | Summer 2027 Embedded Systems Intern - Time-Sensitive Networks | denver | 2026-12-14 | ~23h old | 30 | [apply](https://apply.workable.com/coldquanta/j/08C5925B21/) | ok |
-| Term unknown | CSL | ECP Co-Op - Data Engineering | us pa | 2026-12-14 | ~23h old | 30 | [apply](https://csl.wd1.myworkdayjobs.com/en-US/csl_external/job/Americas-US-PA-King-of-Prussia-CSL-Behring/ECP-Co-Op---Data-Engineering_R-294916) | ok |
-| Summer 2027 | Infleqtion | Summer 2027 Embedded Systems Intern - Hardware Acceleration for QEC | denver | 2026-12-14 | ~23h old | 30 | [apply](https://apply.workable.com/coldquanta/j/588EF5FDD7/) | ok |
+| Summer 2027 | Infleqtion | Summer 2027 Embedded Systems Intern - Distributed Online Decoders | denver | 2026-12-14 | ~1d old | 30 | [apply](https://apply.workable.com/coldquanta/j/27D1E1EC6A/) | ok |
+| Summer 2027 | Infleqtion | Summer 2027 Embedded Systems Intern - Time-Sensitive Networks | denver | 2026-12-14 | ~1d old | 30 | [apply](https://apply.workable.com/coldquanta/j/08C5925B21/) | ok |
+| Term unknown | CSL | ECP Co-Op - Data Engineering | us pa | 2026-12-14 | ~1d old | 30 | [apply](https://csl.wd1.myworkdayjobs.com/en-US/csl_external/job/Americas-US-PA-King-of-Prussia-CSL-Behring/ECP-Co-Op---Data-Engineering_R-294916) | ok |
+| Summer 2027 | Infleqtion | Summer 2027 Embedded Systems Intern - Hardware Acceleration for QEC | denver | 2026-12-14 | ~1d old | 30 | [apply](https://apply.workable.com/coldquanta/j/588EF5FDD7/) | ok |
 | Summer 2027 | Air Space Intelligence | Software Engineer Intern - Summer '27 | boston | 2026-12-15 | ~just posted | 29 | [apply](https://jobs.ashbyhq.com/airspace-intelligence.com/210a7893-d9e1-4f75-9efb-cbe7879ed018) | ok |
-| Summer 2027 | Motorola Solutions | Software Development Intern - Summer 2027 Internship | us ut / remote | 2026-12-14 | ~23h old | 28 | [apply](https://motorolasolutions.wd5.myworkdayjobs.com/en-US/careers/job/Utah-Remote-Work/Software-Development-Intern---Summer-2027-Internship_R70446) | ok |
-| Summer 2027 | Lucid Motors | Intern, IT Applications Engineering, Summer 2027 | sf bay | 2026-12-15 | 5h old | 24 | [apply](https://lucidmotors.com/careers/search/5290760007?gh_jid=5290760007) | ok |
+| Summer 2027 | Motorola Solutions | Software Development Intern - Summer 2027 Internship | us ut / remote | 2026-12-14 | ~1d old | 28 | [apply](https://motorolasolutions.wd5.myworkdayjobs.com/en-US/careers/job/Utah-Remote-Work/Software-Development-Intern---Summer-2027-Internship_R70446) | ok |
+| Summer 2027 | Lucid Motors | Intern, IT Applications Engineering, Summer 2027 | sf bay | 2026-12-15 | 6h old | 24 | [apply](https://lucidmotors.com/careers/search/5290760007?gh_jid=5290760007) | ok |
 | Summer 2027 | Freddie Mac | Software Engineering and Data Intern - Summer 2027 | dc metro | 2026-12-14 | ~1d old | 24 | [apply](https://freddiemac.wd5.myworkdayjobs.com/en-US/external/job/McLean-VA/Software-Engineering-and-Data-Intern---Summer-2027_JR17892) | ok |
-| Summer 2027 | Infleqtion | Summer 2027 Software Engineering Intern | madison | 2026-12-14 | ~23h old | 24 | [apply](https://apply.workable.com/coldquanta/j/762CA7A812/) | ok |
-| Summer 2027 | Infleqtion | Summer 2027 Software Engineering Intern | denver | 2026-12-14 | ~23h old | 24 | [apply](https://apply.workable.com/coldquanta/j/C9C9A6A200/) | ok |
-| Summer 2027 | Medpace | Data Engineer Intern - Summer 2027 | us oh | 2026-12-15 | ~19h old | 22 | [apply](https://uscareers-medpace.icims.com/jobs/14444/job) | ok |
+| Summer 2027 | Infleqtion | Summer 2027 Software Engineering Intern | madison | 2026-12-14 | ~1d old | 24 | [apply](https://apply.workable.com/coldquanta/j/762CA7A812/) | ok |
+| Summer 2027 | Infleqtion | Summer 2027 Software Engineering Intern | denver | 2026-12-14 | ~1d old | 24 | [apply](https://apply.workable.com/coldquanta/j/C9C9A6A200/) | ok |
+| Summer 2027 | Medpace | Data Engineer Intern - Summer 2027 | us oh | 2026-12-15 | ~20h old | 22 | [apply](https://uscareers-medpace.icims.com/jobs/14444/job) | ok |
 | Summer 2027 | Booz Allen | University - 2027 Summer Games Data Scientist Intern - Atlanta - GA | atlanta | 2026-12-14 | ~1d old | 22 | [apply](https://bah.wd1.myworkdayjobs.com/en-US/bah_jobs/job/Atlanta-GA/University--2027-Summer-Games-Data-Scientist-Intern_R0248140) | ok |
 | Term unknown | Airbus | Long-term Internship - Engineering Applications Developer | us ks | 2026-12-14 | ~1d old | 20 | [apply](https://ag.wd3.myworkdayjobs.com/en-US/airbus/job/Wichita-KS/Long-term-Internship---Engineering-Applications-Developer_JR10458337) | ok |
 | Summer 2027 | Red Bull | 2027 Internship - Summer - Data Science | us nj | 2026-12-15 | ~just posted | 12 | [apply](https://jobs.smartrecruiters.com/RedBull/744000167090889-2027-internship-summer-data-science?oga=true) | blocked |
-| Summer 2027 | CACI | Application Developer Intern - Summer 2027 | us va | 2026-12-14 | ~23h old | 12 | [apply](https://caci.wd1.myworkdayjobs.com/en-US/external/job/King-George-VA-US/Application-Developer-Intern---Summer-2027_336149) | ok |
+| Summer 2027 | CACI | Application Developer Intern - Summer 2027 | us va | 2026-12-14 | ~1d old | 12 | [apply](https://caci.wd1.myworkdayjobs.com/en-US/external/job/King-George-VA-US/Application-Developer-Intern---Summer-2027_336149) | ok |
 | Summer 2027 | CIBC | 2027 Summer Intern Data Science and Reporting | chicago | 2026-12-14 | ~1d old | 12 | [apply](https://cibc.wd3.myworkdayjobs.com/en-US/campus/job/Chicago-IL/XMLNAME-2027-Summer-Intern--Data-Science-and-Reporting_2620124) | - |
-| New grad 2027 | Amazon | Applied Scientist | boston | 2026-12-15 | 4h old | 0 | [apply](https://amazon.jobs/en/jobs/10630464/applied-scientist-amazon-cryptographic-libraries-amazon-cryptographic-libraries) | blocked |
+| New grad 2027 | Amazon | Applied Scientist | boston | 2026-12-15 | 5h old | 0 | [apply](https://amazon.jobs/en/jobs/10630464/applied-scientist-amazon-cryptographic-libraries-amazon-cryptographic-libraries) | blocked |
 | New grad 2027 | KLA | AI Deep Learning and Image Processing Engineer | sf bay | 2026-12-15 | ~1d old | 0 | [apply](https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/AI-Deep-Learning-and-Image-Processing-Engineer_2638582) | ok |
 | New grad 2027 | Samsung | Research Scientist | london | 2026-12-15 | ~1d old | 0 | [apply](https://sec.wd3.myworkdayjobs.com/Samsung_Careers/job/5060-Station-Road-Cambridge-United-Kingdom/Research-Scientist_R122971) | ok |
 | New grad 2027 | January | Applied Scientist - Machine Learning | nyc | 2026-12-14 | ~2d old | 0 | [apply](https://jobs.ashbyhq.com/january/26901465-0cd7-4d2d-a201-318b46037c90/application?embed=true) | ok |
@@ -199,7 +199,7 @@ _120 of these carry a `~` age: the source states a whole day or a date, so membe
 | Excellus BCBS | College Intern - Innovation & AI Cohort - Fall 2026 - Multiple Openings | us ny | 2026-08-20 | ~117d old | 70 | [apply](https://lthc.wd1.myworkdayjobs.com/en-US/excellusbcbscareers/job/Rochester/College-Intern---Innovation---AI-Cohort---Fall-2026--Multiple-Openings-_JR103880-2) | ok |
 | Univera Healthcare | College Intern - AI Engineering - Fall 2026 - Multiple Openings | us ny | 2026-08-20 | ~117d old | 70 | [apply](https://lthc.wd1.myworkdayjobs.com/en-US/univerahealthcarecareers/job/Rochester/College-Intern---AI-Engineering---Fall-2026--Multiple-Openings-_JR103879-1) | ok |
 | Univera Healthcare | College Intern - Innovation & AI Cohort - Fall 2026 - Multiple Openings | us ny | 2026-08-20 | ~117d old | 70 | [apply](https://lthc.wd1.myworkdayjobs.com/en-US/univerahealthcarecareers/job/Rochester/College-Intern---Innovation---AI-Cohort---Fall-2026--Multiple-Openings-_JR103880-1) | ok |
-| Raytheon | Fall 2026 - Intern/Coop: Machine Learning Researcher | us ct | 2026-08-06 | ~131d old | 70 | [apply](https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-CT-EAST-HARTFORD-RTRC-K--411-Silver-Ln--RTRC-K/Fall-2026--Intern-Coop--Machine-Learning-Researcher_01864471) | - |
+| Raytheon | Fall 2026 - Intern/Coop: Machine Learning Researcher | us ct | 2026-08-06 | ~132d old | 70 | [apply](https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-CT-EAST-HARTFORD-RTRC-K--411-Silver-Ln--RTRC-K/Fall-2026--Intern-Coop--Machine-Learning-Researcher_01864471) | - |
 | Otter Products | AI Intern - Fall 2026 | us co | 2026-08-06 | ~131d old | 70 | [apply](https://careers-otterproducts.icims.com/jobs/6912/ai-intern-%28fall-2026%29/job) | ok |
 | GITAI | Field-Deployed Software Engineering Intern - Fall 2026 / Spring 2027 | la | 2026-09-29 | ~77d old | 68 | [apply](https://job-boards.greenhouse.io/gitai/jobs/5437128008) | ok |
 | NobleReach | Applied AI Intern - Fall 2026 | dc metro | 2026-08-25 | ~112d old | 66 | [apply](https://jobs.lever.co/noblereach/6f767cb8-0ea6-4dcf-beb0-cd2c5b004fcf) | ok |
@@ -359,10 +359,10 @@ _120 of these carry a `~` age: the source states a whole day or a date, so membe
 | MFS | Spring 2027 Systems Engineering - Cloud Technologies Co-Op - January - June | boston | 2026-10-06 | ~70d old | 71 | [apply](https://mfs.wd1.myworkdayjobs.com/en-US/mfs-careers/job/Boston/Spring-2027-Systems-Engineering---Cloud-Technologies-Co-Op--January---June-_MFS-231989) | ok |
 | GE Aerospace | SaaS - Flight Analytics Platform - Data Science Co-op - Spring 2027 | austin | 2026-09-21 | ~85d old | 71 | [apply](https://geaerospace.wd5.myworkdayjobs.com/en-US/ge_externalsite/job/Austin/SaaS---Flight-Analytics-Platform---Data-Science-Co-op---Spring-2027_R5040450-2) | ok |
 | DMC Engineering | Entry Level Software Engineer - Mines Spring 2027 | seattle | 2026-12-11 | 4d old | 70 | [apply](https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5508984008) | ok |
-| CDPHP | College Intern - Spring 2027 - AI Engineering - Multiple Openings Available | us ny | 2026-12-09 | ~5d old | 70 | [apply](https://lthc.wd1.myworkdayjobs.com/en-US/cdphpcareers/job/Rochester/College-Intern---Spring-2027---AI-Engineering--Multiple-Openings-Available-_JR104463) | ok |
-| Lifetime Benefit Solutions | College Intern - Spring 2027 - AI Engineering - Multiple Openings Available | us ny | 2026-12-09 | ~5d old | 70 | [apply](https://lthc.wd1.myworkdayjobs.com/en-US/lifetimebenefitsolutionscareers/job/Rochester/College-Intern---Spring-2027---AI-Engineering--Multiple-Openings-Available-_JR104463-3) | ok |
-| Univera Healthcare | College Intern - Spring 2027 - AI Engineering - Multiple Openings Available | us ny | 2026-12-09 | ~5d old | 70 | [apply](https://lthc.wd1.myworkdayjobs.com/en-US/univerahealthcarecareers/job/Rochester/College-Intern---Spring-2027---AI-Engineering--Multiple-Openings-Available-_JR104463-1) | ok |
-| Excellus BCBS | College Intern - Spring 2027 - AI Engineering - Multiple Openings Available | us ny | 2026-12-09 | ~5d old | 70 | [apply](https://lthc.wd1.myworkdayjobs.com/en-US/excellusbcbscareers/job/Rochester/College-Intern---Spring-2027---AI-Engineering--Multiple-Openings-Available-_JR104463-2) | ok |
+| CDPHP | College Intern - Spring 2027 - AI Engineering - Multiple Openings Available | us ny | 2026-12-09 | ~6d old | 70 | [apply](https://lthc.wd1.myworkdayjobs.com/en-US/cdphpcareers/job/Rochester/College-Intern---Spring-2027---AI-Engineering--Multiple-Openings-Available-_JR104463) | ok |
+| Lifetime Benefit Solutions | College Intern - Spring 2027 - AI Engineering - Multiple Openings Available | us ny | 2026-12-09 | ~6d old | 70 | [apply](https://lthc.wd1.myworkdayjobs.com/en-US/lifetimebenefitsolutionscareers/job/Rochester/College-Intern---Spring-2027---AI-Engineering--Multiple-Openings-Available-_JR104463-3) | ok |
+| Univera Healthcare | College Intern - Spring 2027 - AI Engineering - Multiple Openings Available | us ny | 2026-12-09 | ~6d old | 70 | [apply](https://lthc.wd1.myworkdayjobs.com/en-US/univerahealthcarecareers/job/Rochester/College-Intern---Spring-2027---AI-Engineering--Multiple-Openings-Available-_JR104463-1) | ok |
+| Excellus BCBS | College Intern - Spring 2027 - AI Engineering - Multiple Openings Available | us ny | 2026-12-09 | ~6d old | 70 | [apply](https://lthc.wd1.myworkdayjobs.com/en-US/excellusbcbscareers/job/Rochester/College-Intern---Spring-2027---AI-Engineering--Multiple-Openings-Available-_JR104463-2) | ok |
 | Noblis | Spring 2027 Internship - AI/ML Research Intern | us | 2026-11-25 | ~20d old | 70 | [apply](https://jobs-noblis.icims.com/jobs/28841/job) | ok |
 | Carnegie Mellon University | Cyber AI Engineering Intern - Spring 2027 | pittsburgh | 2026-11-13 | ~32d old | 70 | [apply](https://cmu.wd115.myworkdayjobs.com/en-US/sei/job/Pittsburgh-PA/Cyber-AI-Engineering-Intern--Spring-2027-_2025346-2) | - |
 | SharkNinja | Spring 2027: AI/Sharks Applied AI & Analytics Co-op - January to June | miami | 2026-11-07 | ~38d old | 70 | [apply](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4725275006) | ok |
@@ -556,7 +556,7 @@ _120 of these carry a `~` age: the source states a whole day or a date, so membe
 | Torc Robotics | ML Engineer - I - MLOps Framework | remote / remote | 2026-08-26 | ~111d old | 76 | [apply](https://job-boards.greenhouse.io/torcrobotics/jobs/8728723002) | ok |
 | Vercel | Software Engineer - Data Platform | nyc | 2026-08-25 | ~112d old | 76 | [apply](https://job-boards.greenhouse.io/vercel/jobs/6161129004) | ok |
 | OmegaHires | AI/ML Engineer | remote / remote | 2026-08-06 | ~131d old | 76 | [apply](http://omegahires.applytojob.com/apply/AF3M50p31k/AIML-Engineer) | ok |
-| Roblox | Machine Learning Engineer – Early Career | sf bay | 2026-12-15 | 7h old | 74 | [apply](https://careers.roblox.com/jobs/8486186?gh_jid=8486186) | blocked |
+| Roblox | Machine Learning Engineer – Early Career | sf bay | 2026-12-15 | 8h old | 74 | [apply](https://careers.roblox.com/jobs/8486186?gh_jid=8486186) | blocked |
 | Apple | Software Developer - AI Development Workflows | sf bay | 2026-12-12 | ~3d old | 74 | [apply](https://jobs.apple.com/en-us/details/200699328-3956) | blocked |
 | Qualcomm | Machine Learning Engineer - Model Optimization & Quantization - Machine Learning Engineering | sf bay | 2026-12-09 | 6d old | 74 | [apply](https://qualcomm.eightfold.ai/careers/job/446720702341) | ok |
 | Uber | Machine Learning Engineer I - Semantics - AV Labs | sf bay | 2026-12-08 | ~7d old | 74 | [apply](https://www.uber.com/global/en/careers/list/305884) | ? |
@@ -706,15 +706,15 @@ _120 of these carry a `~` age: the source states a whole day or a date, so membe
 | ByteDance | Research Scientist Graduate - ML Recommendation Systems | sf bay | 2026-08-07 | 130d old | 74 | [apply](https://jobs.bytedance.com/en/position/7670850283815160069/detail) | ok |
 | ByteDance | Large Language Model Inference System Engineer New Grad - Applied Machine Learning | sf bay | 2026-08-07 | 130d old | 74 | [apply](https://jobs.bytedance.com/en/position/7667726338627356933/detail) | ok |
 | Clera | Founding AI Engineer | sf bay | 2026-08-07 | ~130d old | 74 | [apply](https://jobs.ashbyhq.com/clera/cac2629b-73dc-4445-b9c2-6c1f9c938b7f) | ok |
-| DataVisor | Data Scientist - AI Solutions | sf bay | 2026-08-06 | ~131d old | 74 | [apply](https://apply.workable.com/datavisor-jobs/j/FC5ABB4A50/) | ok |
-| TikTok | Machine Learning Engineer Graduate - E-Commerce Recommendation Live - 2027 Start | sf bay | 2026-08-06 | ~131d old | 74 | [apply](https://lifeattiktok.com/search/7670285495593273605) | ok |
+| DataVisor | Data Scientist - AI Solutions | sf bay | 2026-08-06 | ~132d old | 74 | [apply](https://apply.workable.com/datavisor-jobs/j/FC5ABB4A50/) | ok |
+| TikTok | Machine Learning Engineer Graduate - E-Commerce Recommendation Live - 2027 Start | sf bay | 2026-08-06 | ~132d old | 74 | [apply](https://lifeattiktok.com/search/7670285495593273605) | ok |
 | ByteDance | LLM/AI Operations Development Engineer Graduate - Data Center Networking | sf bay | 2026-08-06 | 131d old | 74 | [apply](https://jobs.bytedance.com/en/position/7670773781477394741/detail) | ok |
 | ServiceNow | Software Engineer - Agentic AI Harness & Quality - Moveworks | sf bay | 2026-08-06 | ~131d old | 74 | [apply](https://jobs.smartrecruiters.com/ServiceNow/744000141814009-software-engineer-agentic-ai-harness-quality-moveworks?oga=true) | blocked |
 | HP | AI Software Engineer - HP IQ | sf bay | 2026-08-06 | ~131d old | 74 | [apply](https://hp.wd5.myworkdayjobs.com/en-US/externalcareersite/job/San-Francisco-California-United-States-of-America/AI-Software-Engineer---HP-IQ_3163597-2) | - |
 | KLA | Artificial Intelligence Engineer | sf bay | 2026-08-05 | ~132d old | 74 | [apply](https://kla.wd1.myworkdayjobs.com/en-US/search/job/Milpitas-CA/AI-engineer_2638674-1) | - |
 | TikTok | Machine Learning Engineer Graduate - E-Commerce Recommendation/Search Alliance - 2027 Start - PhD | sf bay | 2026-08-04 | ~133d old | 74 | [apply](https://lifeattiktok.com/search/7669908897587824949) | ok |
 | Google | Research Engineer - Polaris | sf bay | 2026-12-14 | 1d old | 72 | [apply](https://www.google.com/about/careers/applications/jobs/results/93417524359504582) | ok |
-| NVIDIA | Research Scientist - Advanced Packaging - PhD New College Grad 2027 | sf bay | 2026-12-09 | ~5d old | 72 | [apply](https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Research-Scientist--Advanced-Packaging---PhD-New-College-Grad-2027_JR2031378) | ok |
+| NVIDIA | Research Scientist - Advanced Packaging - PhD New College Grad 2027 | sf bay | 2026-12-09 | ~6d old | 72 | [apply](https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Research-Scientist--Advanced-Packaging---PhD-New-College-Grad-2027_JR2031378) | ok |
 | Upwind | Backend Engineer | remote / remote | 2026-12-04 | ~11d old | 72 | [apply](https://www.upwind.io/careers/backend-engineer-11-677) | - |
 | Affirm | Software Engineer I - Backend | remote / remote | 2026-12-04 | ~11d old | 72 | [apply](https://job-boards.greenhouse.io/affirm/jobs/8222697003) | ok |
 | Affirm | Software Engineer I - Fullstack - Disputes Platform | remote / remote | 2026-12-02 | ~13d old | 72 | [apply](https://job-boards.greenhouse.io/affirm/jobs/8221921003) | ok |
@@ -731,7 +731,7 @@ _120 of these carry a `~` age: the source states a whole day or a date, so membe
 | EliseAI | Junior Research Scientist | sf bay | 2026-11-10 | ~35d old | 72 | [apply](https://jobs.ashbyhq.com/EliseAI/2c7b711e-2fd2-439f-a3da-f9ac435e900a) | ok |
 | Salesforce | AI Labs Rotational Fellow | seattle | 2026-11-10 | ~36d old | 72 | [apply](https://salesforce.wd12.myworkdayjobs.com/Futureforce_NewGradRoles/job/California---San-Francisco/AI-Labs-Rotational-Fellowship--Emerging-Talent_JR367643) | - |
 | Latent Labs | Research Scientist | sf bay | 2026-11-07 | ~38d old | 72 | [apply](https://jobs.ashbyhq.com/latentlabs/c7f36b7f-23ef-4c67-beca-c6e074f516a2) | ok |
-| TikTok | Research Engineer - Agentic Video Editing | sf bay | 2026-11-05 | 39d old | 72 | [apply](https://lifeattiktok.com/search/7704036750285867269) | ok |
+| TikTok | Research Engineer - Agentic Video Editing | sf bay | 2026-11-05 | 40d old | 72 | [apply](https://lifeattiktok.com/search/7704036750285867269) | ok |
 | Polished Snow | Research Engineer - Inference | sf bay | 2026-11-03 | ~43d old | 72 | [apply](https://jobs.ashbyhq.com/plsn/fc551b74-07b0-4dfe-b830-d4c437995100/application?embed=true) | ok |
 | Databricks | Software Engineer - New Grad (2027 Start) - London | london | 2026-11-02 | 43d old | 72 | [apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8847747002) | ok |
 | Databricks | Software Engineer New Grad | london | 2026-11-02 | 43d old | 72 | [apply](https://boards.greenhouse.io/embed/job_app?token=8847747002) | ok |
@@ -801,19 +801,19 @@ _120 of these carry a `~` age: the source states a whole day or a date, so membe
 | ByteDance | Machine Learning Engineer Graduate - AML-Engine-Orchestration | seattle | 2026-08-11 | 126d old | 72 | [apply](https://jobs.bytedance.com/en/position/7672383576726276405/detail) | ok |
 | ByteDance | Visual Generation & Multimodal Evaluation Machine Learning Engineer Graduate | seattle | 2026-08-11 | 126d old | 72 | [apply](https://jobs.bytedance.com/en/position/7672392998189959429/detail) | ok |
 | T-Mobile | Associate AI Engineer | seattle | 2026-08-11 | ~127d old | 72 | [apply](https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Associate-AI-Engineer_REQ368120) | ok |
-| TikTok | Machine Learning Engineer Graduate - E-Commerce Recommendation Live - 2027 Start | seattle | 2026-08-06 | ~131d old | 72 | [apply](https://lifeattiktok.com/search/7670285949553707317) | ok |
+| TikTok | Machine Learning Engineer Graduate - E-Commerce Recommendation Live - 2027 Start | seattle | 2026-08-06 | ~132d old | 72 | [apply](https://lifeattiktok.com/search/7670285949553707317) | ok |
 | TikTok | Machine Learning Engineer Graduate - E-Commerce Recommendation Live - 2027 Start - PhD | seattle | 2026-08-05 | ~132d old | 72 | [apply](https://lifeattiktok.com/search/7670283981954746677) | ok |
 | TikTok | Machine Learning Engineer Graduate - E-Commerce Recommendation/Search Alliance - 2027 Start - PhD | seattle | 2026-08-04 | ~133d old | 72 | [apply](https://lifeattiktok.com/search/7669909088788138245) | ok |
 | Databricks | Software Engineer - New Grad, Distributed Data Systems (2027 Start) | seattle | 2023-08-04 | 1229d old | 72 | [apply](https://databricks.com/company/careers/open-positions/job?gh_jid=6865704002) | ? |
 | Seattle Children's Hospital | Research Scientist I - Heczey Lab | seattle | 2026-12-11 | ~4d old | 70 | [apply](https://seattlechildrens.wd5.myworkdayjobs.com/en-US/external/job/Seattle-WA/Research-Scientist-I---Heczey-Lab_R265531) | ok |
 | University of Washington | Research Scientist 1 - UW Virology Lab - Temporary | seattle | 2026-12-11 | ~4d old | 70 | [apply](https://uw.wd5.myworkdayjobs.com/en-US/uwhires/job/Seattle-WA/Research-Scientist-1--UW-Virology-Lab--One-Year-Appointment-_REQ-0000131297) | ok |
 | PayPal | Backend Engineer - Fraud Protection | sf bay | 2026-12-11 | ~4d old | 70 | [apply](https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/San-Jose-California-United-States-of-America/Backend-Engineer--Fraud-Protection_R0139331) | ok |
-| Zoox | Software Systems Engineer - Software Health and Complexity | sf bay | 2026-12-10 | ~4d old | 70 | [apply](https://jobs.lever.co/zoox/a1ae2adb-7f66-44fd-b72a-08ae1fa2cbe3) | ok |
+| Zoox | Software Systems Engineer - Software Health and Complexity | sf bay | 2026-12-10 | ~5d old | 70 | [apply](https://jobs.lever.co/zoox/a1ae2adb-7f66-44fd-b72a-08ae1fa2cbe3) | ok |
 | Internet Brands | Associate AI Software Engineer | la | 2026-12-10 | 5d old | 70 | [apply](https://jobs.jobvite.com/internetbrands/job/oLz8AfwM?nl=1&nl=1&fr=false) | ok |
-| Cisco | Software Engineer Full Stack / Backend I - Full Time - United States | sf bay | 2026-12-09 | ~5d old | 70 | [apply](https://cisco.wd5.myworkdayjobs.com/en-US/cisco_careers/job/San-Jose-California-US/Software-Engineer-Full-Stack---Backend-I--Full-Time----United-States_2023935-1) | ok |
-| ASML | Software QA Engineer - Platform | sf bay | 2026-12-09 | ~5d old | 70 | [apply](https://asml.wd3.myworkdayjobs.com/en-US/asmlext1/job/San-Jose-CA-USA/Software-QA-Engineer---Platform_J-00360730) | ok |
+| Cisco | Software Engineer Full Stack / Backend I - Full Time - United States | sf bay | 2026-12-09 | ~6d old | 70 | [apply](https://cisco.wd5.myworkdayjobs.com/en-US/cisco_careers/job/San-Jose-California-US/Software-Engineer-Full-Stack---Backend-I--Full-Time----United-States_2023935-1) | ok |
+| ASML | Software QA Engineer - Platform | sf bay | 2026-12-09 | ~6d old | 70 | [apply](https://asml.wd3.myworkdayjobs.com/en-US/asmlext1/job/San-Jose-CA-USA/Software-QA-Engineer---Platform_J-00360730) | ok |
 | Uber | Software Engineer I - AV Labs - Platform | sf bay | 2026-12-08 | ~7d old | 70 | [apply](https://www.uber.com/global/en/careers/list/305890) | ? |
-| Amazon | Applied Scientist I - Amazon Lists | seattle | 2026-12-08 | ~6d old | 70 | [apply](https://www.amazon.jobs/jobs/10626301/apply) | blocked |
+| Amazon | Applied Scientist I - Amazon Lists | seattle | 2026-12-08 | ~7d old | 70 | [apply](https://www.amazon.jobs/jobs/10626301/apply) | blocked |
 | Amazon | Applied Scientist - Automated Vehicle Testing | seattle | 2026-12-04 | ~11d old | 70 | [apply](https://www.amazon.jobs/jobs/10621352/apply) | blocked |
 | NVIDIA | Backend Compiler Engineer - New College Grad 2026 | sf bay | 2026-12-02 | ~13d old | 70 | [apply](https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Backend-Compiler-Engineer---New-College-Grad-2026_JR2021242) | ok |
 | NewsBreak | Data Infrastructure Engineer New Grad | sf bay | 2026-12-01 | 14d old | 70 | [apply](https://job-boards.greenhouse.io/newsbreak/jobs/4735078006) | - |
@@ -924,11 +924,11 @@ _120 of these carry a `~` age: the source states a whole day or a date, so membe
 | Ema | AI Resident | sf bay | 2026-07-31 | 137d old | 70 | [apply](https://jobs.ashbyhq.com/ema/0b289403-c2a2-4544-b244-5e9e042af883/application?embed=true) | ok |
 | TikTok | Research Scientist - Generative AI Graduate - Intelligent Creation - Global Frontier Tech Recruitment Program - 2027 Start - PhD | sf bay | 2026-07-30 | ~138d old | 70 | [apply](https://lifeattiktok.com/search/7668206301950642437) | ok |
 | Airbnb | Machine Learning Engineer - Relevance and Personalization | us in / remote | 2026-07-01 | 167d old | 70 | [apply](https://careers.airbnb.com/positions/7708224?gh_jid=7708224) | ok |
-| Provectus | Junior AI Engineer | nyc | 2026-12-15 | ~19h old | 68 | [apply](https://jobs.lever.co/provectus/0ace7e70-b83d-44e1-b895-b9176662fbf2) | ok |
+| Provectus | Junior AI Engineer | nyc | 2026-12-15 | ~20h old | 68 | [apply](https://jobs.lever.co/provectus/0ace7e70-b83d-44e1-b895-b9176662fbf2) | ok |
 | Capgemini | Junior AI-Native Software Engineer | nyc | 2026-12-14 | 1d old | 68 | [apply](https://careers.capgemini.com/job/New-York-Junior-AI-Native-Software-Engineer/1466031033/?ats=successfactors) | ok |
 | eClerx | AI Engineer | nyc | 2026-12-14 | 1d old | 68 | [apply](https://fa-ewji-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/86124) | ok |
-| Citi | Forward Deployed AI Engineer - Mortgage - Officer | nyc | 2026-12-09 | ~5d old | 68 | [apply](https://citi.wd5.myworkdayjobs.com/en-US/2/job/New-York-New-York-United-States/Forward-Deployed-AI-Engineer--Mortgage--Officer_261013843-1) | ok |
-| Citi | Forward Deployed AI Engineer - Credit - Officer | nyc | 2026-12-09 | ~5d old | 68 | [apply](https://citi.wd5.myworkdayjobs.com/en-US/2/job/New-York-New-York-United-States/Forward-Deployed-AI-Engineer--Credit--Officer_261013844) | ok |
+| Citi | Forward Deployed AI Engineer - Mortgage - Officer | nyc | 2026-12-09 | ~6d old | 68 | [apply](https://citi.wd5.myworkdayjobs.com/en-US/2/job/New-York-New-York-United-States/Forward-Deployed-AI-Engineer--Mortgage--Officer_261013843-1) | ok |
+| Citi | Forward Deployed AI Engineer - Credit - Officer | nyc | 2026-12-09 | ~6d old | 68 | [apply](https://citi.wd5.myworkdayjobs.com/en-US/2/job/New-York-New-York-United-States/Forward-Deployed-AI-Engineer--Credit--Officer_261013844) | ok |
 | Artefact | AI Applied Engineer Jr | nyc | 2026-12-08 | ~7d old | 68 | [apply](https://job-boards.greenhouse.io/artefactlinkedin/jobs/8977340002) | ok |
 | Kaltura | AI GTM Engineer | nyc | 2026-12-08 | ~7d old | 68 | [apply](https://www.comeet.com/jobs/kaltura/E2.00D/ai-gtm-engineer/44.67D) | ok |
 | Machina Cognita Technologies | Junior Machine Learning Engineer | san diego | 2026-12-07 | ~9d old | 68 | [apply](https://jobs.ashbyhq.com/machinacognita/d1eb1bee-f888-4af2-8933-e4425ee6556d/application?embed=true) | ok |
@@ -1055,7 +1055,7 @@ _120 of these carry a `~` age: the source states a whole day or a date, so membe
 | GitHub | Software Engineer I - Managed Identity | remote / remote | 2026-12-15 | ~just posted | 66 | [apply](https://www.github.careers/careers-home/jobs/9615) | ok |
 | CoW DAO | Software/Data Engineer | remote / remote | 2026-12-15 | ~1d old | 66 | [apply](https://jobs.ashbyhq.com/cow-dao/c4e8320d-9032-4777-84d5-95abc29f8ad8/application?embed=true) | ok |
 | Weekday AI | Software Engineer - AI Expert | us in / remote | 2026-12-14 | 1d old | 66 | [apply](https://apply.workable.com/weekday-1/j/06CE642BF0/apply) | ok |
-| Home Depot | Machine Learning 2 - Remote | us la / remote | 2026-12-09 | ~5d old | 66 | [apply](https://homedepot.wd5.myworkdayjobs.com/en-US/careerdepot/job/LOUISIANA---VIRTUAL---LA01/Machine-Learning-2--Remote-_Req200423) | ok |
+| Home Depot | Machine Learning 2 - Remote | us la / remote | 2026-12-09 | ~6d old | 66 | [apply](https://homedepot.wd5.myworkdayjobs.com/en-US/careerdepot/job/LOUISIANA---VIRTUAL---LA01/Machine-Learning-2--Remote-_Req200423) | ok |
 | Pathward | Software Engineer I - Req 1330 | remote / remote | 2026-12-08 | ~7d old | 66 | [apply](https://job-boards.greenhouse.io/pathward/jobs/6275418004) | ok |
 | Home Depot | Software Engineer II - AI/ML | us ga / remote | 2026-12-04 | ~11d old | 66 | [apply](https://homedepot.wd5.myworkdayjobs.com/en-US/careerdepot/job/GEORGIA---VIRTUAL---GA01/Software-Engineer-II---AI-ML_Req200671) | ok |
 | Coinbase | Software Engineer | remote / remote | 2026-12-03 | ~12d old | 66 | [apply](https://www.coinbase.com/careers/positions/8431792?gh_jid=8431792) | ok |
@@ -1198,22 +1198,22 @@ _120 of these carry a `~` age: the source states a whole day or a date, so membe
 | Vertex | Stem Cell Research Scientist | boston | 2026-08-31 | ~106d old | 65 | [apply](https://vrtx.wd501.myworkdayjobs.com/en-US/vertex_careers/job/Boston-MA/Stem-Cell-Research-Scientist_REQ-29934) | ok |
 | Vertex | Computational Genomics Research Scientist | boston | 2026-08-27 | ~110d old | 65 | [apply](https://vrtx.wd501.myworkdayjobs.com/en-US/vertex_careers/job/Boston-MA/Computational-Genomics-Research-Scientist_REQ-29977) | ok |
 | Lila Sciences | Research Scientist I/II - Computational Organic Electronics | boston | 2026-08-22 | ~115d old | 65 | [apply](https://job-boards.greenhouse.io/lilasciences/jobs/4376824009) | ok |
-| Roblox | (2027) Security Software Engineer, Early Career | sf bay | 2026-12-15 | 7h old | 64 | [apply](https://careers.roblox.com/jobs/8431693?gh_jid=8431693) | blocked |
+| Roblox | (2027) Security Software Engineer, Early Career | sf bay | 2026-12-15 | 8h old | 64 | [apply](https://careers.roblox.com/jobs/8431693?gh_jid=8431693) | blocked |
 | Radical Health | Software Engineer | sf bay | 2026-12-15 | ~1d old | 64 | [apply](https://jobs.ashbyhq.com/radical-health/b45a4041-309a-4086-ad51-ecba054f2d9c/application?embed=true) | ok |
-| Roblox | Frontend Software Engineer – Early Career | sf bay | 2026-12-15 | 7h old | 64 | [apply](https://careers.roblox.com/jobs/8430269?gh_jid=8430269) | blocked |
-| Roblox | (2027) Engine Software Engineer, Early Career | sf bay | 2026-12-15 | 7h old | 64 | [apply](https://careers.roblox.com/jobs/8435831?gh_jid=8435831) | blocked |
+| Roblox | Frontend Software Engineer – Early Career | sf bay | 2026-12-15 | 8h old | 64 | [apply](https://careers.roblox.com/jobs/8430269?gh_jid=8430269) | blocked |
+| Roblox | (2027) Engine Software Engineer, Early Career | sf bay | 2026-12-15 | 8h old | 64 | [apply](https://careers.roblox.com/jobs/8435831?gh_jid=8435831) | blocked |
 | Super Micro Computer | Software Engineer - Switch Design | sf bay | 2026-12-14 | 1d old | 64 | [apply](https://jobs.supermicro.com/job/San-Jose-Software-Engineer-Switch-Design-Cali/1458631000/?ats=successfactors) | ok |
 | Labcorp | Associate Data Scientist | remote / remote | 2026-12-14 | ~1d old | 64 | [apply](https://labcorp.wd1.myworkdayjobs.com/en-US/external/job/USA---Remote---Michigan---Eastern-Time/Associate-Data-Scientist_2642402) | ok |
 | RingCentral | Software Engineer - Full Time; Multiple Openings | sf bay | 2026-12-11 | ~4d old | 64 | [apply](https://ringcentral.wd1.myworkdayjobs.com/en-US/ringcentral_careers/job/Belmont-California/Software-Engineer--Full-Time--Multiple-Openings-_R078903) | ok |
 | Trinzic | Entry Level Software Engineer - Flight Software and Computer Vision | sf bay | 2026-12-11 | ~5d old | 64 | [apply](https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Moffett-Field-California/Entry-Level-Software-Engineer---Flight-Software-and-Computer-Vision_R3002155-1) | ok |
 | Cybernetic Labs | Software Engineer New Grad - Product | sf bay | 2026-12-11 | ~5d old | 64 | [apply](https://jobs.ashbyhq.com/netic/6186933a-249f-4700-a690-ebc621a24baf/application?embed=true) | ok |
 | Snap | Software Engineer 3 - Augmented Reality | sf bay | 2026-12-11 | ~5d old | 64 | [apply](https://snapchat.wd1.myworkdayjobs.com/sourced/job/Los-Angeles-California/Software-Engineer--Augmented-Reality--Level-3_R0047766) | - |
-| Roblox | Software Engineer - Identity and Access Management | sf bay | 2026-12-11 | ~3d old | 64 | [apply](https://careers.roblox.com/jobs/8402973?gh_jid=8402973) | blocked |
+| Roblox | Software Engineer - Identity and Access Management | sf bay | 2026-12-11 | ~4d old | 64 | [apply](https://careers.roblox.com/jobs/8402973?gh_jid=8402973) | blocked |
 | AgentDynamics | Forward Deployed Software Engineer – Early Career | sf bay | 2026-12-10 | ~6d old | 64 | [apply](https://jobs.ashbyhq.com/agentdynamics/b96f5d3b-7c7d-4715-b2c5-bddc32e9f346/application?embed=true) | ok |
 | Apple | AR/VR Applications Engineer - VisionOS Spatial Media - Vision Products Software | sf bay | 2026-12-10 | 5d old | 64 | [apply](https://jobs.apple.com/en-us/details/200698930) | blocked |
-| Netic | Software Engineer - Product - New Grad | sf bay | 2026-12-10 | ~4d old | 64 | [apply](https://jobs.ashbyhq.com/netic/6186933a-249f-4700-a690-ebc621a24baf) | ok |
-| Uniphore | Software Engineer | sf bay | 2026-12-09 | ~5d old | 64 | [apply](https://uniphore.wd503.myworkdayjobs.com/en-US/uniphore/job/USA---CA---Palo-Alto/Software-Engineer_JR101245-1) | ok |
-| ByteDance | Software Engineer Graduate - GPU Resource Efficiency | sf bay | 2026-12-08 | 6d old | 64 | [apply](https://jobs.bytedance.com/en/position/7717152533458979125/detail) | ok |
+| Netic | Software Engineer - Product - New Grad | sf bay | 2026-12-10 | ~5d old | 64 | [apply](https://jobs.ashbyhq.com/netic/6186933a-249f-4700-a690-ebc621a24baf) | ok |
+| Uniphore | Software Engineer | sf bay | 2026-12-09 | ~6d old | 64 | [apply](https://uniphore.wd503.myworkdayjobs.com/en-US/uniphore/job/USA---CA---Palo-Alto/Software-Engineer_JR101245-1) | ok |
+| ByteDance | Software Engineer Graduate - GPU Resource Efficiency | sf bay | 2026-12-08 | 7d old | 64 | [apply](https://jobs.bytedance.com/en/position/7717152533458979125/detail) | ok |
 | PayPal | Software Engineer - Backend Python | nyc | 2026-12-07 | ~8d old | 64 | [apply](https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/New-York-City-New-York-United-States-of-America/Software-Engineer--Backend-Python_R0139265) | ok |
 | Pure Storage | Software Engineer - Hyperscale CI and Testfleet Support | sf bay | 2026-12-07 | 8d old | 64 | [apply](https://job-boards.greenhouse.io/purestorage/jobs/8442717) | ok |
 | Apple | Home Energy Software Engineer | sf bay | 2026-12-07 | 8d old | 64 | [apply](https://jobs.apple.com/en-us/details/200693245) | blocked |
@@ -1237,7 +1237,7 @@ _120 of these carry a `~` age: the source states a whole day or a date, so membe
 | Skydio | Autonomy Software Engineer | sf bay | 2026-12-01 | ~14d old | 64 | [apply](https://jobs.ashbyhq.com/skydio/a48fe41b-030b-4f11-bf25-df7446151854) | ok |
 | Ford Motor Company | Software & Embedded Engineering - Talent Pipeline - Early Career Program - Advanced EV | sf bay | 2026-11-30 | ~15d old | 64 | [apply](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/72607) | ok |
 | Marvell | Software/Firmware Engineer - Early Career - Dec 2026/Jan 2027 Start | sf bay | 2026-11-30 | ~15d old | 64 | [apply](https://marvell.wd1.myworkdayjobs.com/en-US/marvellcareers2/job/Santa-Clara-CA/Software-Firmware-Engineer---Early-Career_2604933-2) | ok |
-| Microsoft | AI Model Security Researcher | seattle | 2026-11-30 | ~14d old | 64 | [apply](https://apply.careers.microsoft.com/careers/job/1970393557109488) | blocked |
+| Microsoft | AI Model Security Researcher | seattle | 2026-11-30 | ~15d old | 64 | [apply](https://apply.careers.microsoft.com/careers/job/1970393557109488) | blocked |
 | Marvell | Software/Firmware Engineer - Early Career | sf bay | 2026-11-27 | ~18d old | 64 | [apply](https://marvell.wd1.myworkdayjobs.com/en-US/marvellcareers/job/Santa-Clara-CA/Software-Firmware-Engineer---Early-Career_2604933) | ok |
 | CHEP | Software Developer - Applications | sf bay | 2026-11-27 | ~19d old | 64 | [apply](https://brambles.wd5.myworkdayjobs.com/en-US/Brambles_Careers/job/Santa-Clara-California-USA/Software-Developer---Applications_JR25540) | ok |
 | Parallel Web Systems | Early Career Software Engineer - Developer Experience | sf bay | 2026-11-25 | ~21d old | 64 | [apply](https://jobs.ashbyhq.com/parallel/8b4ff118-444c-425a-b33b-f38d8338d87c/application?embed=true) | ok |
@@ -1248,7 +1248,7 @@ _120 of these carry a `~` age: the source states a whole day or a date, so membe
 | ServiceNow | Assoc Software Engineer | sf bay | 2026-11-21 | ~24d old | 64 | [apply](https://jobs.smartrecruiters.com/ServiceNow/744000162837679-assoc-software-engineer?oga=true) | blocked |
 | Zscaler | Software Development Engineer | sf bay | 2026-11-20 | 25d old | 64 | [apply](https://job-boards.greenhouse.io/zscaler/jobs/5283494007) | ok |
 | OKX | Software Engineer - Card | sf bay | 2026-11-20 | ~25d old | 64 | [apply](https://job-boards.greenhouse.io/okx/jobs/8209722003) | ok |
-| Apple | AR/VR Software Engineer - Spatial System UI - Vision Products Software | sf bay | 2026-11-19 | 25d old | 64 | [apply](https://jobs.apple.com/en-us/details/200696147) | blocked |
+| Apple | AR/VR Software Engineer - Spatial System UI - Vision Products Software | sf bay | 2026-11-19 | 26d old | 64 | [apply](https://jobs.apple.com/en-us/details/200696147) | blocked |
 | Cadence Design Systems | Software Engineer Recent Grad - Verification IP Team | sf bay | 2026-11-19 | ~27d old | 64 | [apply](https://cadence.wd1.myworkdayjobs.com/University_Talent_NCG/job/SAN-JOSE/Software-Engineering--Verification-IP-Team--Recent-Grad-2026-_R55884) | ok |
 | Kira Learning | Software Engineer Entry Level | sf bay | 2026-11-18 | ~28d old | 64 | [apply](https://jobs.ashbyhq.com/kira/d92f1ac9-1abb-448c-b039-22643d9bb8a7/application?embed=true) | ok |
 | Cresta | Applied Data Scientist | remote / remote | 2026-11-18 | ~27d old | 64 | [apply](https://job-boards.greenhouse.io/cresta/jobs/5486727008) | ok |
@@ -1271,7 +1271,7 @@ _120 of these carry a `~` age: the source states a whole day or a date, so membe
 | Amazon | Software Development Engineer 1 - Inference models optimization - AWS Neuron Inference | sf bay | 2026-11-11 | 34d old | 64 | [apply](https://amazon.jobs/en/jobs/10598223/software-development-engineer-i-inference-models-optimization-aws-neuron-inference) | blocked |
 | Ande | Software Engineer – Early Career - AI | nyc | 2026-11-07 | ~39d old | 64 | [apply](https://jobs.ashbyhq.com/ande/8ff8145e-8040-4a7a-a90c-cc1fdc36deb1/application?embed=true) | ok |
 | Verkada | Software Engineer - Computer Vision | sf bay | 2026-11-06 | ~39d old | 64 | [apply](https://job-boards.greenhouse.io/verkada/jobs/5283644007) | ok |
-| Amazon | Software Development Engineer - SoC Hardware Abstraction Layer | sf bay | 2026-11-05 | 39d old | 64 | [apply](https://amazon.jobs/en/jobs/10598432/software-development-engineer-soc-hal) | blocked |
+| Amazon | Software Development Engineer - SoC Hardware Abstraction Layer | sf bay | 2026-11-05 | 40d old | 64 | [apply](https://amazon.jobs/en/jobs/10598432/software-development-engineer-soc-hal) | blocked |
 | Meta | Research Scientist - Central Applied Science | sf bay | 2026-11-04 | ~41d old | 64 | [apply](https://www.metacareers.com/jobs/1768080781159715) | blocked |
 | Hewlett Packard Enterprise | Software Engineer 2 - Wireless Access Point Development | sf bay | 2026-11-04 | ~41d old | 64 | [apply](https://hpe.wd5.myworkdayjobs.com/en-US/acjobsite/job/Cupertino-California-United-States-of-America/Software-Engineer-2---Wireless-Access-Point-Development_1217742-3) | - |
 | Microchip Technology | Engineer 1 - Software | sf bay | 2026-11-04 | ~42d old | 64 | [apply](https://wd5.myworkdaysite.com/recruiting/microchiphr/External/job/CA---San-Jose---3850-N-First-St/Engineer-I---Software_R4657-26) | ok |
@@ -1283,7 +1283,7 @@ _120 of these carry a `~` age: the source states a whole day or a date, so membe
 | Applied Intuition | Software Engineer - Sunnyvale - CA | sf bay | 2026-11-03 | ~42d old | 64 | [apply](https://jobs.ashbyhq.com/applied/48bab48f-c708-40b6-ac2c-36bb704287b3) | ok |
 | Amazon | Software Development Engineer - Embedded systems - Amazon Leo - Early Career - 2027 - US | seattle | 2026-11-03 | ~42d old | 64 | [apply](https://www.amazon.jobs/jobs/10598021/apply) | blocked |
 | Anduril | Space Orbital Software Engineer | orange county | 2026-11-02 | 43d old | 64 | [apply](https://boards.greenhouse.io/andurilindustries/jobs/5236290007) | ok |
-| Google | Software Engineer 2 – Early Career | sf bay | 2026-11-01 | 43d old | 64 | [apply](https://www.google.com/about/careers/applications/jobs/results/109116638069957318) | ok |
+| Google | Software Engineer 2 – Early Career | sf bay | 2026-11-01 | 44d old | 64 | [apply](https://www.google.com/about/careers/applications/jobs/results/109116638069957318) | ok |
 | Handshake | Software Engineer I - Promotions | sf bay | 2026-10-31 | ~45d old | 64 | [apply](https://jobs.ashbyhq.com/handshake/c2cea12b-4dba-4782-ac2d-279c6865a4b7) | ok |
 | Blue River Technology | Embedded Software Engineer - Cameras & CI | sf bay | 2026-10-31 | ~45d old | 64 | [apply](https://www.bluerivertechnology.com/job/?gh_jid=8337794) | ok |
 | Roblox | (2027) Senior Software Engineer - Data Acquisition PhD Early Career | sf bay | 2026-10-30 | 46d old | 64 | [apply](https://careers.roblox.com/jobs/8315883?gh_jid=8315883) | blocked |
@@ -1399,7 +1399,7 @@ _120 of these carry a `~` age: the source states a whole day or a date, so membe
 | TikTok | Software Development Engineer in Test - Multiple Positions | sf bay | 2026-09-09 | ~97d old | 64 | [apply](https://lifeattiktok.com/search/7683245091641411845) | ok |
 | Anysphere | Software Engineer New Grad - 2027 | sf bay | 2026-09-09 | 97d old | 64 | [apply](https://jobs.ashbyhq.com/cursor/164e27cd-289e-4bcd-8aaf-5280e75c5ed6/application?embed=true) | - |
 | Hover | Security Software Engineer | sf bay | 2026-09-09 | ~97d old | 64 | [apply](https://hover.to/job-posts/8187357/?gh_jid=8187357) | ok |
-| Nexthop.ai | Software Engineer New Grad - Hardware Diagnostics | sf bay | 2026-09-08 | 98d old | 64 | [apply](https://nexthopai.bamboohr.com/careers/107/) | ok |
+| Nexthop.ai | Software Engineer New Grad - Hardware Diagnostics | sf bay | 2026-09-08 | 99d old | 64 | [apply](https://nexthopai.bamboohr.com/careers/107/) | ok |
 | AiPrise | Software Engineer 1 | sf bay | 2026-09-04 | 102d old | 64 | [apply](https://jobs.ashbyhq.com/aiprise/baf8a79b-d035-4bc1-8b12-4ef48e0257ba/application?embed=true) | ok |
 | Coherent | Software and Data | sf bay | 2026-09-04 | 102d old | 64 | [apply](https://hcwp.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2013607) | ok |
 | ID.me | Software Development Engineer New Grad | sf bay | 2026-09-04 | 102d old | 64 | [apply](https://job-boards.greenhouse.io/idmeuniversityrecruiting/jobs/7980382003) | ok |
@@ -1497,7 +1497,7 @@ _120 of these carry a `~` age: the source states a whole day or a date, so membe
 | TikTok | World Model Research Scientist - Intelligent Creation - Global Frontier Tech Recruitment Program - 2027 Start - PhD | sf bay | 2026-07-30 | ~138d old | 64 | [apply](https://lifeattiktok.com/search/7668207217544677685) | ok |
 | TikTok | Multimodal Generative AI Research Scientist - Intelligent Creation - Global Frontier Tech Recruitment Program - 2027 Start - PhD | seattle | 2026-07-30 | ~138d old | 64 | [apply](https://lifeattiktok.com/search/7668206857737455877) | ok |
 | Pipe17 | Junior Software Engineer - AI-Native - SEATTLE ONLY | seattle | 2026-07-24 | ~144d old | 64 | [apply](https://job-boards.greenhouse.io/pipe17/jobs/4717950005) | ok |
-| Apple | Embedded Systems Engineer | austin | 2026-12-15 | ~19h old | 63 | [apply](https://jobs.apple.com/en-us/details/200698884-0157) | blocked |
+| Apple | Embedded Systems Engineer | austin | 2026-12-15 | ~20h old | 63 | [apply](https://jobs.apple.com/en-us/details/200698884-0157) | blocked |
 | PayPal | Software Engineer - Backend Python | austin | 2026-12-04 | ~11d old | 63 | [apply](https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Austin-Texas-United-States-of-America/Software-Engineer--Backend-Python_R0139314) | - |
 | Base Power Company | Software Engineer - Backend | austin | 2026-11-25 | ~20d old | 63 | [apply](https://jobs.ashbyhq.com/base-power/23bc4e94-d63c-4933-926b-edcb69138410) | ok |
 | WHOOP | Software Engineer I - Backend - Growth | boston | 2026-11-10 | ~35d old | 63 | [apply](https://jobs.ashbyhq.com/whoop/d31312c2-236a-45f1-8da7-61a7ca8d1622) | ok |
@@ -1514,13 +1514,13 @@ _120 of these carry a `~` age: the source states a whole day or a date, so membe
 | Silicon Labs | DevOps Platform Engineer | austin | 2026-08-31 | ~106d old | 63 | [apply](https://silabs.wd1.myworkdayjobs.com/en-US/siliconlabscareers/job/Austin/DevOps-Platform-Engineer_21029-1) | ok |
 | Apple | Software Engineer - Information Systems and Technology - Early Career | austin | 2026-08-11 | 126d old | 63 | [apply](https://jobs.apple.com/en-us/details/200677377) | blocked |
 | Flexcompute | Software Engineer - Infrastructure | boston | 2026-08-07 | 130d old | 63 | [apply](https://apply.workable.com/flexcompute/j/143ECD1848/apply) | ok |
-| Haskell | Construction Technology Specialist - AI Researcher | us fl | 2026-12-15 | 10h old | 62 | [apply](https://careers.haskell.com/jobs/8832?icims=1&lang=en-us) | - |
+| Haskell | Construction Technology Specialist - AI Researcher | us fl | 2026-12-15 | 11h old | 62 | [apply](https://careers.haskell.com/jobs/8832?icims=1&lang=en-us) | - |
 | DMA | AI Solutions Engineer | us in | 2026-12-14 | ~1d old | 62 | [apply](https://dmainc.wd5.myworkdayjobs.com/en-US/dma/job/Fort-Wayne-IN/AI-Solutions-Engineer_REQ826) | ok |
 | Ryan | Full Stack AI Engineer | washington | 2026-12-14 | 1d old | 62 | [apply](https://ryan.wd1.myworkdayjobs.com/RyanCareers/job/Plano/Full-Stack-AI-Engineer_R0019979-1) | ok |
 | Qnity | AI Productivity and Engineering Specialist | us de | 2026-12-14 | ~2d old | 62 | [apply](https://qnity.wd503.myworkdayjobs.com/Jobs/job/Wimington-Delaware/AI-Productivity-and-Engineering-Specialist_254363W-1) | ok |
-| Amazon | Software Dev Engineer II - AMZ10563933 | seattle | 2026-12-14 | ~23h old | 62 | [apply](https://www.amazon.jobs/jobs/10628822/apply) | blocked |
+| Amazon | Software Dev Engineer II - AMZ10563933 | seattle | 2026-12-14 | ~1d old | 62 | [apply](https://www.amazon.jobs/jobs/10628822/apply) | blocked |
 | Conagra Brands | Associate Automation & AI Engineer | us ne | 2026-12-14 | ~1d old | 62 | [apply](https://conagrabrands.wd1.myworkdayjobs.com/en-US/careers_us/job/Omaha-Nebraska/Associate-Automation---AI-Engineer_Req-041581-1) | ok |
-| Amazon | Software Dev Engineer II - AMZ10563993 | seattle | 2026-12-14 | ~23h old | 62 | [apply](https://www.amazon.jobs/jobs/10628823/apply) | blocked |
+| Amazon | Software Dev Engineer II - AMZ10563993 | seattle | 2026-12-14 | ~1d old | 62 | [apply](https://www.amazon.jobs/jobs/10628823/apply) | blocked |
 | Sompo International Holdings | AI Solutions Developer Trainee | london | 2026-12-14 | ~2d old | 62 | [apply](https://endurance.wd103.myworkdayjobs.com/SompoInternational/job/London-United-Kingdom/AI-Solutions-Developer-Trainee_R5160) | ok |
 | SEL | Associate Software Engineer - AI/ML | dc metro | 2026-12-14 | ~1d old | 62 | [apply](https://selinc.wd1.myworkdayjobs.com/en-US/sel/job/Washington---Pullman/Associate-Software-Engineer---AI-ML_2026-21421) | ok |
 | DMC Engineering | Entry Level Software Engineer - University of Dayton | seattle | 2026-12-11 | 4d old | 62 | [apply](https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5509058008) | ok |
@@ -1532,13 +1532,13 @@ _120 of these carry a `~` age: the source states a whole day or a date, so membe
 | Broadview Federal Credit Union | AI Context Engineer | us ny | 2026-12-10 | ~6d old | 62 | [apply](https://broadviewfcu.wd1.myworkdayjobs.com/broadviewfcucareers/job/Albany-NY/AI-Context-Engineer_R4254-1) | ok |
 | Mayo Clinic | Associate AI/ML Engineer | us mn | 2026-12-10 | 5d old | 62 | [apply](https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/390863) | ok |
 | AAA Club Alliance | Entry Level Data Scientist | orange county | 2026-12-09 | ~7d old | 62 | [apply](https://ace.wd5.myworkdayjobs.com/careers/job/Costa-Mesa-CA/Entry-Level-Data-Scientist_JR202640731) | ok |
-| Broadview FCU | AI Context Engineer | us ny | 2026-12-09 | ~5d old | 62 | [apply](https://broadviewfcu.wd1.myworkdayjobs.com/en-US/broadviewfcucareers/job/Albany-NY/AI-Context-Engineer_R4254-1) | ok |
+| Broadview FCU | AI Context Engineer | us ny | 2026-12-09 | ~6d old | 62 | [apply](https://broadviewfcu.wd1.myworkdayjobs.com/en-US/broadviewfcucareers/job/Albany-NY/AI-Context-Engineer_R4254-1) | ok |
 | Esri | Software Development Engineer I - AI Assistant - ArcGIS Enterprise | us ca | 2026-12-09 | ~6d old | 62 | [apply](https://www.esri.com/careers/5309833007?gh_jid=5309833007) | ok |
 | Elanco | Graduate Engineer – AI Enablement & Platform Engineering | us in | 2026-12-09 | ~7d old | 62 | [apply](https://elanco.wd5.myworkdayjobs.com/en-US/External_Career/job/Indianapolis-IN/Analyst-Business-Support-IT_R0028231-1) | ok |
 | SpaceX | AI Software Engineer - Starship Launch Engineering | us tx | 2026-12-09 | ~6d old | 62 | [apply](https://boards.greenhouse.io/spacex/jobs/8979474002?gh_jid=8979474002) | ok |
 | Amazon | Forward Deployed Engineer – Software Engineer Early Career | seattle | 2026-12-09 | 6d old | 62 | [apply](https://amazon.jobs/en/jobs/10624864/forward-deployed-engineer-aws-sde-early-career-us-gov-cleared-2027) | blocked |
 | DFX5 | AI Engineer | alberta canada | 2026-12-09 | 6d old | 62 | [apply](https://dfx5hq.bamboohr.com/careers/68/) | ok |
-| Oklahoma State Government | Systems Analyst II - AI & Automation | us ok | 2026-12-09 | ~5d old | 62 | [apply](https://okgov.wd1.myworkdayjobs.com/en-US/okgovjobs/job/Oklahoma-County/Systems-Analyst-II---AI---Automation_JR68897) | ok |
+| Oklahoma State Government | Systems Analyst II - AI & Automation | us ok | 2026-12-09 | ~6d old | 62 | [apply](https://okgov.wd1.myworkdayjobs.com/en-US/okgovjobs/job/Oklahoma-County/Systems-Analyst-II---AI---Automation_JR68897) | ok |
 | Sinclair | Associate Engineer - Software Development | seattle | 2026-12-09 | 6d old | 62 | [apply](https://edyy.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2002/job/17757) | ok |
 | Caterpillar | Physical AI and Construction Autonomy: Robotics - Simulation and Software Engineering | us il | 2026-12-09 | ~7d old | 62 | [apply](https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Irving-Texas/Physical-AI-and-Construction-Autonomy--Robotics--Simulation-and-Software-Engineering_R0000409026) | ok |
 | Little Caesars Enterprises | Applied AI Engineer 1 | detroit | 2026-12-08 | ~8d old | 62 | [apply](https://ilitch.wd5.myworkdayjobs.com/lc/job/Detroit-MI/Applied-AI-Engineer-I_R9639) | ok |
@@ -1548,7 +1548,7 @@ _120 of these carry a `~` age: the source states a whole day or a date, so membe
 | Amazon | Software Dev Engineer II - AMZ27736.1 | seattle | 2026-12-08 | ~7d old | 62 | [apply](https://www.amazon.jobs/jobs/10623945/apply) | blocked |
 | Caterpillar | Physical AI and Construction Autonomy: Robotics - Simulation and Software Engineering | dallas | 2026-12-08 | ~7d old | 62 | [apply](https://cat.wd5.myworkdayjobs.com/en-US/caterpillarcareers/job/Irving-Texas/Physical-AI-and-Construction-Autonomy--Robotics--Simulation-and-Software-Engineering_R0000409026) | ok |
 | Persona AI | Engineer I - Machine Learning | houston | 2026-12-08 | ~7d old | 62 | [apply](https://jobs.ashbyhq.com/persona.ai/1835440e-bd08-4c06-a0f5-4865017c7376) | ok |
-| Veros Credit | Data Scientist | orange county | 2026-12-08 | ~6d old | 62 | [apply](https://careers-veroscredit.icims.com/jobs/3398/data-scientist/job) | ok |
+| Veros Credit | Data Scientist | orange county | 2026-12-08 | ~7d old | 62 | [apply](https://careers-veroscredit.icims.com/jobs/3398/data-scientist/job) | ok |
 | Persona AI | Machine Learning Engineer 1 | houston | 2026-12-08 | ~8d old | 62 | [apply](https://jobs.ashbyhq.com/persona.ai/1835440e-bd08-4c06-a0f5-4865017c7376/application?embed=true) | ok |
 | Wolters Kluwer | AI Software Engineer | us ny | 2026-12-08 | ~8d old | 62 | [apply](https://wk.wd3.myworkdayjobs.com/en-US/External/job/USA---Babylon-NY/AI-Software-Engineer_R0060906) | ok |
 | Affirm | Software Engineer 1 - Backend - Edge Traffic | us in / remote | 2026-12-07 | 8d old | 62 | [apply](https://job-boards.greenhouse.io/affirm/jobs/8208526003) | ok |
@@ -1590,7 +1590,7 @@ _120 of these carry a `~` age: the source states a whole day or a date, so membe
 | Howmet Aerospace | AI Engineer | pittsburgh | 2026-11-24 | 21d old | 62 | [apply](https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/120703) | ok |
 | Lockheed Martin | A/AI Machine Learning Engineering - junior career | us fl / remote | 2026-11-24 | ~21d old | 62 | [apply](https://lockheedmartin.eightfold.ai/careers/job/996478143379) | ok |
 | Ryan | Full Stack AI Engineer - May 2027 Grads | dallas | 2026-11-24 | ~21d old | 62 | [apply](https://ryan.wd1.myworkdayjobs.com/en-US/ryancareers/job/Plano/Full-Stack-AI-Engineer_R0019979-1) | ok |
-| Serko | Software Engineer 1 | seattle | 2026-11-23 | 21d old | 62 | [apply](https://apply.workable.com/serko-ltd/j/2BD3D4F4DE/apply) | ok |
+| Serko | Software Engineer 1 | seattle | 2026-11-23 | 22d old | 62 | [apply](https://apply.workable.com/serko-ltd/j/2BD3D4F4DE/apply) | ok |
 | GlobalFoundries | Corporate Application Engineer - Physical AI - 2027 New College Graduate | dallas | 2026-11-23 | ~22d old | 62 | [apply](https://globalfoundries.wd1.myworkdayjobs.com/en-US/external/job/Richardson/Corporate-Application-Engineer--Physical-AI--2027-New-College-Graduate-_JR-2605627) | ok |
 | CACI | AI/ML Engineer | us pa | 2026-11-23 | ~22d old | 62 | [apply](https://caci.wd1.myworkdayjobs.com/en-US/external/job/King-of-Prussia-PA-US/AI-ML-Engineer_335293) | ok |
 | SpaceX | Software Engineer - Ground Network - Starlink | seattle | 2026-11-23 | ~22d old | 62 | [apply](https://boards.greenhouse.io/spacex/jobs/8958880002?gh_jid=8958880002) | ok |
@@ -1611,7 +1611,7 @@ _120 of these carry a `~` age: the source states a whole day or a date, so membe
 | SpaceX | Software Engineer - Alerts - Starlink | seattle | 2026-11-19 | ~26d old | 62 | [apply](https://boards.greenhouse.io/spacex/jobs/8948735002?gh_jid=8948735002) | ok |
 | Accenture | Entry Level Technology Development Program - Full-Time AI Native Analyst - NAELFY27 | chicago | 2026-11-19 | ~26d old | 62 | [apply](https://accenture.wd103.myworkdayjobs.com/en-US/accenturecareers/job/IL---Chicago/Entry-Level-Technology-Development-Program---Full-Time-AI-Native-Analyst---NAELFY27_R00372691) | ok |
 | Specialized | Early Career Analyst - AI Planning & Category Operations | us ca | 2026-11-19 | ~26d old | 62 | [apply](https://specialized.wd5.myworkdayjobs.com/en-US/specialized_external_career_site/job/United-States-CA-Morgan-Hill-Office/Early-Career-Analyst--AI-Planning---Category-Operations_R0012123) | ok |
-| Omnimed | ML Developer - Junior or Intermediate | cookshire eaton qc canada | 2026-11-19 | 25d old | 62 | [apply](https://omnimed.bamboohr.com/careers/73/) | ok |
+| Omnimed | ML Developer - Junior or Intermediate | cookshire eaton qc canada | 2026-11-19 | 26d old | 62 | [apply](https://omnimed.bamboohr.com/careers/73/) | ok |
 | GlobalFoundries | AI/ML Device Modeling Engineer - 2027 New College Graduate | us tx | 2026-11-19 | ~26d old | 62 | [apply](https://globalfoundries.wd1.myworkdayjobs.com/en-US/external/job/USA---Texas---Austin/AI-Enabled-Device-Modeling_JR-2606083) | ok |
 | Boston Scientific | Health AI Engineer 1 - Data Science & Business Intelligence | us ma | 2026-11-18 | 27d old | 62 | [apply](https://bostonscientific.eightfold.ai/careers/job/563602813942507) | ok |
 | Amazon | Software Engineer - Commerce | seattle | 2026-11-18 | ~27d old | 62 | [apply](https://www.amazon.jobs/jobs/10607724/apply) | blocked |
@@ -1626,11 +1626,11 @@ _120 of these carry a `~` age: the source states a whole day or a date, so membe
 | Tandem Diabetes Care | Embedded Software Engineer I | san diego / remote | 2026-11-17 | ~28d old | 62 | [apply](https://tandemdiabetes.wd12.myworkdayjobs.com/en-US/tandemdiabetes/job/Remote---San-Diego-CA/Embedded-Software-Engineer-I_JR101708-1) | ok |
 | OmegaHires | Snowflake Data Engineer - Cortex AI | nashville | 2026-11-17 | ~28d old | 62 | [apply](https://omegahires.applytojob.com/apply/neQq3X1J6w/Snowflake-Data-Engineer-Cortex-AI) | ok |
 | FSP | Graduate AI Consultant | glasgow uk | 2026-11-17 | 28d old | 62 | [apply](https://fsp.bamboohr.com/careers/329/) | ok |
-| Arcadion | Junior AI Developer | toronto | 2026-11-17 | 27d old | 62 | [apply](https://arcadion.bamboohr.com/careers/52/) | ok |
+| Arcadion | Junior AI Developer | toronto | 2026-11-17 | 28d old | 62 | [apply](https://arcadion.bamboohr.com/careers/52/) | ok |
 | Microsoft | Software Engineer Agentic Security | seattle | 2026-11-16 | 29d old | 62 | [apply](https://apply.careers.microsoft.com/careers/job/1970393557074643) | blocked |
 | Roblox | (2027) Data Scientist - PhD Early Career - Safety | sf bay | 2026-11-16 | 29d old | 62 | [apply](https://careers.roblox.com/jobs/8384186?gh_jid=8384186) | blocked |
-| Senstar | Machine Learning Developer | toronto | 2026-11-16 | 28d old | 62 | [apply](https://senstar.bamboohr.com/careers/183/) | ok |
-| Flexspring | AI Model Training and Deployment Developer New Grad | montreal | 2026-11-16 | 28d old | 62 | [apply](https://flexspring.bamboohr.com/careers/71/) | ok |
+| Senstar | Machine Learning Developer | toronto | 2026-11-16 | 29d old | 62 | [apply](https://senstar.bamboohr.com/careers/183/) | ok |
+| Flexspring | AI Model Training and Deployment Developer New Grad | montreal | 2026-11-16 | 29d old | 62 | [apply](https://flexspring.bamboohr.com/careers/71/) | ok |
 | NVIDIA | Deep Learning Framework Communications Engineer New Grad | us | 2026-11-14 | ~32d old | 62 | [apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Deep-Learning-Framework-Communications-Engineer---New-College-Grad-2026_JR2026129-1) | ok |
 | Triumph Arcade | Data Engineer | sf bay | 2026-11-14 | ~31d old | 62 | [apply](https://jobs.ashbyhq.com/triumph-arcade/8863c7e0-60a5-4775-b15b-d0e46329a230) | ok |
 | H2O.ai | Software Engineer | seattle | 2026-11-13 | 32d old | 62 | [apply](https://h2oai.applytojob.com/apply/n5X2LVJYN1/Software-Engineer) | ok |
@@ -1927,7 +1927,7 @@ _120 of these carry a `~` age: the source states a whole day or a date, so membe
 | BTI Solutions | Korean Bilingual Jr. AI Developer | dallas | 2026-09-10 | ~96d old | 62 | [apply](https://btisolutions.wd12.myworkdayjobs.com/en-US/external/job/Plano-TX/Korean-Bilingual-Jr-AI-Developer_JR102036-1) | - |
 | Noblis | Artificial Intelligence Engineer | dc metro | 2026-09-10 | 96d old | 62 | [apply](https://careers.noblis.org/jobs/27812?icims=1) | ok |
 | Pennsylvania State University | Applied AI Engineer - Radiology AI Lab | us pa | 2026-09-10 | 96d old | 62 | [apply](https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/College-of-Medicine/Applied-AI-Engineer---Radiology-AI-Lab_REQ_0000073876-2) | ok |
-| Microsoft | Software Engineer - CoreAI | seattle | 2026-09-10 | 95d old | 62 | [apply](https://apply.careers.microsoft.com/careers/job/1970393556989020) | blocked |
+| Microsoft | Software Engineer - CoreAI | seattle | 2026-09-10 | 96d old | 62 | [apply](https://apply.careers.microsoft.com/careers/job/1970393556989020) | blocked |
 | GE Vernova | AI Engineer | us sc | 2026-09-10 | ~97d old | 62 | [apply](https://gevernova.wd5.myworkdayjobs.com/only_confidential_executive_recruiting/job/Greenville/AI-Engineer_R5051916-1) | - |
 | OmegaHires | Java Developer with AI | phoenix | 2026-09-10 | ~96d old | 62 | [apply](http://omegahires.applytojob.com/apply/jF7G2ngCdZ/Java-Developer-With-AI) | ok |
 | Penn State | Applied AI Engineer - Radiology AI Lab | us ak | 2026-09-10 | ~96d old | 62 | [apply](https://psu.wd1.myworkdayjobs.com/en-US/psu_staff/job/College-of-Medicine/Applied-AI-Engineer---Radiology-AI-Lab_REQ_0000073876-2) | ok |
@@ -2127,7 +2127,7 @@ _120 of these carry a `~` age: the source states a whole day or a date, so membe
 | Jabil | Software Test Development Engineer | austin / remote | 2026-10-23 | ~53d old | 61 | [apply](https://jabil.wd5.myworkdayjobs.com/en-US/jabil_careers/job/Austin-TX/Software-Test-Development-Engineer_J2469613) | ok |
 | DraftKings | Software Engineer - iOS | boston / remote | 2026-09-24 | ~82d old | 61 | [apply](https://draftkings.wd1.myworkdayjobs.com/en-US/draftkings/job/Boston-MA/Software-Engineer--iOS_JR14809) | - |
 | EUROPEAN DYNAMICS | Junior Java Web Developer with German | remote / remote | 2026-12-14 | 1d old | 60 | [apply](https://apply.workable.com/european-dynamics/j/FB5FEAB4D8/apply) | ok |
-| Medical College of Wisconsin | Research Scientist I - Pediatric Infectious Disease | us wi | 2026-12-14 | ~23h old | 60 | [apply](https://mcw.wd503.myworkdayjobs.com/en-US/externalcareers/job/Milwaukee-WI/Research-Scientist-I---Pediatric-Infectious-Disease_JR104561) | ok |
+| Medical College of Wisconsin | Research Scientist I - Pediatric Infectious Disease | us wi | 2026-12-14 | ~1d old | 60 | [apply](https://mcw.wd503.myworkdayjobs.com/en-US/externalcareers/job/Milwaukee-WI/Research-Scientist-I---Pediatric-Infectious-Disease_JR104561) | ok |
 | Snap | Software Engineer - Augmented Reality - Level 3 | la | 2026-12-11 | ~4d old | 60 | [apply](https://snapchat.wd1.myworkdayjobs.com/en-US/snap/job/Los-Angeles-California/Software-Engineer--Augmented-Reality--Level-3_R0047766-1) | - |
 | Amazon | Data Scientist II - AMZ27589.1 | seattle | 2026-12-08 | ~7d old | 60 | [apply](https://www.amazon.jobs/jobs/10623943/apply) | blocked |
 | Novartis | Research Scientist I/II - Flow Cytometry Scientist | us | 2026-12-08 | ~7d old | 60 | [apply](https://novartis.wd3.myworkdayjobs.com/en-US/internal_careers_for_acquired_entities/job/Cambridge-USA/Research-Scientist-I-II--Flow-Cytometry-Scientist_REQ-10094062) | - |
@@ -2281,19 +2281,19 @@ _120 of these carry a `~` age: the source states a whole day or a date, so membe
 | PathAI | Software Engineer I - Fullstack | boston | 2026-08-12 | ~125d old | 59 | [apply](https://www.pathai.com/careers/8696764002?gh_jid=8696764002) | ok |
 | PathAI | Software Engineer 1 - Fullstack | boston | 2026-08-11 | 126d old | 59 | [apply](https://www.pathai.com/careers/8696764002?gh_jid=8696764002) | ok |
 | Qualcomm | Machine Learning Compiler Engineer - Machine Learning Engineering | austin | 2026-08-04 | 133d old | 59 | [apply](https://qualcomm.eightfold.ai/careers/job/446722177119) | - |
-| Robinhood | Android Engineer - Crypto Core Trading | sf bay | 2026-12-15 | ~19h old | 58 | [apply](https://boards.greenhouse.io/robinhood/jobs/8477674?t=gh_src=&gh_jid=8477674) | ok |
-| RFA Engineering | Systems Engineer | us ia | 2026-12-15 | 15h old | 58 | [apply](https://recruiting2.ultipro.com/RFA1000RFAE/JobBoard/c6360fd1-bd6a-45b8-984f-6d7b65050c8b/OpportunityDetail?opportunityId=91136134-b3e5-41a8-8514-d25755be0dcc) | ok |
+| Robinhood | Android Engineer - Crypto Core Trading | sf bay | 2026-12-15 | ~20h old | 58 | [apply](https://boards.greenhouse.io/robinhood/jobs/8477674?t=gh_src=&gh_jid=8477674) | ok |
+| RFA Engineering | Systems Engineer | us ia | 2026-12-15 | 16h old | 58 | [apply](https://recruiting2.ultipro.com/RFA1000RFAE/JobBoard/c6360fd1-bd6a-45b8-984f-6d7b65050c8b/OpportunityDetail?opportunityId=91136134-b3e5-41a8-8514-d25755be0dcc) | ok |
 | MiniMed | Software Engineer 1 - Mobile Apps | san diego | 2026-12-15 | ~1d old | 58 | [apply](https://mdtkangaroo.wd108.myworkdayjobs.com/MiniMedCareers/job/San-Diego-California-United-States-of-America/Software-Engineer-I---Mobile-Apps_R-802737) | ok |
-| Stuller | Digital Systems Engineer | us la | 2026-12-15 | 10h old | 58 | [apply](https://secure4.saashr.com/ta/6052029.careers?ShowJob=1057276932&lang=en-US) | ok |
-| Oracle | Core Infrastructure Engineer 2 | nashville | 2026-12-15 | 7h old | 58 | [apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352953) | - |
+| Stuller | Digital Systems Engineer | us la | 2026-12-15 | 11h old | 58 | [apply](https://secure4.saashr.com/ta/6052029.careers?ShowJob=1057276932&lang=en-US) | ok |
+| Oracle | Core Infrastructure Engineer 2 | nashville | 2026-12-15 | 8h old | 58 | [apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352953) | - |
 | Nordson | Software Engineer 1 | san diego | 2026-12-15 | ~1d old | 58 | [apply](https://nordsonhcm.wd501.myworkdayjobs.com/nordsoncareers/job/USA---California---Carlsbad/Software-Engineer-I_REQ54101) | ok |
-| MiniMed | Software Engineer I - Mobile Apps | san diego | 2026-12-14 | ~23h old | 58 | [apply](https://mdtkangaroo.wd108.myworkdayjobs.com/en-US/minimedcareers/job/San-Diego-California-United-States-of-America/Software-Engineer-I---Mobile-Apps_R-802737) | ok |
+| MiniMed | Software Engineer I - Mobile Apps | san diego | 2026-12-14 | ~1d old | 58 | [apply](https://mdtkangaroo.wd108.myworkdayjobs.com/en-US/minimedcareers/job/San-Diego-California-United-States-of-America/Software-Engineer-I---Mobile-Apps_R-802737) | ok |
 | Northrop Grumman | Associate Software Systems Engineer - Engineering Knowledge Systems | us md | 2026-12-14 | ~2d old | 58 | [apply](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Maryland-Linthicum/XMLNAME-2027-Associate-Software-Systems-Engineer---Engineering-Knowledge-Systems---Linthicum-MD_R10264117) | ok |
 | Amplitude | Software Engineer 1 - Session Replay - Infrastructure | vancouver | 2026-12-14 | ~2d old | 58 | [apply](https://jobs.ashbyhq.com/amplitude/6188144e-15cc-4044-aba8-6f5e9e33291f/application?embed=true) | ok |
 | Northrop Grumman | 2027 Associate Software Systems Engineer - Engineering Knowledge Systems - Linthicum MD | us md | 2026-12-14 | ~1d old | 58 | [apply](https://ngc.wd1.myworkdayjobs.com/en-US/northrop_grumman_external_site/job/United-States-Maryland-Linthicum/XMLNAME-2027-Associate-Software-Systems-Engineer---Engineering-Knowledge-Systems---Linthicum-MD_R10264117) | ok |
 | Oracle | Software Engineer - Core Infrastructure | nashville | 2026-12-11 | 4d old | 58 | [apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352948) | ok |
 | Oracle | Software Engineer - Core Infrastructure Engineer | nashville | 2026-12-11 | 4d old | 58 | [apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352971) | ok |
-| Oracle | Platform Software Engineer Intern | us | 2026-12-11 | 3d old | 58 | [apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353768) | ok |
+| Oracle | Platform Software Engineer Intern | us | 2026-12-11 | 4d old | 58 | [apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353768) | ok |
 | Qualcomm | CAD Software Engineer | san diego | 2026-12-11 | ~4d old | 58 | [apply](https://careers.qualcomm.com/careers/job/446722648303) | ok |
 | Amazon | Data Scientist II - AMZ28211.1 | sf bay | 2026-12-10 | ~5d old | 58 | [apply](https://www.amazon.jobs/jobs/10624551/apply) | blocked |
 | Ncino | Associate Software Engineer - AWS Platform | us nc | 2026-12-09 | 6d old | 58 | [apply](https://job-boards.greenhouse.io/ncinoinc/jobs/4530620009) | ok |
@@ -2337,11 +2337,11 @@ _120 of these carry a `~` age: the source states a whole day or a date, so membe
 | Secureframe | Software Engineer New Grad | nyc | 2026-11-21 | ~25d old | 58 | [apply](https://jobs.ashbyhq.com/secureframe/ab69f040-9b87-4420-9150-edc6e4f54cfb/application?embed=true) | ok |
 | Oracle | Software Engineer New Grad - Oracle Cloud Infrastructure | nashville | 2026-11-20 | 25d old | 58 | [apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/350824) | ok |
 | Logan A/C & Heat Services | Junior Business Systems & Automation Developer | us oh | 2026-11-20 | ~25d old | 58 | [apply](https://logan-a-c-heat-services-b29ac6f9712d.breezy.hr/p/dcaae58041cb-junior-business-systems-automation-developer) | ok |
-| Gradient MSP | Junior Full Stack Developer | us in / remote | 2026-11-20 | 24d old | 58 | [apply](https://gradientmsp.bamboohr.com/careers/72/) | ok |
+| Gradient MSP | Junior Full Stack Developer | us in / remote | 2026-11-20 | 25d old | 58 | [apply](https://gradientmsp.bamboohr.com/careers/72/) | ok |
 | Sanofi | Digital Graduate Program - Product Analyst - Data and AI Engineer | toronto | 2026-11-20 | ~26d old | 58 | [apply](https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Toronto-ON/XMLNAME-2027-Digital-Graduate-Program--Product-Analyst--Data-and-AI-Engineer_R2876172-1) | ok |
 | Amazon | Robotics Software Engineer - Data Center Robotics | seattle | 2026-11-19 | ~26d old | 58 | [apply](https://www.amazon.jobs/jobs/10612129/apply) | blocked |
 | United Launch Alliance | Ground Software Avionics & Infrastructure Engineer 1 | us co | 2026-11-19 | 26d old | 58 | [apply](https://jobs.ulalaunch.com/job/Centennial-Ground-Software-(GSW)-Avionics-&-Infrastructure-Engineer-1-CO-80112/1452361700/?ats=successfactors) | ok |
-| Honeywell Aerospace | Information Systems & Data Science New Grad | us | 2026-11-19 | 25d old | 58 | [apply](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/120249) | ok |
+| Honeywell Aerospace | Information Systems & Data Science New Grad | us | 2026-11-19 | 26d old | 58 | [apply](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/120249) | ok |
 | Kira | Software Engineer - Entry Level | nyc | 2026-11-19 | ~26d old | 58 | [apply](https://jobs.ashbyhq.com/kira/d92f1ac9-1abb-448c-b039-22643d9bb8a7) | ok |
 | CoreIntel | Software Engineer - New Grad | nyc | 2026-11-18 | ~27d old | 58 | [apply](https://app.dover.io/apply/job/2d471cb2-d4d8-4e46-8dc8-95be2dcfbb6d/) | ok |
 | Akima | Junior SharePoint and Power Platform Developer | dc metro | 2026-11-18 | ~27d old | 58 | [apply](https://careers-akima.icims.com/jobs/28020/job) | ok |
@@ -2368,7 +2368,7 @@ _120 of these carry a `~` age: the source states a whole day or a date, so membe
 | Intel | AI Frameworks Engineer | us ca | 2026-11-13 | ~32d old | 58 | [apply](https://intel.wd1.myworkdayjobs.com/en-US/external/job/US-California-Folsom/AI-Frameworks-Engineer_JR0289178) | ok |
 | Equinix | AI/Machine Learning Experience Engineer | dallas | 2026-11-13 | ~32d old | 58 | [apply](https://equinix.wd1.myworkdayjobs.com/en-US/external/job/Dallas-Infomart-Office-DAI/AI-Machine-Learning-Experience-Engineer_JR-164652) | ok |
 | General Dynamics Mission Systems | Platform Services Software Engineer - Entry Level sign-on & referral bonus | phoenix | 2026-11-12 | ~33d old | 58 | [apply](https://careers-gdms.icims.com/jobs/80580/platform-services-software-engineer-%e2%80%93-entry-level-sign-on-%26-referral-bonus/job) | ok |
-| Empowerly | Full Stack Software Engineer | us in / remote | 2026-11-12 | 32d old | 58 | [apply](https://ats.rippling.com/empowerly/jobs/bf9b3e41-e94a-409e-8dc6-620f2cc0171b) | ok |
+| Empowerly | Full Stack Software Engineer | us in / remote | 2026-11-12 | 33d old | 58 | [apply](https://ats.rippling.com/empowerly/jobs/bf9b3e41-e94a-409e-8dc6-620f2cc0171b) | ok |
 | General Dynamics Mission Systems | Platform Services Software Engineer Entry Level | phoenix | 2026-11-12 | ~34d old | 58 | [apply](https://careers-gdms.icims.com/jobs/80580/job?mobile=true&needsRedirect=false) | ok |
 | CDPHP | AI Engineer | us ny | 2026-11-11 | ~35d old | 58 | [apply](https://lthc.wd1.myworkdayjobs.com/CDPHPCareers/job/Rochester/AI-Engineer-I-II_JR103556) | ok |
 | Bask Health | Junior Full Stack Engineer | us in / remote | 2026-11-11 | 34d old | 58 | [apply](https://apply.workable.com/bask-health-1/j/DFC51193B4/apply) | ok |
@@ -2599,7 +2599,7 @@ _120 of these carry a `~` age: the source states a whole day or a date, so membe
 | Johns Hopkins Applied Physics Laboratory | Sensor Systems/Data Analytics New Grad | us md | 2026-08-31 | 106d old | 58 | [apply](https://careers.jhuapl.edu/jobs/59770?icims=1) | ok |
 | Peraton | Entry-Level Systems Engineer | dc metro | 2026-08-31 | 106d old | 58 | [apply](https://careers-peraton.icims.com/jobs/170126/job?mobile=true&needsRedirect=false) | ok |
 | Palantir | Forward Deployed Infrastructure Engineer, New Grad - US Government | us hi | 2026-08-31 | 106d old | 58 | [apply](https://jobs.lever.co/palantir/701a9307-0619-45d3-b077-cabe9897cd12) | ? |
-| Palantir | Forward Deployed Infrastructure Engineer, New Grad - UK Government | london | 2026-08-31 | 106d old | 58 | [apply](https://jobs.lever.co/palantir/cadc0eb2-2703-43e4-8e4f-41edf5b071c6) | ok |
+| Palantir | Forward Deployed Infrastructure Engineer, New Grad - UK Government | london | 2026-08-31 | 107d old | 58 | [apply](https://jobs.lever.co/palantir/cadc0eb2-2703-43e4-8e4f-41edf5b071c6) | ok |
 | Arch Aerial | Junior Drone Pilot - Junior Unmanned Aerial Systems Pilot | houston | 2026-08-28 | 109d old | 58 | [apply](https://apply.workable.com/arch-aerial-llc/j/8767FF5AB6/apply) | ok |
 | Cummins | Electronic Systems Product Engineer | us in | 2026-08-28 | 109d old | 58 | [apply](https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2434235) | ok |
 | Raytheon | Software Platform Engineer I - Onsite | us ma | 2026-08-27 | ~110d old | 58 | [apply](https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-MA-MARLBOROUGH-MA2--1001-Boston-Post-Rd--BLDG-2/Software-Platform-Engineer-I--Onsite-_01870054) | ok |
@@ -2728,13 +2728,13 @@ _120 of these carry a `~` age: the source states a whole day or a date, so membe
 | Atomic Machines | Generative AI CAD Engineer | sf bay | 2025-12-13 | 367d old | 58 | [apply](https://job-boards.greenhouse.io/atomicmachines/jobs/4038127009) | ok |
 | Stripe | Full Stack Engineer, Money as a Service | in person | 2025-12-01 | 379d old | 58 | [apply](https://stripe.com/jobs/search?gh_jid=6606581) | ok |
 | Procore | Software Engineer | austin | 2026-12-14 | ~1d old | 57 | [apply](https://procore.wd12.myworkdayjobs.com/en-US/procore_external_careers/job/US---Texas---Austin/Software-Engineer_R0019205) | ok |
-| Draper | Hardware Embedded Software Engineer | boston | 2026-12-14 | ~23h old | 57 | [apply](https://draper.wd5.myworkdayjobs.com/en-US/draper_careers/job/Cambridge-MA/Hardware-Embedded-Software-Engineer_JR003251) | ok |
-| Amazon | Software Dev Engineer II - AMZ005918 | austin | 2026-12-14 | ~23h old | 57 | [apply](https://www.amazon.jobs/jobs/10629324/apply) | blocked |
+| Draper | Hardware Embedded Software Engineer | boston | 2026-12-14 | ~1d old | 57 | [apply](https://draper.wd5.myworkdayjobs.com/en-US/draper_careers/job/Cambridge-MA/Hardware-Embedded-Software-Engineer_JR003251) | ok |
+| Amazon | Software Dev Engineer II - AMZ005918 | austin | 2026-12-14 | ~1d old | 57 | [apply](https://www.amazon.jobs/jobs/10629324/apply) | blocked |
 | Celestica | Software Engineer Graduate Development Program - Software | austin | 2026-12-14 | 1d old | 57 | [apply](https://careers.celestica.com/job/Austin-Engineer,-Software-Graduate-Development-Program-TX-73301/1458031533/?ats=successfactors) | ok |
-| Amazon | Software Dev Engineer II - AMZ10593773 | boston | 2026-12-14 | ~23h old | 57 | [apply](https://www.amazon.jobs/jobs/10629477/apply) | blocked |
+| Amazon | Software Dev Engineer II - AMZ10593773 | boston | 2026-12-14 | ~1d old | 57 | [apply](https://www.amazon.jobs/jobs/10629477/apply) | blocked |
 | Procore Technologies | Software Engineer - UIAM Permissions | austin | 2026-12-14 | ~2d old | 57 | [apply](https://procore.wd12.myworkdayjobs.com/Procore_External_Careers/job/US---Texas---Austin/Software-Engineer_R0019205) | ok |
 | Topline Pro | Software Engineer - Associate | boston | 2026-12-10 | ~6d old | 57 | [apply](https://jobs.ashbyhq.com/topline-pro/9a76592e-9e71-40b2-bf8c-54144a07df6b/application?embed=true) | ok |
-| Philips | Software Test Engineer | boston | 2026-12-09 | ~5d old | 57 | [apply](https://philips.wd3.myworkdayjobs.com/en-US/jobs-and-careers/job/Cambridge-US-Massachusetts-United-States/Software-Test-Engineer_592670) | ok |
+| Philips | Software Test Engineer | boston | 2026-12-09 | ~6d old | 57 | [apply](https://philips.wd3.myworkdayjobs.com/en-US/jobs-and-careers/job/Cambridge-US-Massachusetts-United-States/Software-Test-Engineer_592670) | ok |
 | Amazon | Forward Deployed Engineer - AWS SDE Early Career | boston | 2026-12-09 | 6d old | 57 | [apply](https://amazon.jobs/en/jobs/10624863/forward-deployed-engineer-aws-sde-early-career-us-2027) | blocked |
 | GRVTY | Junior Software Engineer | boston | 2026-12-08 | ~7d old | 57 | [apply](https://job-boards.greenhouse.io/grvty/jobs/4541078009) | ok |
 | Imprivata | Software Engineer IWaltham - Massachusetts | boston | 2026-12-08 | ~7d old | 57 | [apply](https://jobs.jobvite.com/imprivata/job/orqcBfwo) | ok |
@@ -2833,9 +2833,9 @@ _120 of these carry a `~` age: the source states a whole day or a date, so membe
 | Clera | Embedded Software Engineer | austin | 2026-08-07 | ~130d old | 57 | [apply](https://jobs.ashbyhq.com/clera/f523d3fa-f87b-47f6-8845-aa7a7102c253) | ok |
 | Veeva Systems | Associate Software Engineer - Engineering Development Program | boston | 2026-08-06 | 131d old | 57 | [apply](https://jobs.lever.co/veeva/52ba79af-1086-457d-b5d2-8e184f111ffd/apply) | ok |
 | Vermeer | IT Software Engineer | us in / remote | 2026-12-15 | ~1d old | 56 | [apply](https://vermeer.wd5.myworkdayjobs.com/externalcareersite/job/USA---Remote/IT-Software-Engineer_REQ-22659) | ok |
-| Impiricus | Software Engineer | us in / remote | 2026-12-15 | 9h old | 56 | [apply](https://job-boards.greenhouse.io/impiricus/jobs/5511994008) | ok |
+| Impiricus | Software Engineer | us in / remote | 2026-12-15 | 10h old | 56 | [apply](https://job-boards.greenhouse.io/impiricus/jobs/5511994008) | ok |
 | Liberty University | Software Developer 1 | us in / remote | 2026-12-10 | ~6d old | 56 | [apply](https://liberty.wd5.myworkdayjobs.com/lu_job_board_staff/job/Remote-Location/Software-Developer-I-for-Information-Services_R0013531) | ok |
-| Fanduel | Data Scientist - All Levels | nyc | 2026-12-09 | ~5d old | 56 | [apply](https://www.fanduel.careers/open-positions?gh_jid=8471896) | ok |
+| Fanduel | Data Scientist - All Levels | nyc | 2026-12-09 | ~6d old | 56 | [apply](https://www.fanduel.careers/open-positions?gh_jid=8471896) | ok |
 | Pathward | Software Engineer 1 | us in / remote | 2026-12-08 | 7d old | 56 | [apply](https://job-boards.greenhouse.io/pathward/jobs/6275418004) | ok |
 | SpaceX | RF Front-End Module Design Engineer - RFIC Engineering | seattle | 2026-12-03 | ~12d old | 56 | [apply](https://boards.greenhouse.io/spacex/jobs/8970010002?gh_jid=8970010002) | ok |
 | Cotiviti | Associate Software Engineer | us in / remote | 2026-12-02 | ~14d old | 56 | [apply](https://careers-cotiviti.icims.com/jobs/20757/job?mobile=true&needsRedirect=false) | ok |
@@ -2843,7 +2843,7 @@ _120 of these carry a `~` age: the source states a whole day or a date, so membe
 | Booz Allen | Junior Data Scientist | san diego | 2026-11-27 | 18d old | 56 | [apply](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/San-Diego-CA/Data-Scientist--Junior_R0251120) | ok |
 | HireHawk | Associate Software Engineer | us in / remote | 2026-11-27 | 18d old | 56 | [apply](https://apply.workable.com/hirehawk/j/E300AE4F78/apply) | ok |
 | WELLSTAR Technologies | Junior Software Developer | us in / remote | 2026-11-25 | 20d old | 56 | [apply](https://wellhealthtechnologiescorp.applytojob.com/apply/5kq5CE1n76/Junior-Software-Developer) | - |
-| Parallel Web Systems | Early Career Software Engineer - Product Engineering | sf bay | 2026-11-25 | ~19d old | 56 | [apply](https://jobs.ashbyhq.com/parallel/8b4ff118-444c-425a-b33b-f38d8338d87c) | ok |
+| Parallel Web Systems | Early Career Software Engineer - Product Engineering | sf bay | 2026-11-25 | ~20d old | 56 | [apply](https://jobs.ashbyhq.com/parallel/8b4ff118-444c-425a-b33b-f38d8338d87c) | ok |
 | Qualcomm | #Software Engineer | sf bay | 2026-11-20 | ~25d old | 56 | [apply](https://careers.qualcomm.com/careers/job/446722449905) | ok |
 | Home Depot | Software Engineer II - Salesforce Engineering - Remote | us ga / remote | 2026-11-20 | ~25d old | 56 | [apply](https://homedepot.wd5.myworkdayjobs.com/en-US/careerdepot/job/GEORGIA---VIRTUAL---GA01/Software-Engineer-II---Salesforce-Engineering--Remote-_Req199265) | ok |
 | Qualcomm | #Engineer - Full-Stack Platform Development | san diego | 2026-11-20 | ~25d old | 56 | [apply](https://careers.qualcomm.com/careers/job/446722333246) | ok |
@@ -2907,7 +2907,7 @@ _120 of these carry a `~` age: the source states a whole day or a date, so membe
 | Zelis | Software Engineer | us mo / remote | 2026-10-02 | ~74d old | 56 | [apply](https://zelis.wd115.myworkdayjobs.com/en-US/zeliscareers/job/US-MO-St-Louis-Corp/Software-Engineer_JR111789) | ok |
 | Relling | Robotics Software Engineer New Grad | sf bay | 2026-10-02 | ~75d old | 56 | [apply](https://jobs.ashbyhq.com/relling/a31f91ae-30f9-4e36-b9d2-2cb74c398d2e/application?embed=true) | ok |
 | Amazon | Software Dev Engineer II - AMZ26314.2 | sf bay | 2026-09-30 | ~76d old | 56 | [apply](https://www.amazon.jobs/jobs/10565826/apply) | blocked |
-| Meta | Software Engineer - Machine Learning | seattle | 2026-09-29 | ~77d old | 56 | [apply](https://www.metacareers.com/jobs/1411980221041400) | blocked |
+| Meta | Software Engineer - Machine Learning | seattle | 2026-09-29 | ~78d old | 56 | [apply](https://www.metacareers.com/jobs/1411980221041400) | blocked |
 | ITC Defense | Software Developer - NAVSUP Programs | us in / remote | 2026-09-29 | 77d old | 56 | [apply](https://itcdefense.applytojob.com/apply/2nW7Oe2sf0/Software-Developer-NETC-NAVSUP-Programs) | ok |
 | Lodestar | Software Engineer I: Payload Engineer | la | 2026-09-25 | ~81d old | 56 | [apply](https://job-boards.eu.greenhouse.io/lodestarspace/jobs/4987198101) | ok |
 | CACI | Software Engineer Early Career - Cloud | us in / remote | 2026-09-24 | 82d old | 56 | [apply](https://caci.wd1.myworkdayjobs.com/external/job/Hanover-MD-US/Software-Engineer---Early-Career---Cloud_330679) | ok |
@@ -2967,7 +2967,7 @@ _120 of these carry a `~` age: the source states a whole day or a date, so membe
 | Veregy | Engineer I - Software | us fl / remote | 2026-08-11 | ~126d old | 56 | [apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=c5bf927d-75b0-4e6e-8d59-de5517866227&jobId=609941) | ok |
 | Fanduel | Data Scientist | nyc | 2026-08-11 | ~126d old | 56 | [apply](https://www.fanduel.careers/open-positions?gh_jid=8120545) | ok |
 | InterImage | Software Engineer | us in / remote | 2026-08-06 | 131d old | 56 | [apply](https://apply.workable.com/interimage/j/50AEE969C4/apply) | ok |
-| Deluxe | Data Scientist | nyc | 2026-08-06 | ~131d old | 56 | [apply](https://deluxe.wd5.myworkdayjobs.com/en-US/usa_can/job/New-York-NY-USA/Data-Scientist-1_260475WD-1) | ok |
+| Deluxe | Data Scientist | nyc | 2026-08-06 | ~132d old | 56 | [apply](https://deluxe.wd5.myworkdayjobs.com/en-US/usa_can/job/New-York-NY-USA/Data-Scientist-1_260475WD-1) | ok |
 | Amazon | Data Engineer - Multiple Teams | nyc | 2026-08-06 | 131d old | 56 | [apply](https://amazon.jobs/en/jobs/10494000/data-engineer-data-science-focus-ads-science-analysis-tech-asat) | blocked |
 | Amazon | Software Development Engineer - SageMaker HyperPod Data Plane | sf bay | 2026-08-05 | ~132d old | 56 | [apply](https://www.amazon.jobs/jobs/10517662/apply) | blocked |
 | TikTok | Research Scientist New Grad - TikTok Recommendation | sf bay | 2026-08-05 | 132d old | 56 | [apply](https://lifeattiktok.com/search/7663389956951918853) | ? |
@@ -3020,11 +3020,11 @@ _120 of these carry a `~` age: the source states a whole day or a date, so membe
 | LPL Financial Holdings | Data Engineering New Grad | austin | 2026-08-10 | ~128d old | 55 | [apply](https://lplfinancial.wd1.myworkdayjobs.com/university/job/Fort-MillCharlotte/New-Grad---2027---Data-Engineering_R-052493-1) | ok |
 | SMX | Cloud Systems Engineer - Secret - 4496 | boston | 2026-07-23 | ~145d old | 55 | [apply](https://www.smxtech.com/careers/?gh_jid=7812970003) | ok |
 | KLA | Full Stack Software Engineer | detroit | 2026-12-15 | ~1d old | 54 | [apply](https://kla.wd1.myworkdayjobs.com/Search/job/Ann-Arbor-MI/Full-Stack-Software-Engineer_2644649) | ok |
-| Versar | Software Developer - Full Stack | dc metro | 2026-12-15 | ~19h old | 54 | [apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=77f1c5f3-df61-4649-affe-4ca5f56a0b5b&jobId=626221) | ok |
-| SpaceX | Full Stack Software Engineer (CI/CD) - CI/CD | us ca | 2026-12-15 | 10h old | 54 | [apply](https://boards.greenhouse.io/spacex/jobs/8987261002) | ok |
+| Versar | Software Developer - Full Stack | dc metro | 2026-12-15 | ~20h old | 54 | [apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=77f1c5f3-df61-4649-affe-4ca5f56a0b5b&jobId=626221) | ok |
+| SpaceX | Full Stack Software Engineer (CI/CD) - CI/CD | us ca | 2026-12-15 | 11h old | 54 | [apply](https://boards.greenhouse.io/spacex/jobs/8987261002) | ok |
 | LabCorp | Associate Data Scientist | us in / remote | 2026-12-14 | ~2d old | 54 | [apply](https://labcorp.wd1.myworkdayjobs.com/external/job/USA---Remote---Michigan---Eastern-Time/Associate-Data-Scientist_2642402) | ok |
 | Intuit | Full-Stack Software Developer 1 | toronto | 2026-12-10 | 5d old | 54 | [apply](https://jobs.intuit.com/job/toronto/software-developer-1-turbotax-canada/27595/104435986688) | ok |
-| CVS Health | Data Scientist - Pharmacy Benefits | us nj / remote | 2026-12-09 | ~5d old | 54 | [apply](https://cvshealth.wd1.myworkdayjobs.com/en-US/cvs_health_careers/job/Work-At-Home-New-Jersey/Data-Scientist---Pharmacy-Benefits_R1069422-1) | ok |
+| CVS Health | Data Scientist - Pharmacy Benefits | us nj / remote | 2026-12-09 | ~6d old | 54 | [apply](https://cvshealth.wd1.myworkdayjobs.com/en-US/cvs_health_careers/job/Work-At-Home-New-Jersey/Data-Scientist---Pharmacy-Benefits_R1069422-1) | ok |
 | Intelliguard | Full-Stack Software Engineer | us oh | 2026-12-09 | 6d old | 54 | [apply](https://ats.rippling.com/intelliguard/jobs/0ab880d4-8285-4c96-aaaf-ac3190746c6c) | ok |
 | Coinbase | Data Analytics Engineer | remote / remote | 2026-12-08 | ~7d old | 54 | [apply](https://www.coinbase.com/careers/positions/8447396?gh_jid=8447396) | ok |
 | USAA | Data Scientist 3 Entry Level - Pricing & Product Analytics | us in / remote | 2026-12-08 | ~8d old | 54 | [apply](https://usaa.wd1.myworkdayjobs.com/en-US/USAAJOBSWD/job/San-Antonio-Home-Office-I/Data-Scientist-III--Entry-Level----Pricing---Product-Analytics_R0122982) | ok |
@@ -3286,28 +3286,28 @@ _120 of these carry a `~` age: the source states a whole day or a date, so membe
 | Scientific Systems Company | Autonomy Software Engineer I - MAGE | boston | 2026-09-16 | ~90d old | 53 | [apply](https://apply.workable.com/ssci/j/B3FED12AAD/) | ok |
 | Amazon | Software Development Engineer - Early Career | boston | 2026-09-05 | ~101d old | 53 | [apply](https://www.amazon.jobs/jobs/10530257/apply) | - |
 | CompuGroup Medical SE & Co. KGaA | Software Support Specialist I | austin | 2026-08-21 | ~116d old | 53 | [apply](https://cgm.wd3.myworkdayjobs.com/en-US/cgm/job/Austin--13640-Briarwick-Dr-Suite-110/Software-Support-Specialist-I_JR108644) | - |
-| Appian | Software Engineer II - Cloud Operations | dc metro | 2026-12-15 | ~19h old | 52 | [apply](https://job-boards.greenhouse.io/appian/jobs/8476867) | ok |
+| Appian | Software Engineer II - Cloud Operations | dc metro | 2026-12-15 | ~20h old | 52 | [apply](https://job-boards.greenhouse.io/appian/jobs/8476867) | ok |
 | Forj Medical | Software Engineer II | minneapolis | 2026-12-15 | ~just posted | 52 | [apply](https://jobs.dayforcehcm.com/en-US/minnetronix/candidateportal/jobs/1031) | ok |
-| Coats | Embedded Software Engineer I | us tn | 2026-12-15 | ~19h old | 52 | [apply](https://coatscompany.applytojob.com/apply/xmIXUT9gOS/Embedded-Software-Engineer-I) | ok |
-| Roblox | Software Engineer – Early Career - Rendering | vancouver | 2026-12-15 | 7h old | 52 | [apply](https://careers.roblox.com/jobs/8435829?gh_jid=8435829) | blocked |
-| ManTech | Associate Software Engineer | dc metro | 2026-12-15 | 7h old | 52 | [apply](https://mantech.avature.net/en_US/careers/JobDetail/67590) | - |
+| Coats | Embedded Software Engineer I | us tn | 2026-12-15 | ~20h old | 52 | [apply](https://coatscompany.applytojob.com/apply/xmIXUT9gOS/Embedded-Software-Engineer-I) | ok |
+| Roblox | Software Engineer – Early Career - Rendering | vancouver | 2026-12-15 | 8h old | 52 | [apply](https://careers.roblox.com/jobs/8435829?gh_jid=8435829) | blocked |
+| ManTech | Associate Software Engineer | dc metro | 2026-12-15 | 8h old | 52 | [apply](https://mantech.avature.net/en_US/careers/JobDetail/67590) | - |
 | Versar | Junior Software Developer | dc metro | 2026-12-15 | ~just posted | 52 | [apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=77f1c5f3-df61-4649-affe-4ca5f56a0b5b&jobId=626221) | ok |
-| Peraton | Physical Scientist/Software Developer | us ms | 2026-12-15 | 16h old | 52 | [apply](https://careers-peraton.icims.com/jobs/184572/job?mobile=true&needsRedirect=false) | - |
-| Lazarus | Forward Deployed Software Engineer | us | 2026-12-15 | ~19h old | 52 | [apply](https://job-boards.greenhouse.io/lazarusenterprises/jobs/5325992007) | ok |
-| Engrain | Junior Software Engineer | us co | 2026-12-15 | ~19h old | 52 | [apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4733474) | ok |
+| Peraton | Physical Scientist/Software Developer | us ms | 2026-12-15 | 17h old | 52 | [apply](https://careers-peraton.icims.com/jobs/184572/job?mobile=true&needsRedirect=false) | - |
+| Lazarus | Forward Deployed Software Engineer | us | 2026-12-15 | ~20h old | 52 | [apply](https://job-boards.greenhouse.io/lazarusenterprises/jobs/5325992007) | ok |
+| Engrain | Junior Software Engineer | us co | 2026-12-15 | ~20h old | 52 | [apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4733474) | ok |
 | Netcompany | Software Developer - .NET | birmingham uk | 2026-12-14 | 1d old | 52 | [apply](https://jobs.smartrecruiters.com/Netcompany1/744000166953494) | blocked |
 | NetJets | Software Engineer - Associate - Njus | us oh | 2026-12-14 | 1d old | 52 | [apply](https://netjets.jobs.hr.cloud.sap/us/job/Columbus-Software-Engineer,-Associate-(NJUS)-OH-43219/1438403200/?ats=successfactors) | ok |
 | Peraton | Software Engineer | us il | 2026-12-14 | ~1d old | 52 | [apply](https://careers-peraton.icims.com/jobs/184207/software-engineer/job) | ok |
-| AspenTech | Software Quality Engineer I | us mn | 2026-12-14 | ~23h old | 52 | [apply](https://aspentech.wd5.myworkdayjobs.com/en-US/aspentech/job/Medina-Minnesota/Software-Quality-Engineer-I_R9719) | ok |
-| Amazon | Software Dev Engineer II - AMZ10617562 | atlanta | 2026-12-14 | ~23h old | 52 | [apply](https://www.amazon.jobs/jobs/10629473/apply) | blocked |
+| AspenTech | Software Quality Engineer I | us mn | 2026-12-14 | ~1d old | 52 | [apply](https://aspentech.wd5.myworkdayjobs.com/en-US/aspentech/job/Medina-Minnesota/Software-Quality-Engineer-I_R9719) | ok |
+| Amazon | Software Dev Engineer II - AMZ10617562 | atlanta | 2026-12-14 | ~1d old | 52 | [apply](https://www.amazon.jobs/jobs/10629473/apply) | blocked |
 | Amplitude | Software Engineer 1 - Session Replay - Product Engineering | vancouver | 2026-12-14 | ~2d old | 52 | [apply](https://jobs.ashbyhq.com/amplitude/7b701a7d-c084-4688-9952-ae69981ab9bc/application?embed=true) | ok |
 | NetJets | Software Engineer | us oh | 2026-12-14 | 1d old | 52 | [apply](https://netjets.jobs.hr.cloud.sap/us/job/Columbus-Software-Engineer,-Associate-(NJUS)-OH-43219/1452541200/?ats=successfactors) | ok |
 | Johns Hopkins Applied Physics Laboratory | Quantum Software Engineer New Grad | us md | 2026-12-14 | 1d old | 52 | [apply](https://careers.jhuapl.edu/jobs/61484?icims=1&lang=en-us) | ok |
-| Ford Motor Company | DAT2.X AEB Software Integration Engineer | detroit | 2026-12-14 | ~23h old | 52 | [apply](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/73257) | ok |
+| Ford Motor Company | DAT2.X AEB Software Integration Engineer | detroit | 2026-12-14 | ~1d old | 52 | [apply](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/73257) | ok |
 | Leidos | Software Developer | us mn | 2026-12-14 | ~2d old | 52 | [apply](https://leidos.wd5.myworkdayjobs.com/External/job/Eagan-MN/Software-Developer_R-00199173) | ok |
 | Morningstar | Associate Software Engineer | chicago | 2026-12-14 | ~1d old | 52 | [apply](https://morningstar.wd5.myworkdayjobs.com/en-US/confidential/job/Chicago/Associate-Software-Engineer_AP-25460954-2) | ok |
 | Intel | Firmware Development Undergraduate Engineer | sf bay | 2026-12-14 | ~1d old | 52 | [apply](https://intel.wd1.myworkdayjobs.com/en-US/external/job/US-California-Santa-Clara/Firmware-Development-Undergraduate-Engineer_JR0290066) | ok |
-| Nordson | Software Engineer I | us ca | 2026-12-14 | ~23h old | 52 | [apply](https://nordsonhcm.wd501.myworkdayjobs.com/en-US/nordsoncareers/job/USA---California---Carlsbad/Software-Engineer-I_REQ54101) | ok |
+| Nordson | Software Engineer I | us ca | 2026-12-14 | ~1d old | 52 | [apply](https://nordsonhcm.wd501.myworkdayjobs.com/en-US/nordsoncareers/job/USA---California---Carlsbad/Software-Engineer-I_REQ54101) | ok |
 | Leidos | Software Engineer | us fl | 2026-12-14 | ~1d old | 52 | [apply](https://leidos.wd5.myworkdayjobs.com/en-US/external/job/Orlando-FL/Software-Engineer_R-00199169) | ok |
 | Peraton | Junior Software Engineer - Java - Space Missions | dc metro | 2026-12-14 | ~1d old | 52 | [apply](https://careers-peraton.icims.com/jobs/183654/junior-software-engineer---java---space-missions/job) | ok |
 | Noblis | Air Force A10 Software Developers/Engineers - APACS - Multiple Levels | dc metro | 2026-12-12 | ~3d old | 52 | [apply](https://jobs-noblis.icims.com/jobs/30194/job) | ok |
@@ -3316,7 +3316,7 @@ _120 of these carry a `~` age: the source states a whole day or a date, so membe
 | World View Enterprises | Software Engineer I - Entry Level | us az | 2026-12-12 | ~3d old | 52 | [apply](https://jobs.lever.co/world-view-enterprises-inc./1c81d5e6-89e8-4445-b938-c871c37d68d8) | ok |
 | Zotec Partners | Software Engineer 1 | us in | 2026-12-11 | 4d old | 52 | [apply](https://zotecpartners.applytojob.com/apply/Yj3d5IlEsm/Software-Engineer-I) | ok |
 | Amazon | Software Development Engineer Apprentice | bristol uk | 2026-12-11 | 4d old | 52 | [apply](https://amazon.jobs/en/jobs/10626785/software-development-engineer-apprentice-42-month-fixed-term-contract) | blocked |
-| Oracle | Application Software Engineer New Grad Intern | us | 2026-12-11 | 3d old | 52 | [apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353769) | ok |
+| Oracle | Application Software Engineer New Grad Intern | us | 2026-12-11 | 4d old | 52 | [apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353769) | ok |
 | SpaceX | New Graduate Engineer, Software (Starshield) | us ca | 2026-12-11 | 4d old | 52 | [apply](https://boards.greenhouse.io/spacex/jobs/8743440002?gh_jid=8743440002) | ok |
 | Cybernetic Labs | Forward Deployed Engineer New Grad | sf bay | 2026-12-11 | ~5d old | 52 | [apply](https://jobs.ashbyhq.com/netic/6cf904cf-6859-447d-a6c8-69cdc22ed717/application?embed=true) | ok |
 | _nology | Java Software Engineer | london | 2026-12-11 | 4d old | 52 | [apply](https://apply.workable.com/nology/j/9CD3F3714E/apply) | ok |
@@ -3325,27 +3325,27 @@ _120 of these carry a `~` age: the source states a whole day or a date, so membe
 | Alarm.com | Software Engineer 1 – Android | dc metro | 2026-12-11 | 4d old | 52 | [apply](https://job-boards.greenhouse.io/alarmcom/jobs/8958980002) | ok |
 | Kaluza | Software Engineer 1-2 - C2 Pipeline | bristol uk | 2026-12-10 | ~6d old | 52 | [apply](https://jobs.ashbyhq.com/kaluza/79cbd3bd-f8c5-42ba-9594-f9dca20c1934/application?embed=true) | ok |
 | Gauntlet Networks | Quant Developer – Early Career | sf bay | 2026-12-10 | 5d old | 52 | [apply](https://jobs.lever.co/gauntlet/978063ac-f71a-4bfa-973a-4de0c65ec344/apply) | ok |
-| Amazon | Software Development Engineer - Robotics Manipulation and Automation - 2027 | us ma | 2026-12-10 | ~4d old | 52 | [apply](https://www.amazon.jobs/jobs/10625889/apply) | blocked |
-| Ursa Major | Software Engineer - Additive Manufacturing | us oh | 2026-12-10 | ~4d old | 52 | [apply](https://ursamajor.com/careers/?gh_jid=4762627005) | ok |
+| Amazon | Software Development Engineer - Robotics Manipulation and Automation - 2027 | us ma | 2026-12-10 | ~5d old | 52 | [apply](https://www.amazon.jobs/jobs/10625889/apply) | blocked |
+| Ursa Major | Software Engineer - Additive Manufacturing | us oh | 2026-12-10 | ~5d old | 52 | [apply](https://ursamajor.com/careers/?gh_jid=4762627005) | ok |
 | Amazon | Front-End Engineer II - AMZ10587263 | seattle | 2026-12-10 | ~5d old | 52 | [apply](https://www.amazon.jobs/jobs/10624933/apply) | blocked |
-| Garmin | Software Engineer 2 - Android | denver | 2026-12-10 | ~4d old | 52 | [apply](https://careers-garmin.icims.com/jobs/23900/job) | ok |
-| SpaceX | Software Engineer - C++ - Top Secret Clearance | us ca | 2026-12-10 | ~4d old | 52 | [apply](https://boards.greenhouse.io/spacex/jobs/8943827002?gh_jid=8943827002) | ok |
+| Garmin | Software Engineer 2 - Android | denver | 2026-12-10 | ~5d old | 52 | [apply](https://careers-garmin.icims.com/jobs/23900/job) | ok |
+| SpaceX | Software Engineer - C++ - Top Secret Clearance | us ca | 2026-12-10 | ~5d old | 52 | [apply](https://boards.greenhouse.io/spacex/jobs/8943827002?gh_jid=8943827002) | ok |
 | Amentum | Early Career Flight Software Requirements Engineer - Flight Software - Requirements Engineer | us al | 2026-12-10 | ~6d old | 52 | [apply](https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-AL-Huntsville/Software--FSW--Requirements-Engineer--Early-Career--ES3_R0175863) | ok |
 | Entrust | Software Developer 1 | us mn | 2026-12-10 | ~6d old | 52 | [apply](https://entrust.wd1.myworkdayjobs.com/entrustcareers/job/United-States---Shakopee-MN-GHQ/Software-Developer-I_R004517) | ok |
-| Booz Allen | Software Engineer - Mid | us md | 2026-12-09 | ~5d old | 52 | [apply](https://bah.wd1.myworkdayjobs.com/en-US/bah_jobs/job/Lexington-Park-MD/Software-Engineer--Mid_R0255127-1) | ok |
-| Amentum | Software - FSW Requirements Engineer - Early Career ES3 | us al | 2026-12-09 | ~5d old | 52 | [apply](https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-AL-Huntsville/Software--FSW--Requirements-Engineer--Early-Career--ES3_R0175863) | ok |
+| Booz Allen | Software Engineer - Mid | us md | 2026-12-09 | ~6d old | 52 | [apply](https://bah.wd1.myworkdayjobs.com/en-US/bah_jobs/job/Lexington-Park-MD/Software-Engineer--Mid_R0255127-1) | ok |
+| Amentum | Software - FSW Requirements Engineer - Early Career ES3 | us al | 2026-12-09 | ~6d old | 52 | [apply](https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-AL-Huntsville/Software--FSW--Requirements-Engineer--Early-Career--ES3_R0175863) | ok |
 | Lockheed Martin | Software Engineer Associate | us co | 2026-12-09 | ~6d old | 52 | [apply](https://lockheedmartin.eightfold.ai/careers/job/996478408132) | ok |
-| Intel | Robotics Software Developer | phoenix | 2026-12-09 | ~5d old | 52 | [apply](https://intel.wd1.myworkdayjobs.com/en-US/external/job/US-Arizona-Phoenix/Robotics-Software-Developer_JR0289935) | ok |
+| Intel | Robotics Software Developer | phoenix | 2026-12-09 | ~6d old | 52 | [apply](https://intel.wd1.myworkdayjobs.com/en-US/external/job/US-Arizona-Phoenix/Robotics-Software-Developer_JR0289935) | ok |
 | Oracle | Application Software Engineer 1 | us | 2026-12-09 | 6d old | 52 | [apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/351466) | ok |
 | Barrios | Ground Software Engineer | houston | 2026-12-09 | ~6d old | 52 | [apply](https://careers-barrios.icims.com/jobs/3345/ground-software-engineer/job) | ok |
 | Lockheed Martin | Software Engineer - Lvl 2 Top Secret | us pa | 2026-12-09 | ~6d old | 52 | [apply](https://lockheedmartin.eightfold.ai/careers/job/996478410374) | ok |
 | INDUS Technology | Software Defined Networking Associate Engineer | us ri | 2026-12-09 | ~6d old | 52 | [apply](https://careers-industechnology.icims.com/jobs/2542/software-defined-networking-associate-engineer/job) | ok |
 | Western Alliance | Software Engineer 1 | us oh | 2026-12-09 | ~7d old | 52 | [apply](https://wd5.myworkdaysite.com/recruiting/westernalliancebank/WAB/job/Columbus-OH/Engineer-I_R14252) | ok |
 | ION Group | Software Developer - 2027 Leadership Development Program - Houston | houston | 2026-12-08 | ~7d old | 52 | [apply](https://jobs.lever.co/ion/3ce4e48e-ad33-4492-8109-25b34f34ee41) | ok |
-| Life Fitness | Software Engineer I | us il | 2026-12-08 | ~6d old | 52 | [apply](https://lifefitness.wd1.myworkdayjobs.com/en-US/searchlfn/job/Schaumburg-IL/Software-Engineer-I_JR-025378) | ok |
+| Life Fitness | Software Engineer I | us il | 2026-12-08 | ~7d old | 52 | [apply](https://lifefitness.wd1.myworkdayjobs.com/en-US/searchlfn/job/Schaumburg-IL/Software-Engineer-I_JR-025378) | ok |
 | ION Group | Software Developer - 2027 Leadership Development Program | houston | 2026-12-08 | 7d old | 52 | [apply](https://jobs.lever.co/ion/3ce4e48e-ad33-4492-8109-25b34f34ee41/apply) | ok |
 | TikTok | Algorithm Engineer - Multiple Positions | sf bay | 2026-12-08 | ~7d old | 52 | [apply](https://lifeattiktok.com/search/7716723516015823157) | ok |
-| Lilly | Software Engineer - R1-R4 | us in | 2026-12-08 | ~6d old | 52 | [apply](https://lilly.wd115.myworkdayjobs.com/en-US/lly/job/US-Indianapolis-IN/Software-Engineer--R1-R4-_R-116898) | ok |
+| Lilly | Software Engineer - R1-R4 | us in | 2026-12-08 | ~7d old | 52 | [apply](https://lilly.wd115.myworkdayjobs.com/en-US/lly/job/US-Indianapolis-IN/Software-Engineer--R1-R4-_R-116898) | ok |
 | GRVTY | Junior Software Engineer | denver | 2026-12-08 | ~7d old | 52 | [apply](https://job-boards.greenhouse.io/grvty/jobs/4540894009) | ok |
 | DHI Group | Associate Software Engineer | denver | 2026-12-08 | ~7d old | 52 | [apply](https://job-boards.greenhouse.io/dhigroupinc/jobs/8227807003) | ok |
 | MetroStar | Associate Software Engineer | dc metro | 2026-12-08 | 7d old | 52 | [apply](https://metrostar.com/job-post/?gh_jid=8228702003) | ok |
@@ -3355,7 +3355,7 @@ _120 of these carry a `~` age: the source states a whole day or a date, so membe
 | Computer Task Group | Junior Software Developer | dallas | 2026-12-08 | ~7d old | 52 | [apply](https://usjobs-ctg.icims.com/jobs/20643/job) | ok |
 | Quantum Space | Flight Software Engineer I | us md | 2026-12-08 | ~7d old | 52 | [apply](https://job-boards.greenhouse.io/quantumspacellc/jobs/4538878009) | ok |
 | Peraton | Software Engineer | dc metro | 2026-12-08 | 7d old | 52 | [apply](https://peraton.jibeapply.com/jobs/182597?icims=1&lang=en-us) | ok |
-| Amazon | Software Dev Engineer II - AMZ10418069 | dc metro | 2026-12-08 | ~6d old | 52 | [apply](https://www.amazon.jobs/jobs/10624411/apply) | blocked |
+| Amazon | Software Dev Engineer II - AMZ10418069 | dc metro | 2026-12-08 | ~7d old | 52 | [apply](https://www.amazon.jobs/jobs/10624411/apply) | blocked |
 | SpaceX | Software Engineer - Thermal & Fluid Analysis | us tx | 2026-12-08 | ~7d old | 52 | [apply](https://boards.greenhouse.io/spacex/jobs/8976476002?gh_jid=8976476002) | ok |
 | FanDuel | Software Engineer | atlanta | 2026-12-08 | 7d old | 52 | [apply](https://boards.greenhouse.io/embed/job_app?token=8430228) | ok |
 | NewsBreak | Data Infra Engineer New Grad | sf bay | 2026-12-08 | 7d old | 52 | [apply](https://job-boards.greenhouse.io/newsbreak/jobs/4735080006) | ok |
@@ -3366,10 +3366,10 @@ _120 of these carry a `~` age: the source states a whole day or a date, so membe
 | Microsoft | Software Engineer | london | 2026-12-07 | 8d old | 52 | [apply](https://apply.careers.microsoft.com/careers/job/1970393556999060) | blocked |
 | Grant PUD | Software Developer Engineer 1 | us wa | 2026-12-07 | 8d old | 52 | [apply](https://recruiting2.ultipro.com/PUB1006PUBL/JobBoard/ab2dad24-7911-4792-a444-fc8e7f128834/OpportunityDetail?opportunityId=862c32fa-32ef-4785-b454-0bd70a996338) | ok |
 | Machina Cognita Technologies | Junior Software Engineer | us va | 2026-12-07 | ~9d old | 52 | [apply](https://jobs.ashbyhq.com/machinacognita/b4cce243-31a6-425e-9bda-abe650630e24/application?embed=true) | ok |
-| Dell Technologies | Software Engineer 1 | us ma | 2026-12-07 | 7d old | 52 | [apply](https://iawmqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/careers/job/297772) | ok |
+| Dell Technologies | Software Engineer 1 | us ma | 2026-12-07 | 8d old | 52 | [apply](https://iawmqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/careers/job/297772) | ok |
 | Third Wave Systems | Software Development Engineer | minneapolis | 2026-12-07 | 8d old | 52 | [apply](https://apply.workable.com/third-wave-systems/j/CA3B53B825/apply) | ok |
 | Cisco | Software Quality Assurance Engineer I - Full-Time - United States | us nc | 2026-12-07 | ~8d old | 52 | [apply](https://cisco.wd5.myworkdayjobs.com/en-US/cisco_careers/job/RTP-North-Carolina-US/Software-Quality-Assurance-Engineer-I--Full-Time----United-States_2029616) | ok |
-| Qualcomm | Associate Data Scientist | san diego | 2026-12-07 | ~7d old | 52 | [apply](https://careers.qualcomm.com/careers/job/446722543799) | ok |
+| Qualcomm | Associate Data Scientist | san diego | 2026-12-07 | ~8d old | 52 | [apply](https://careers.qualcomm.com/careers/job/446722543799) | ok |
 | Boeing | Associate or Experienced Software Engineer-Developer | us al | 2026-12-07 | ~8d old | 52 | [apply](https://boeing.wd1.myworkdayjobs.com/en-US/external_careers/job/USA---Huntsville-AL/Associate-or-Experienced-Software-Engineer-Developer_JR2026525205) | ok |
 | Merck | Software Engineering Specialist | us pa | 2026-12-07 | ~9d old | 52 | [apply](https://msd.wd5.myworkdayjobs.com/searchjobs/job/USA---Pennsylvania---West-Point/Specialist--Software-Engineering_R428515-1) | ok |
 | Built Technologies | Software Engineer 1 - Internal Tooling | nashville | 2026-12-07 | 8d old | 52 | [apply](https://job-boards.greenhouse.io/getbuilt/jobs/4761399005) | ok |
@@ -3493,21 +3493,21 @@ _120 of these carry a `~` age: the source states a whole day or a date, so membe
 | Diversified Services Network | 1121223 Embedded Software Engineer- Entry Level role | us il | 2026-11-20 | ~25d old | 52 | [apply](https://apply.workable.com/dsn/j/AAF21352DA/) | ok |
 | GE Vernova | GE Vernova Embedded Software Engineer | us va | 2026-11-19 | ~26d old | 52 | [apply](https://gevernova.wd5.myworkdayjobs.com/en-US/only_confidential_executive_recruiting/job/Roanoke-US-VA-3/Embedded-Software-Engineer_R5059206-1) | - |
 | Garmin | Android Software Engineer | phoenix | 2026-11-19 | ~26d old | 52 | [apply](https://careers-garmin.icims.com/jobs/20475/job) | ok |
-| Rise Internet | Software Engineer 1 | us tx | 2026-11-19 | 25d old | 52 | [apply](https://workforcenow.adp.com/job?cid=025c6b1c-d982-48ca-a361-edd0625dd097&jobId=9204447887026_1) | ok |
+| Rise Internet | Software Engineer 1 | us tx | 2026-11-19 | 26d old | 52 | [apply](https://workforcenow.adp.com/job?cid=025c6b1c-d982-48ca-a361-edd0625dd097&jobId=9204447887026_1) | ok |
 | Microsoft | Software Engineer | us | 2026-11-19 | 26d old | 52 | [apply](https://apply.careers.microsoft.com/careers/job/1970393557075456) | blocked |
 | MiniMed | Software Test Engineer I | us ca | 2026-11-19 | ~26d old | 52 | [apply](https://mdtkangaroo.wd108.myworkdayjobs.com/en-US/minimedcareers/job/Northridge-California-United-States-of-America/Software-Test-Engineer-I_R-802522) | ok |
-| Zepto Life Technology | Software Developer 1 | minneapolis | 2026-11-19 | 25d old | 52 | [apply](https://zeptolife.bamboohr.com/careers/143/) | ok |
+| Zepto Life Technology | Software Developer 1 | minneapolis | 2026-11-19 | 26d old | 52 | [apply](https://zeptolife.bamboohr.com/careers/143/) | ok |
 | Chamberlain Group | Software Engineer 2 - Front End | us il | 2026-11-19 | ~26d old | 52 | [apply](https://chamberlain.wd1.myworkdayjobs.com/en-US/chamberlain_group/job/Oak-Brook-IL/Software-Engineer-2--Front-End_JR32037) | ok |
 | HR Wallingford | Graduate Software Developer | wallingford uk | 2026-11-19 | 26d old | 52 | [apply](https://job-boards.eu.greenhouse.io/hrwallingford/jobs/5042719101) | ok |
 | Bracco | Software Engineer I - Bracco Medical Technologies | minneapolis | 2026-11-19 | ~26d old | 52 | [apply](https://bracco.wd103.myworkdayjobs.com/en-US/braccocareers/job/USA-Eden-Prairie-Minnesota-55344/Software-Engineer-I---Bracco-Medical-Technologies_JR100481) | ok |
-| Honeywell Aerospace | Software Engineer 1 | us fl | 2026-11-19 | 25d old | 52 | [apply](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/127431) | - |
+| Honeywell Aerospace | Software Engineer 1 | us fl | 2026-11-19 | 26d old | 52 | [apply](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/127431) | - |
 | Sopra Steria I2S | Embedded Software Verification Engineer - Entry Level | us wi | 2026-11-19 | ~26d old | 52 | [apply](https://jobs.smartrecruiters.com/SopraSteria1/744000162564518-embedded-software-verification-engineer-entry-level-?oga=true) | blocked |
 | Xfinity | Entry Level C++ Software Engineer- Reston - VA- ONSITE 2X Week- FreeWheel | dc metro | 2026-11-19 | ~26d old | 52 | [apply](https://comcast.wd115.myworkdayjobs.com/en-US/comcast_careers/job/VA---Reston-11951-Freedom-Dr-Ste-900/Entry-Level-C---Software-Engineer--Reston--VA--ONSITE-2X-Week--FreeWheel_R449189) | ok |
 | Abbott | Software Development Quality Engineer I | us ca | 2026-11-19 | ~26d old | 52 | [apply](https://abbott.wd5.myworkdayjobs.com/en-US/abbottcareers2/job/United-States---California---Sylmar/Software-Development-Quality-Engineer-I_31168052) | - |
 | Red Arch Solutions | Junior Software Engineer | dc metro | 2026-11-19 | 26d old | 52 | [apply](https://redarchsolutions.applytojob.com/apply/KZg5LYn5Os/Jr-Software-Engineer) | - |
 | ATA Engineering | Engineering Software Programmer | us co | 2026-11-19 | 26d old | 52 | [apply](https://ataengineering.applytojob.com/apply/EvvzVh9qKF/Engineering-Software-Programmer) | - |
 | Northrop Grumman | 2027 Associate Software Digital Engineer - Rolling Meadows IL - Rolling Meadows IL | us il | 2026-11-19 | ~26d old | 52 | [apply](https://ngc.wd1.myworkdayjobs.com/en-US/northrop_grumman_external_site/job/United-States-Illinois-Rolling-Meadows/XMLNAME-2027-Associate-Software-Digital-Engineer---Rolling-Meadows-IL----Rolling-Meadows-IL_R10261310) | ok |
-| Honeywell Aerospace | Software Engineering New Grad | us | 2026-11-19 | 25d old | 52 | [apply](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/120265) | - |
+| Honeywell Aerospace | Software Engineering New Grad | us | 2026-11-19 | 26d old | 52 | [apply](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/120265) | - |
 | SpaceX | Software Engineer - Design Software - Starship | us ca | 2026-11-19 | ~26d old | 52 | [apply](https://boards.greenhouse.io/spacex/jobs/8950626002?gh_jid=8950626002) | - |
 | Headstarter | Software Engineer - Agents & FE | unknown | 2026-11-18 | ~27d old | 52 | [apply](https://app.dover.io/apply/job/0e00a54b-3194-41da-9ab9-ca1a86b37293/) | ok |
 | Northwestern Mutual | Software Engineer I | us wi | 2026-11-18 | ~27d old | 52 | [apply](https://northwesternmutual.wd5.myworkdayjobs.com/en-US/corporate-careers/job/Milwaukee-WI-Corporate/Software-Engineer-I_JR-46395-1) | - |
@@ -3556,7 +3556,7 @@ _120 of these carry a `~` age: the source states a whole day or a date, so membe
 | CAE | Software Engineer | us oh | 2026-11-16 | ~29d old | 52 | [apply](https://cae.wd3.myworkdayjobs.com/en-US/career/job/Wright-Patterson-AFB-OH/Software-Engineer_124607-1) | ok |
 | CrossCountry Consulting | Junior Forward Deployed Software Engineer | dc metro | 2026-11-16 | 29d old | 52 | [apply](https://jobs.lever.co/crosscountry-consulting/80bd96d8-b824-40ef-9cfe-01860583c4fe/apply) | ok |
 | ManTech | Junior Software Developer | us md | 2026-11-16 | 29d old | 52 | [apply](https://mantech.avature.net/en_US/careers/JobDetail/67115) | ok |
-| Fantom | Software Engineer Level 0 | us md | 2026-11-16 | 28d old | 52 | [apply](https://jobs.lever.co/fantom-corporation/814d8302-21a4-420c-90d2-925644524af7/apply) | ? |
+| Fantom | Software Engineer Level 0 | us md | 2026-11-16 | 29d old | 52 | [apply](https://jobs.lever.co/fantom-corporation/814d8302-21a4-420c-90d2-925644524af7/apply) | ? |
 | CrossCountry Consulting | Jr. Forward Deployed Software Engineer - VA | dc metro | 2026-11-16 | ~29d old | 52 | [apply](https://jobs.lever.co/crosscountry-consulting/80bd96d8-b824-40ef-9cfe-01860583c4fe) | ok |
 | Kraun Electric | Junior Software Developer | st catharines on canada | 2026-11-16 | 28d old | 52 | [apply](https://kraunelectric.bamboohr.com/careers/98/) | ok |
 | Instil Software Ltd | Graduate Agentic Software Engineer | belfast uk | 2026-11-16 | ~30d old | 52 | [apply](https://jobs.ashbyhq.com/instil/5d2b8cc5-1276-4993-a407-ed502cd79fc8/application?embed=true) | ok |
@@ -3612,10 +3612,10 @@ _120 of these carry a `~` age: the source states a whole day or a date, so membe
 | Applied Medical | Software Test Engineer I | us ca | 2026-11-10 | ~35d old | 52 | [apply](https://engineering-appliedmedical.icims.com/jobs/15385/job) | ok |
 | Multi Media | Software Engineer I/II | us | 2026-11-10 | ~35d old | 52 | [apply](https://apply.workable.com/multimediallc/j/24DBCDDF27/) | ok |
 | Anduril Industries | 2027 New Grad Information Security Engineer | orange county | 2026-11-10 | 35d old | 52 | [apply](https://boards.greenhouse.io/andurilindustries/jobs/5270839007?gh_jid=5270839007) | ok |
-| Eagle Wireless | MES Software Engineer | us oh | 2026-11-09 | 35d old | 52 | [apply](https://ats.rippling.com/eagle-wireless/jobs/98f304e6-3067-4d28-ba94-4c48d5c92434) | ok |
+| Eagle Wireless | MES Software Engineer | us oh | 2026-11-09 | 36d old | 52 | [apply](https://ats.rippling.com/eagle-wireless/jobs/98f304e6-3067-4d28-ba94-4c48d5c92434) | ok |
 | S&C Electric Company | Software Engineer 1 | chicago | 2026-11-09 | 36d old | 52 | [apply](https://ejia.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/107444) | ok |
 | Northrop Grumman | 2027 - Associate Cyber Software Engineer - San Antonio TX | us tx | 2026-11-09 | ~36d old | 52 | [apply](https://ngc.wd1.myworkdayjobs.com/en-US/northrop_grumman_external_site/job/United-States-Texas-San-Antonio/XMLNAME-2027----Associate-Cyber-Software-Engineer---San-Antonio-TX_R10259762) | ok |
-| Synopsys | R&D Engineering - Engineer | sf bay | 2026-11-09 | 35d old | 52 | [apply](https://synopsys.avature.net/careers/JobDetail/19637) | ok |
+| Synopsys | R&D Engineering - Engineer | sf bay | 2026-11-09 | 36d old | 52 | [apply](https://synopsys.avature.net/careers/JobDetail/19637) | ok |
 | Sur La Table | Junior Software Engineer | toronto | 2026-11-09 | 36d old | 52 | [apply](https://jobs.lever.co/cscgeneration-2/61ba3ce6-b92b-45b4-932d-0c66e5e19185/apply) | ok |
 | Sarnova | Software Engineer - Digitech - Remote | us | 2026-11-09 | ~36d old | 52 | [apply](https://jobs.dayforcehcm.com/en-US/sarnova/candidateportal/jobs/1909) | ok |
 | CSI | Software Engineer 1 - C#/.NET | us ky | 2026-11-09 | ~37d old | 52 | [apply](https://csiweb.wd1.myworkdayjobs.com/CSI_Careers/job/Paducah-KY-Corporate/Software-Engineer-I---C--NET---Hybrid---Paducah--KY_R-100739) | ok |
@@ -3663,12 +3663,12 @@ _120 of these carry a `~` age: the source states a whole day or a date, so membe
 | Extra Space Storage | Associate Software Engineer | us ut | 2026-11-04 | ~42d old | 52 | [apply](https://extraspace.wd5.myworkdayjobs.com/en-US/ESS_External/job/Salt-Lake-City-UT-United-States/Associate-Software-Engineer_R-82836) | ok |
 | Daifuku | Software Support Specialist I | us ga | 2026-11-04 | ~41d old | 52 | [apply](https://careers-daifuku-america.icims.com/jobs/22041/ilus---software-support-specialist-i/job) | ok |
 | Daifuku | Software Support Specialist I | us il | 2026-11-04 | ~41d old | 52 | [apply](https://careers-daifuku-america.icims.com/jobs/22040/ilus---software-support-specialist-i/job) | ok |
-| Everwatch | Junior Software Engineer | dc metro | 2026-11-04 | 40d old | 52 | [apply](https://everwatch-everwatchsolutions.icims.com/jobs/3573/job?mobile=true&needsRedirect=false) | ok |
+| Everwatch | Junior Software Engineer | dc metro | 2026-11-04 | 41d old | 52 | [apply](https://everwatch-everwatchsolutions.icims.com/jobs/3573/job?mobile=true&needsRedirect=false) | ok |
 | Guidewire | Software Engineer | us pa | 2026-11-04 | ~42d old | 52 | [apply](https://wd5.myworkdaysite.com/en-US/recruiting/guidewire/external/job/United-States---Exton-PA/Software-Engineer_JR_15373-1) | ok |
 | SEI | Software Engineer | us | 2026-11-04 | ~41d old | 52 | [apply](https://seic.wd1.myworkdayjobs.com/en-US/sei_global_services/job/USA---PA---Oaks/Software-Engineer_R0038203-1) | ok |
-| Peraton | Cloud Software Engineer 1 | dc metro | 2026-11-04 | 40d old | 52 | [apply](https://careers-peraton.icims.com/jobs/164003/job?mobile=true&needsRedirect=false) | ok |
+| Peraton | Cloud Software Engineer 1 | dc metro | 2026-11-04 | 41d old | 52 | [apply](https://careers-peraton.icims.com/jobs/164003/job?mobile=true&needsRedirect=false) | ok |
 | Northrop Grumman | 2027 Converting Associate Embedded Software Engineer - Roy UT | us ut | 2026-11-04 | ~41d old | 52 | [apply](https://ngc.wd1.myworkdayjobs.com/en-US/northrop_grumman_external_site/job/United-States-Utah-Roy/XMLNAME-2027-Converting-Associate-Embedded-Software-Engineer---Roy-UT_R10259300) | ok |
-| Susquehanna International Group | Software Developer - Core Order Management System - C++ | chicago | 2026-11-04 | 40d old | 52 | [apply](https://careers-sig.icims.com/jobs/11068/job?mobile=true&needsRedirect=false) | ok |
+| Susquehanna International Group | Software Developer - Core Order Management System - C++ | chicago | 2026-11-04 | 41d old | 52 | [apply](https://careers-sig.icims.com/jobs/11068/job?mobile=true&needsRedirect=false) | ok |
 | Cisco | Cloud Engineer II - Full Time - United States | sf bay | 2026-11-04 | ~41d old | 52 | [apply](https://cisco.wd5.myworkdayjobs.com/en-US/cisco_careers/job/Milpitas-California-US/Cloud-Engineer_2018124) | ok |
 | Microsoft | Data Scientist II - EngThrive Insights - CoreAI | seattle | 2026-11-04 | ~41d old | 52 | [apply](https://apply.careers.microsoft.com/careers/job/1970393557053974) | blocked |
 | Northrop Grumman | 2027 Associate Embedded Software Engineer - Roy UT | us ut | 2026-11-04 | ~41d old | 52 | [apply](https://ngc.wd1.myworkdayjobs.com/en-US/northrop_grumman_external_site/job/United-States-Utah-Roy/XMLNAME-2027-Associate-Embedded-Software-Engineer---Roy-UT_R10262293-1) | - |
@@ -3696,7 +3696,7 @@ _120 of these carry a `~` age: the source states a whole day or a date, so membe
 | Microsoft | Software Engineer | canada | 2026-11-02 | 43d old | 52 | [apply](https://apply.careers.microsoft.com/careers/job/1970393557048150) | blocked |
 | Kemper | Software Developer | us fl | 2026-11-02 | ~43d old | 52 | [apply](https://kemper.wd5.myworkdayjobs.com/en-US/kemper_careers/job/Jacksonville-Florida/Software-Developer_R-26-0038930) | ok |
 | Northrop Grumman | 2027 Associate Software Engineer - Bellevue - NE | us al | 2026-11-01 | ~44d old | 52 | [apply](https://ngc.wd1.myworkdayjobs.com/en-US/northrop_grumman_external_site/job/United-States-Alabama-Huntsville/XMLNAME-2027-Associate-Software-Engineer---Bellevue--NE-_R10258366) | ok |
-| Huntington Ingalls Industries | IT Software Engineer 1 - Robotic Process Automation | us va | 2026-11-01 | 43d old | 52 | [apply](https://careers.huntingtoningalls.com/job/Newport-News-IT-SOFTWARE-ENGINEER-1-ROBOTIC-PROCESS-AUTOMATION-(RPA)-Virg/1445226800/?ats=successfactors) | ok |
+| Huntington Ingalls Industries | IT Software Engineer 1 - Robotic Process Automation | us va | 2026-11-01 | 44d old | 52 | [apply](https://careers.huntingtoningalls.com/job/Newport-News-IT-SOFTWARE-ENGINEER-1-ROBOTIC-PROCESS-AUTOMATION-(RPA)-Virg/1445226800/?ats=successfactors) | ok |
 | Kairos Power | Firmware Development Engineer | sf bay | 2026-10-31 | ~45d old | 52 | [apply](https://job-boards.greenhouse.io/kairospower/jobs/6193295004) | ok |
 | Built Technologies | Innovation Software Engineer 1 | nashville | 2026-10-31 | ~45d old | 52 | [apply](https://job-boards.greenhouse.io/getbuilt/jobs/4749545005) | ok |
 | Zefr | Software Engineer | us ca | 2026-10-31 | ~45d old | 52 | [apply](https://jobs.ashbyhq.com/zefr/d3353c85-2e31-4855-84cc-f18749edc640) | ok |
@@ -4505,7 +4505,7 @@ _120 of these carry a `~` age: the source states a whole day or a date, so membe
 | RTX | Software Engineer 1 | dallas | 2026-08-27 | ~111d old | 52 | [apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-TX-RICHARDSON-C17--1717-Cityline-Dr--CITYLINE-C17/Software-Engineer-I--Onsite-_01888052) | - |
 | Sierra Nevada Corporation | Software Engineer 1 | us co | 2026-08-27 | ~111d old | 52 | [apply](https://snc.wd1.myworkdayjobs.com/snc_external_career_site/job/Lone-Tree-CO/Software-Engineer-I_R0031292) | - |
 | KLA | Applications Development Engineer - Broadband Plasma | sf bay | 2026-08-27 | ~111d old | 52 | [apply](https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Applications-Development-Engineer---BBP_2640025-2) | - |
-| Retell AI | Forward Deployed Engineer | sf bay | 2026-08-27 | 110d old | 52 | [apply](https://jobs.ashbyhq.com/retell-ai/161bcfc9-56dd-4d0c-869d-e5de1431a940/application?embed=true) | - |
+| Retell AI | Forward Deployed Engineer | sf bay | 2026-08-27 | 111d old | 52 | [apply](https://jobs.ashbyhq.com/retell-ai/161bcfc9-56dd-4d0c-869d-e5de1431a940/application?embed=true) | - |
 | Intel | Software Engineer | phoenix | 2026-08-27 | ~110d old | 52 | [apply](https://intel.wd1.myworkdayjobs.com/en-US/external/job/US-Arizona-Phoenix/Software-Engineer_JR0285009) | - |
 | Intel | Software Engineer | portland | 2026-08-27 | 110d old | 52 | [apply](https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-Arizona-Phoenix/Software-Engineer_JR0285453) | ok |
 | Raytheon | Software Engineer I - Onsite | us al | 2026-08-27 | ~110d old | 52 | [apply](https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-AL-HUNTSVILLE-401--401-Jan-Davis-Dr-NW--JAN-DAVIS-401/Software-Developer-Engineer-I--Onsite-_01878887) | - |
@@ -4862,7 +4862,7 @@ _120 of these carry a `~` age: the source states a whole day or a date, so membe
 | Esri | Software Developer I - Android Apps | us me | 2026-08-06 | ~131d old | 52 | [apply](https://www.esri.com/careers/5199123007?gh_jid=5199123007) | ok |
 | IXL Learning | Software Developer New Grad - Integrations | toronto | 2026-08-06 | 131d old | 52 | [apply](https://www.ixl.com/company/jobs?gh_jid=8765751002) | - |
 | Salesforce | Software Engineering AMTS - College Grad | us ca | 2026-08-06 | ~131d old | 52 | [apply](https://salesforce.wd12.myworkdayjobs.com/en-US/external_career_site/job/California---San-Francisco/Software-Engineering-AMTS--College-Grad-_JR368047-1) | - |
-| Harris Computer | Associate Software Engineer - RPG | us tn | 2026-08-06 | ~131d old | 52 | [apply](https://harriscomputer.wd3.myworkdayjobs.com/en-US/1/job/Tennessee-United-States/Associate-Software-Engineer--RPG_R0045601-1) | ok |
+| Harris Computer | Associate Software Engineer - RPG | us tn | 2026-08-06 | ~132d old | 52 | [apply](https://harriscomputer.wd3.myworkdayjobs.com/en-US/1/job/Tennessee-United-States/Associate-Software-Engineer--RPG_R0045601-1) | ok |
 | IDEXX | Business Success Specialist - Veterinary Software | us me | 2026-08-06 | ~131d old | 52 | [apply](https://idexx.wd1.myworkdayjobs.com/en-US/idexx/job/Westbrook-ME/Business-Success-Specialist---Veterinary-Software_J-053851) | ok |
 | Intuitive Research and Technology | Entry Level Software Engineer | us al | 2026-08-06 | ~131d old | 52 | [apply](https://intuitive.wd1.myworkdayjobs.com/en-US/irtc_careers/job/Huntsville-AL/Entry-Level-Software-Engineer_2627-168) | - |
 | Intuitive Research and Technology Corporation | Software Engineer - Web Application Team | us al | 2026-08-06 | ~132d old | 52 | [apply](https://intuitive.wd1.myworkdayjobs.com/irtc_careers/job/Huntsville-AL/Entry-Level-Software-Engineer_2627-054) | ok |
@@ -4905,9 +4905,9 @@ _120 of these carry a `~` age: the source states a whole day or a date, so membe
 | Apple | Frontend Engineer | austin | 2026-08-10 | 127d old | 51 | [apply](https://jobs.apple.com/en-us/details/200676168) | blocked |
 | STV | AI Engineer | boston | 2026-07-20 | ~149d old | 51 | [apply](https://stvinc.wd5.myworkdayjobs.com/stv/job/Empire-State-Building-New-York-New-York/AI-Engineer_JR5923) | ok |
 | WHOOP | Software Engineer I - Frontend - AI Platform | boston | 2026-07-07 | ~161d old | 51 | [apply](https://jobs.ashbyhq.com/whoop/ae351985-e5cf-4bd8-b8a1-6f8c2d5b5de3) | - |
-| Starbucks | data engineer II - Starbucks Technology - Nashville - TN | nashville | 2026-12-15 | ~19h old | 50 | [apply](https://apply.starbucks.com/careers/job/481082419962) | ok |
-| Actfore | Junior Data Scientist | dc metro | 2026-12-15 | 15h old | 50 | [apply](https://actfore.bamboohr.com/careers/58/) | ok |
-| Accredited Insurance | Associate Data Engineer | london | 2026-12-15 | 21h old | 50 | [apply](https://accredited.pinpointhq.com/en/postings/9ea49363-6e75-4929-80fa-ae4d42a4d857?ats=pinpointhq) | ok |
+| Starbucks | data engineer II - Starbucks Technology - Nashville - TN | nashville | 2026-12-15 | ~20h old | 50 | [apply](https://apply.starbucks.com/careers/job/481082419962) | ok |
+| Actfore | Junior Data Scientist | dc metro | 2026-12-15 | 16h old | 50 | [apply](https://actfore.bamboohr.com/careers/58/) | ok |
+| Accredited Insurance | Associate Data Engineer | london | 2026-12-15 | 22h old | 50 | [apply](https://accredited.pinpointhq.com/en/postings/9ea49363-6e75-4929-80fa-ae4d42a4d857?ats=pinpointhq) | ok |
 | Pekin Insurance | Data Engineer 1 | us il | 2026-12-14 | 1d old | 50 | [apply](https://recruiting.ultipro.com/PEK1000PEKIN/JobBoard/f50c3047-3e5f-4b04-8da7-b988adac0b54/OpportunityDetail?opportunityId=4261ebac-0628-477a-ae44-c75b12c3837a) | ok |
 | Xfinity | Data Engineer 2 - Reston - VA - Freewheel | dc metro | 2026-12-14 | ~1d old | 50 | [apply](https://comcast.wd115.myworkdayjobs.com/en-US/comcast_careers/job/VA---Reston-11951-Freedom-Dr-Ste-900/Data-Engineer-2---Reston--VA---Freewheel_R450338-1) | ok |
 | Duly Health and Care | Data Engineer 1 | us il | 2026-12-11 | ~5d old | 50 | [apply](https://dulyhealthandcare.wd1.myworkdayjobs.com/Duly/job/Downers-Grove-Illinois/Data-Engineer-I_JR119990) | ok |
@@ -4915,14 +4915,14 @@ _120 of these carry a `~` age: the source states a whole day or a date, so membe
 | University of Wisconsin-Madison | Data Engineer | madison | 2026-12-11 | ~5d old | 50 | [apply](https://wisconsin.wd1.myworkdayjobs.com/UW_Madison/job/Madison-WI/CCANDL-Data-Engineer_JR10017126) | ok |
 | Booz Allen | Data Engineer - Junior | dc metro | 2026-12-11 | ~4d old | 50 | [apply](https://bah.wd1.myworkdayjobs.com/en-US/bah_jobs/job/Arlington-VA/Data-Engineer--Junior_R0255160) | ok |
 | Redly Games | Unreal Gameplay Developer - Mobile Game | us in / remote | 2026-12-10 | ~6d old | 50 | [apply](https://jobs.ashbyhq.com/redlygames/c26d3b00-aabc-4d9b-a28a-50085ad303a9/application?embed=true) | ok |
-| Gauntlet | Quant Developer - Early Career | nyc / remote | 2026-12-10 | ~4d old | 50 | [apply](https://jobs.lever.co/gauntlet/978063ac-f71a-4bfa-973a-4de0c65ec344) | ok |
+| Gauntlet | Quant Developer - Early Career | nyc / remote | 2026-12-10 | ~5d old | 50 | [apply](https://jobs.lever.co/gauntlet/978063ac-f71a-4bfa-973a-4de0c65ec344) | ok |
 | Aiimi | Consultant – Graduate Data Scientist | milton keynes uk | 2026-12-09 | 6d old | 50 | [apply](https://aiimi.careers.hibob.com/jobs/f82c0e52-ca3d-4754-b123-a66de72105ba) | ok |
 | WPP Media | Associate Data Engineer - Data Engineering | london | 2026-12-09 | 6d old | 50 | [apply](https://job-boards.greenhouse.io/wppmedia/jobs/5482994008) | ok |
-| Choice Hotels | Data Engineer 1 | phoenix | 2026-12-09 | ~5d old | 50 | [apply](https://choicehotels.wd5.myworkdayjobs.com/en-US/external/job/Scottsdale-AZ---SkyTouch-Technology/Data-Engineer-1_R22306) | ok |
-| PwC | Managed Services - Data Engineer - Experienced Associate | us nv | 2026-12-09 | ~5d old | 50 | [apply](https://pwc.wd3.myworkdayjobs.com/en-US/us_experienced_careers/job/GA-Atlanta/Managed-Services---Data-Engineer---Experienced-Associate_779496WD) | ok |
+| Choice Hotels | Data Engineer 1 | phoenix | 2026-12-09 | ~6d old | 50 | [apply](https://choicehotels.wd5.myworkdayjobs.com/en-US/external/job/Scottsdale-AZ---SkyTouch-Technology/Data-Engineer-1_R22306) | ok |
+| PwC | Managed Services - Data Engineer - Experienced Associate | us nv | 2026-12-09 | ~6d old | 50 | [apply](https://pwc.wd3.myworkdayjobs.com/en-US/us_experienced_careers/job/GA-Atlanta/Managed-Services---Data-Engineer---Experienced-Associate_779496WD) | ok |
 | Datalab USA | Programmer Analyst - Marketing Analytics - Entry-level data scientist | us md | 2026-12-08 | 7d old | 50 | [apply](https://jobs.lever.co/datalabusa/bcbca84c-35b2-4d7d-aa9b-e3a0405e8cf3/apply) | ok |
 | Accenture Federal Services | Data Engineer | us va | 2026-12-08 | ~7d old | 50 | [apply](https://boards.greenhouse.io/accenturefederalservices/jobs/4735029006?gh_jid=4735029006) | ok |
-| Lilly | Data Engineer - R2-R4 | us in | 2026-12-08 | ~6d old | 50 | [apply](https://lilly.wd115.myworkdayjobs.com/en-US/lly/job/US-Indianapolis-IN/Data-Engineer--R2-R4-_R-116896) | ok |
+| Lilly | Data Engineer - R2-R4 | us in | 2026-12-08 | ~7d old | 50 | [apply](https://lilly.wd115.myworkdayjobs.com/en-US/lly/job/US-Indianapolis-IN/Data-Engineer--R2-R4-_R-116896) | ok |
 | NextEra Energy | Associate Data Scientist | us fl | 2026-12-08 | 7d old | 50 | [apply](https://jobs.nexteraenergy.com/job/Plantation-Associate-Data-Scientist-FL-33317/1456892200/?ats=successfactors) | ok |
 | Goldman Sachs | Product Data Engineering - Data Steward - Associate - Salt Lake City - UT | salt lake | 2026-12-07 | ~8d old | 50 | [apply](https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3002/job/190461) | ok |
 | Deluxe | Associate Data Engineer | atlanta | 2026-12-07 | ~9d old | 50 | [apply](https://deluxe.wd5.myworkdayjobs.com/en-US/USA_CAN/job/Atlanta-GA-USA/Data-Engineer---Associate_261401WD) | ok |
@@ -4978,7 +4978,7 @@ _120 of these carry a `~` age: the source states a whole day or a date, so membe
 | Torch Technologies | Systems Engineer/Analyst - Air & Missile Defense | us al | 2026-11-17 | ~29d old | 50 | [apply](https://starfish.wd501.myworkdayjobs.com/Careers/job/Huntsville-AL/Systems-Engineer-Analyst--Air---Missile-Defense-_R2208-1) | ok |
 | OmegaHires | GCP Data Engineer | nashville | 2026-11-17 | ~28d old | 50 | [apply](https://omegahires.applytojob.com/apply/uEQm44ATpi/GCP-Data-Engineer) | ok |
 | Bank OZK | Data Engineer - Risk Management | us ar | 2026-11-16 | ~29d old | 50 | [apply](https://careers-ozk.icims.com/jobs/6888/job) | ok |
-| Context Labs | Data Scientist - Energy (Oil & Gas) | houston | 2026-11-16 | 28d old | 50 | [apply](https://contextlabs.bamboohr.com/careers/187/) | ok |
+| Context Labs | Data Scientist - Energy (Oil & Gas) | houston | 2026-11-16 | 29d old | 50 | [apply](https://contextlabs.bamboohr.com/careers/187/) | ok |
 | Amazon | Software Development Engineer - Data | nyc | 2026-11-13 | ~32d old | 50 | [apply](https://www.amazon.jobs/jobs/10611635/apply) | blocked |
 | OneSource Virtual | Application Support Developer | remote / remote | 2026-11-13 | ~32d old | 50 | [apply](https://vhr-osvhr.wd1.myworkdayjobs.com/en-US/osv_external_career_site/job/US-Remote/Application-Support-Developer_REQ-2026-398) | ok |
 | Procter & Gamble | Data Engineer | london | 2026-11-13 | ~33d old | 50 | [apply](https://pg.wd5.myworkdayjobs.com/1000/job/Weybridge/Data-Engineer_R000162789) | ok |
@@ -4993,7 +4993,7 @@ _120 of these carry a `~` age: the source states a whole day or a date, so membe
 | Avante | Product Engineer - Agent Experience | seattle | 2026-11-11 | 34d old | 50 | [apply](https://job-boards.greenhouse.io/avante/jobs/4502314009) | ok |
 | XMSTART | Data Scientist | dc metro | 2026-11-11 | ~34d old | 50 | [apply](https://apply.workable.com/xm-start/j/EED8E65806/) | ok |
 | Guidehouse | Data Engineer | us al | 2026-11-11 | ~34d old | 50 | [apply](https://guidehouse.wd1.myworkdayjobs.com/en-US/external/job/US---AL-Huntsville/Data-Engineer_46403) | ok |
-| Bask Health | Frontend Engineer New Grad | us in / remote | 2026-11-11 | 33d old | 50 | [apply](https://apply.workable.com/bask-health-1/j/95FB1074E4/apply) | ok |
+| Bask Health | Frontend Engineer New Grad | us in / remote | 2026-11-11 | 34d old | 50 | [apply](https://apply.workable.com/bask-health-1/j/95FB1074E4/apply) | ok |
 | First Citizens Bank | Data Engineer I - Data Platform - Remote | rtp | 2026-11-10 | ~35d old | 50 | [apply](https://external-firstcitizens.icims.com/jobs/34622/job) | ok |
 | First Citizens Bank | Data Engineer I | rtp | 2026-11-10 | ~35d old | 50 | [apply](https://external-firstcitizens.icims.com/jobs/34606/job) | - |
 | Oracle | Platform Software Engineer 2 | nashville | 2026-11-10 | ~35d old | 50 | [apply](https://careers.oracle.com/jobs/#en/sites/jobsearch/job/350156) | ok |
@@ -5296,7 +5296,7 @@ _120 of these carry a `~` age: the source states a whole day or a date, so membe
 | Teya | Data Scientist | london | 2026-08-06 | 131d old | 50 | [apply](https://jobs.ashbyhq.com/teya/ee402538-d23e-47b8-8da8-69e6b1d35e1a/application?embed=true) | - |
 | Bigbear.ai | Data Engineer | us hi | 2026-08-06 | 131d old | 50 | [apply](https://careers.bigbear.ai/jobs/4497?icims=1) | ok |
 | Mastercard | Data Scientist I | salt lake | 2026-08-06 | ~131d old | 50 | [apply](https://mastercard.wd1.myworkdayjobs.com/en-US/corporatecareers/job/Salt-Lake-City-Utah-Holladay/Data-Scientist-I_R-286655) | ok |
-| Varsity Brands | Data Engineer I | us tx | 2026-08-06 | ~131d old | 50 | [apply](https://varsitybrands.wd503.myworkdayjobs.com/en-US/externalcareersite/job/TX---Farmers-Branch/Data-Engineer-I_JR114562) | - |
+| Varsity Brands | Data Engineer I | us tx | 2026-08-06 | ~132d old | 50 | [apply](https://varsitybrands.wd503.myworkdayjobs.com/en-US/externalcareersite/job/TX---Farmers-Branch/Data-Engineer-I_JR114562) | - |
 | AAA Club Alliance | Data Scientist | us tx | 2026-08-06 | ~132d old | 50 | [apply](https://ace.wd5.myworkdayjobs.com/careers/job/Coppell-TX/Entry-Level-Data-Scientist_JR202638253) | ok |
 | AssistRX | Data Engineer | us | 2026-08-05 | ~132d old | 50 | [apply](https://apply.workable.com/assist-rx/j/7F761604FA/) | ok |
 | Restaurant Brands International | Data Engineer I - Burger King | miami | 2026-08-05 | ~132d old | 50 | [apply](https://rbi.wd3.myworkdayjobs.com/en-US/rbi_external_career_site/job/Corp---Miami-Corporate-Office/Data-Engineer-I--Burger-King_R3622) | ok |
@@ -5325,7 +5325,7 @@ _120 of these carry a `~` age: the source states a whole day or a date, so membe
 | Amazon | Software Development Engineer - Android | boston | 2026-07-16 | ~152d old | 49 | [apply](https://www.amazon.jobs/jobs/10485096/apply) | - |
 | Amazon | Software Dev Engineer II - AMZ27376.1 | phoenix | 2026-12-11 | ~4d old | 48 | [apply](https://www.amazon.jobs/jobs/10626358/apply) | blocked |
 | Amazon | Software Dev Engineer II - AMZ27370.1 | denver | 2026-12-10 | ~5d old | 48 | [apply](https://www.amazon.jobs/jobs/10624553/apply) | blocked |
-| Amazon | Software Dev Engineer II - AMZ27369.1 | us ma | 2026-12-10 | ~4d old | 48 | [apply](https://www.amazon.jobs/jobs/10626360/apply) | blocked |
+| Amazon | Software Dev Engineer II - AMZ27369.1 | us ma | 2026-12-10 | ~5d old | 48 | [apply](https://www.amazon.jobs/jobs/10626360/apply) | blocked |
 | Amazon | Software Dev Engineer II - AMZ27480.2 | pittsburgh | 2026-12-06 | ~9d old | 48 | [apply](https://www.amazon.jobs/jobs/10621985/apply) | blocked |
 | Lockheed Martin | Software Engineer - E2 | us ca | 2026-12-05 | ~10d old | 48 | [apply](https://lockheedmartin.eightfold.ai/careers/job/996478336271) | ok |
 | Amazon | Software Dev Engineer II - AMZ27607.2 | portland | 2026-12-02 | ~13d old | 48 | [apply](https://www.amazon.jobs/jobs/10619450/apply) | blocked |
@@ -5476,12 +5476,12 @@ _120 of these carry a `~` age: the source states a whole day or a date, so membe
 | Fortinet | Junior Software Developer | sf bay | 2026-04-22 | 237d old | 48 | [apply](https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22744) | ok |
 | Salesforce | Software Engineering AMTS College Grad | sf bay | 2026-03-30 | 260d old | 48 | [apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Software-Engineering-AMTS--College-Grad-_JR368047-1) | - |
 | Automat | Software Engineer - Junior/Intermediate | sf bay | 2026-03-03 | 287d old | 48 | [apply](https://jobs.ashbyhq.com/automat/a4172515-0353-47ec-9c71-631a294aa137/application?embed=true) | ok |
-| SA Technologies | Software Developer | sf bay | 2026-02-25 | 292d old | 48 | [apply](https://jobs.smartrecruiters.com/SATechnologiesInc4/85211934) | blocked |
+| SA Technologies | Software Developer | sf bay | 2026-02-25 | 293d old | 48 | [apply](https://jobs.smartrecruiters.com/SATechnologiesInc4/85211934) | blocked |
 | Salesforce | Software Engineering AMTS/MTS – College Grad | sf bay | 2026-02-20 | 298d old | 48 | [apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Software-Engineering-AMTS-MTS--College-Grad-_JR330400-1) | ok |
 | First Citizens Bank | Data Engineer I | austin | 2026-11-10 | ~35d old | 47 | [apply](https://external-firstcitizens.icims.com/jobs/34622/job) | ok |
 | Zoox | Contract Student Worker - Autonomy Safety Data Engineer | boston | 2026-09-03 | 103d old | 47 | [apply](https://jobs.lever.co/zoox/dafe2927-74bf-4bef-8df0-cb0874595819/apply) | ok |
 | Emerald AI | Distributed Systems Engineer - Backend/Distributed Systems | boston | 2026-06-11 | 187d old | 47 | [apply](https://jobs.ashbyhq.com/emerald-ai/ca65afd7-4b42-45ac-9e17-ea88f07240af/application?embed=true) | ok |
-| OmegaHires | Azure Cloud Security Engineer | nyc | 2026-12-15 | ~19h old | 46 | [apply](https://omegahires.applytojob.com/apply/hTaXTmzU26/Azure-Cloud-Security-Engineer) | ok |
+| OmegaHires | Azure Cloud Security Engineer | nyc | 2026-12-15 | ~20h old | 46 | [apply](https://omegahires.applytojob.com/apply/hTaXTmzU26/Azure-Cloud-Security-Engineer) | ok |
 | Avanade | Data Engineer New Grad | toronto | 2026-12-11 | ~5d old | 46 | [apply](https://accenture.wd103.myworkdayjobs.com/AvanadeCareers/job/Toronto-40-King-St-W-Corp/Data-Engineer--Graduate-Opportunity_R00381289) | ok |
 | Intelliguard | Front-End Developer | us oh | 2026-12-09 | 6d old | 46 | [apply](https://ats.rippling.com/intelliguard/jobs/b79c546a-bd49-4a90-b666-7ca4948272cb) | ok |
 | Accenture Federal Services | Cleared Junior Data Engineer | us va | 2026-12-09 | ~6d old | 46 | [apply](https://boards.greenhouse.io/accenturefederalservices/jobs/4735029006?gh_jid=4735029006) | ok |
@@ -5525,7 +5525,7 @@ _120 of these carry a `~` age: the source states a whole day or a date, so membe
 | Bank OZK | Analyst - Data Engineering | us ar | 2026-11-05 | ~40d old | 46 | [apply](https://careers-ozk.icims.com/jobs/6553/job) | ok |
 | Magnite | Engineer 1 - Automation and Custom Applications | nyc | 2026-11-05 | ~41d old | 46 | [apply](https://osv-rubicon.wd5.myworkdayjobs.com/en-US/MagniteCareers/job/New-York---New-York/Engineer-I_R-01440) | ok |
 | Connecticut State Community College | Web Developer | us ct | 2026-11-05 | 40d old | 46 | [apply](https://ctstatecommunitycollege.applytojob.com/apply/eZ3iKftuW4/Web-Developer) | ok |
-| REI Systems | Junior Associate Software Engineer - Java Full Stack | us va | 2026-11-04 | 40d old | 46 | [apply](https://careers-reisystems.icims.com/jobs/3511/job?mobile=true&needsRedirect=false) | ok |
+| REI Systems | Junior Associate Software Engineer - Java Full Stack | us va | 2026-11-04 | 41d old | 46 | [apply](https://careers-reisystems.icims.com/jobs/3511/job?mobile=true&needsRedirect=false) | ok |
 | Morgan Stanley | Quantitative Strategist - Associate - Municipal Markets | nyc | 2026-11-04 | ~42d old | 46 | [apply](https://ms.wd5.myworkdayjobs.com/private/job/New-York-New-York-United-States-of-America/Fixed-Income-Division---Associate--Municipal-Markets--New-York-_JR046276) | ok |
 | Citi | Mortgage Quantitative Analyst - AVP | nyc | 2026-11-02 | ~43d old | 46 | [apply](https://citi.wd5.myworkdayjobs.com/en-US/2/job/New-York-New-York-United-States/Mortgage-Quantitative-Analyst--AVP_261004277) | ok |
 | Citi | Asset Backed Securities Quant | nyc | 2026-11-02 | ~43d old | 46 | [apply](https://citi.wd5.myworkdayjobs.com/en-US/2/job/New-York-New-York-United-States/Asset-Backed-Securities-Quant_261006747) | ok |
@@ -5545,7 +5545,7 @@ _120 of these carry a `~` age: the source states a whole day or a date, so membe
 | Wonderbrands | Fullstack Software Developer New Grad | etobicoke on canada | 2026-10-19 | ~58d old | 46 | [apply](https://careersen-wonderbrands.icims.com/jobs/27702/job?mobile=true&needsRedirect=false) | ok |
 | Citi | Angular Developer / Frontend Engineer | dallas | 2026-10-19 | ~58d old | 46 | [apply](https://citi.wd5.myworkdayjobs.com/2/job/Irving-Texas-United-States/Angular-Developer---Frontend-Engineer--Entry-Level-_26999296) | ok |
 | Atlas Air | Data Engineer | us ky | 2026-10-16 | ~60d old | 46 | [apply](https://www.atlasairworldwide.com/careers/job-board/?gh_jid=4455456009) | ok |
-| Meta | Software Engineer | seattle | 2026-10-15 | ~61d old | 46 | [apply](https://www.metacareers.com/jobs/1109736028124254) | blocked |
+| Meta | Software Engineer | seattle | 2026-10-15 | ~62d old | 46 | [apply](https://www.metacareers.com/jobs/1109736028124254) | blocked |
 | Microsoft | Firmware Engineer | seattle | 2026-10-15 | ~61d old | 46 | [apply](https://apply.careers.microsoft.com/careers/job/1970393557131473) | - |
 | i360technologies | Oracle Analytics FDI Developer | remote / remote | 2026-10-15 | ~61d old | 46 | [apply](https://job-boards.greenhouse.io/i360technologiesinc/jobs/4452547009) | ok |
 | Flexi | Junior Full-Stack Software Engineer | atlanta | 2026-10-15 | ~61d old | 46 | [apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4589460) | ok |
@@ -5696,17 +5696,17 @@ _120 of these carry a `~` age: the source states a whole day or a date, so membe
 | SpaceX | Software Engineer - Development Test - Starlink | seattle | 2026-04-30 | 229d old | 46 | [apply](https://boards.greenhouse.io/spacex/jobs/8532395002) | ok |
 | Milwaukee Tool | Machine Learning Engineer II | us wi | 2026-04-16 | ~243d old | 46 | [apply](https://tti.wd1.myworkdayjobs.com/en-US/milwaukee/job/Brookfield-WI/Machine-Learning-Engineer-II_R79826) | - |
 | Chamberlain Group | Software Engineer 1 - AI | us il | 2026-03-09 | 281d old | 46 | [apply](https://chamberlain.wd1.myworkdayjobs.com/Chamberlain_Group/job/Oak-Brook-IL/Software-Engineer-I---AI_JR30291) | ok |
-| Jobs for Humanity | AI Web Search Evaluator | dallas | 2026-02-23 | 294d old | 46 | [apply](https://jobs.smartrecruiters.com/JobsForHumanity/744000031457875) | blocked |
+| Jobs for Humanity | AI Web Search Evaluator | dallas | 2026-02-23 | 295d old | 46 | [apply](https://jobs.smartrecruiters.com/JobsForHumanity/744000031457875) | blocked |
 | Nextdoor | Machine Learning Engineer - New Grad 2026 | dallas | 2025-09-22 | 449d old | 46 | [apply](https://about.nextdoor.com/careers-list/?gh_jid=7264954) | ok |
-| Walden Robotics | Member of Technical Staff - Engineer - RL and Control | boston | 2026-12-15 | 15h old | 45 | [apply](https://ats.rippling.com/walden-robotics/jobs/79d3b808-9763-4028-880e-30b5487af9d3) | ok |
+| Walden Robotics | Member of Technical Staff - Engineer - RL and Control | boston | 2026-12-15 | 16h old | 45 | [apply](https://ats.rippling.com/walden-robotics/jobs/79d3b808-9763-4028-880e-30b5487af9d3) | ok |
 | Manulife Financial | Graduate Recruitment Opportunities - Technology | boston | 2026-12-11 | ~5d old | 45 | [apply](https://manulife.wd3.myworkdayjobs.com/en-US/MFCJH_adminJobs/job/Boston-Massachusetts/Graduate-Recruitment-Opportunities--GRO----Technology_JR26120251) | ok |
-| Allied Consultants | Junior Developer | austin | 2026-12-09 | ~5d old | 45 | [apply](https://careers-alliedconsultants.icims.com/jobs/9383/junior-developer/job) | ok |
-| NXP Semiconductors | Entry Level HPC/Linux DevOps Engineer | austin | 2026-12-09 | ~5d old | 45 | [apply](https://nxp.wd116.myworkdayjobs.com/en-US/careers/job/Austin-Oakhill-Office/Entry-Level-HPC-Linux-DevOps-Engineer_R-10068433) | ok |
+| Allied Consultants | Junior Developer | austin | 2026-12-09 | ~6d old | 45 | [apply](https://careers-alliedconsultants.icims.com/jobs/9383/junior-developer/job) | ok |
+| NXP Semiconductors | Entry Level HPC/Linux DevOps Engineer | austin | 2026-12-09 | ~6d old | 45 | [apply](https://nxp.wd116.myworkdayjobs.com/en-US/careers/job/Austin-Oakhill-Office/Entry-Level-HPC-Linux-DevOps-Engineer_R-10068433) | ok |
 | Eyebot | Junior Vision Engineer | boston | 2026-12-04 | ~12d old | 45 | [apply](https://jobs.ashbyhq.com/eyebot/77547a64-219f-4ed1-8aad-461021514cdc/application?embed=true) | ok |
 | Anduril Industries | 2027 New Grad Optical Engineer | boston | 2026-11-30 | 15d old | 45 | [apply](https://boards.greenhouse.io/andurilindustries/jobs/5289997007?gh_jid=5289997007) | ok |
 | American Family Insurance | Associate Technical Engineer - Cloud Technologies | boston | 2026-11-20 | ~25d old | 45 | [apply](https://amfam.wd1.myworkdayjobs.com/en-US/careers/job/MA-Boston/Associate-Technical-Engineer---Cloud-Technologies_R39872) | ok |
 | SharkNinja | Associate Product Developer - Robots | boston | 2026-11-17 | ~28d old | 45 | [apply](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4729918006) | ok |
-| All Options | Graduate Quantitative Researcher | austin | 2026-11-16 | 28d old | 45 | [apply](https://alloptions.bamboohr.com/careers/86/) | ok |
+| All Options | Graduate Quantitative Researcher | austin | 2026-11-16 | 29d old | 45 | [apply](https://alloptions.bamboohr.com/careers/86/) | ok |
 | CDK Global | Associate Database Engineer | austin | 2026-11-12 | ~34d old | 45 | [apply](https://cdk.wd1.myworkdayjobs.com/en-US/CDK/job/Austin-TX-USA/Associate-Database-Engineer_JR9386) | ok |
 | SharkNinja | Forward Deployed Engineer - Entry Level - THE FIN | boston | 2026-11-11 | 34d old | 45 | [apply](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4728305006) | ok |
 | HarbourVest | Junior Quantitative Investment Engineer | boston | 2026-11-04 | ~41d old | 45 | [apply](https://harbourvest.wd5.myworkdayjobs.com/en-US/hvp/job/Boston/Junior-Quantitative-Investment-Engineer_R2609) | ok |
@@ -5746,13 +5746,13 @@ _120 of these carry a `~` age: the source states a whole day or a date, so membe
 | SharkNinja | Associate Product Developer - Indoor Heated | boston | 2026-08-11 | ~126d old | 45 | [apply](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4734116006) | - |
 | SharkNinja | Associate Product Developer - Ninja APAC | boston | 2026-08-11 | ~126d old | 45 | [apply](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4703760006) | ok |
 | Federal Reserve | Associate Application Developer - Network Automation | boston | 2026-08-06 | ~131d old | 45 | [apply](https://rb.wd5.myworkdayjobs.com/en-US/frs/job/Boston-MA/Associate-Application-Developer---Network-Automation_R-0000032940-1) | ok |
-| Holman | Developer I | us nj / remote | 2026-12-14 | ~23h old | 44 | [apply](https://holmanautogroup.wd1.myworkdayjobs.com/en-US/holmanenterprisescareers/job/Remote-NJ-US/Developer-I_R0057860) | ok |
+| Holman | Developer I | us nj / remote | 2026-12-14 | ~1d old | 44 | [apply](https://holmanautogroup.wd1.myworkdayjobs.com/en-US/holmanenterprisescareers/job/Remote-NJ-US/Developer-I_R0057860) | ok |
 | Kafene | Revenue Operations Automation Engineer | us in / remote | 2026-12-14 | ~2d old | 44 | [apply](https://jobs.ashbyhq.com/kafene/31972f87-adeb-482f-a44e-1af758ff1d7c/application?embed=true) | ok |
 | Lamb Weston | Associate Developer | us id / remote | 2026-12-14 | ~1d old | 44 | [apply](https://lambweston.wd1.myworkdayjobs.com/en-US/lamb_external/job/Eagle-ID-USA-Global-Headquarters/Associate-Developer_Req-272429) | ok |
 | BNSF Railway | Technology Trainee | us in / remote | 2026-12-11 | 4d old | 44 | [apply](https://bnsf.jobs2web.com/job/REMOTE-bnsf-tech-Trainee-2027-(Remote-US)-US-76131/1428269800/?ats=successfactors) | ok |
-| Unisys | Application Sustainment Developer - .NET/Java - Federal Civilian | us pa / remote | 2026-12-09 | ~5d old | 44 | [apply](https://unisys.wd5.myworkdayjobs.com/en-US/external/job/Remote-PA-United-States-of-America/Application-Sustainment-Developer--NET-Java----Federal-Civilian_REQ577561) | ok |
+| Unisys | Application Sustainment Developer - .NET/Java - Federal Civilian | us pa / remote | 2026-12-09 | ~6d old | 44 | [apply](https://unisys.wd5.myworkdayjobs.com/en-US/external/job/Remote-PA-United-States-of-America/Application-Sustainment-Developer--NET-Java----Federal-Civilian_REQ577561) | ok |
 | Tandem Diabetes Care | Analytics Engineer 1 | us in / remote | 2026-12-09 | ~7d old | 44 | [apply](https://tandemdiabetes.wd12.myworkdayjobs.com/tandemdiabetes/job/Remote-US/Analytics-Engineer-I_JR101768) | ok |
-| AST SpaceMobile | ATE Associate Software Engineer | us tx | 2026-12-01 | ~13d old | 44 | [apply](https://ast-science.com/company/careers/?gh_jid=4758334005) | ok |
+| AST SpaceMobile | ATE Associate Software Engineer | us tx | 2026-12-01 | ~14d old | 44 | [apply](https://ast-science.com/company/careers/?gh_jid=4758334005) | ok |
 | Hewlett Packard Enterprise | Software Engineer - Block Storage UK | bristol uk | 2026-11-27 | ~19d old | 44 | [apply](https://hpe.wd5.myworkdayjobs.com/WFMathpe/job/Bristol-Avon-United-Kingdom/Software-Engineer---Block-Storage-UK_1218994) | ok |
 | Inductive Automation | Software Solutions Engineer I - Hybrid - Folsom - CA | us ca | 2026-11-23 | ~22d old | 44 | [apply](https://jobs.ashbyhq.com/inductive-automation-llc/1942308d-84ac-4feb-83f0-5d16a1f2c0bf) | ok |
 | Microsoft | Software Engineer II - CTJ - Top Secret | dc metro | 2026-11-20 | ~25d old | 44 | [apply](https://apply.careers.microsoft.com/careers/job/1970393557076223) | blocked |
@@ -5761,7 +5761,7 @@ _120 of these carry a `~` age: the source states a whole day or a date, so membe
 | Hewlett Packard Enterprise | Linux Software Engineer | us ca | 2026-11-18 | ~28d old | 44 | [apply](https://hpe.wd5.myworkdayjobs.com/WFMathpe/job/Roseville-California-United-States-of-America/Linux-Software-engineer_1217876-1) | - |
 | Motorola Solutions | Web Interface Software Engineer | us la | 2026-11-18 | ~28d old | 44 | [apply](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Los-Angeles-CA/Web-Interface-Software-Engineer_R70951) | - |
 | Bask Health | Product Engineer New Grad | us in / remote | 2026-11-11 | 34d old | 44 | [apply](https://apply.workable.com/bask-health-1/j/E7E44CA0FC/apply) | ok |
-| Bask Health | Junior Design Engineer | us in / remote | 2026-11-11 | 33d old | 44 | [apply](https://apply.workable.com/bask-health-1/j/E8EA53DF48/apply) | ok |
+| Bask Health | Junior Design Engineer | us in / remote | 2026-11-11 | 34d old | 44 | [apply](https://apply.workable.com/bask-health-1/j/E8EA53DF48/apply) | ok |
 | Bask Health | Junior Product Engineer - Interactive Experiences | us in / remote | 2026-11-11 | 34d old | 44 | [apply](https://apply.workable.com/bask-health-1/j/7B69E15EFA/apply) | ok |
 | Appodeal | Junior Software Engineer | us fl | 2026-11-10 | 35d old | 44 | [apply](https://job-boards.greenhouse.io/appodeal/jobs/4918549008) | ok |
 | Trinzic | Software Engineer 1 | us al | 2026-11-09 | ~37d old | 44 | [apply](https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Huntsville-Alabama/Software-Engineer_R3001308) | ok |
@@ -5819,7 +5819,7 @@ _120 of these carry a `~` age: the source states a whole day or a date, so membe
 | Affirm | Software Engineer, Early Career (London) | london | 2026-10-12 | 64d old | 44 | [apply](https://job-boards.greenhouse.io/affirm/jobs/8011718003) | ok |
 | Affirm | Software Engineer I, Early Career (London) | london | 2026-10-12 | 64d old | 44 | [apply](https://job-boards.greenhouse.io/affirm/jobs/8011718003) | ok |
 | Affirm | Software Engineer New Grad - Instruments team | london | 2026-10-12 | 64d old | 44 | [apply](https://job-boards.greenhouse.io/affirm/jobs/8011718003) | ok |
-| Raydar | Full Stack Software Engineer | nyc | 2026-10-11 | ~64d old | 44 | [apply](https://apply.workable.com/raydar/j/42B1BE506E/) | ok |
+| Raydar | Full Stack Software Engineer | nyc | 2026-10-11 | ~65d old | 44 | [apply](https://apply.workable.com/raydar/j/42B1BE506E/) | ok |
 | Shield AI | Engineer II - Software Test and Automation - R6221 - New Grad | dc metro | 2026-10-10 | ~66d old | 44 | [apply](https://jobs.lever.co/shieldai/ebf49595-032b-493d-a80e-3ac00eb4d0ab) | ok |
 | Triumph Arcade | Software Engineer - Operations Technology & Automation | us | 2026-10-10 | ~66d old | 44 | [apply](https://jobs.ashbyhq.com/triumph-arcade/2d8c5061-2419-4755-80d8-c808eef4a82b) | ok |
 | Shield AI | Engineer II - Software - Factory - R6217 - New Grad | dc metro | 2026-10-10 | ~66d old | 44 | [apply](https://jobs.lever.co/shieldai/681efe7f-2c2a-4830-8976-9a6f77d9d3e5) | ok |
@@ -5982,7 +5982,7 @@ _120 of these carry a `~` age: the source states a whole day or a date, so membe
 | Amazon | Data Engineer II - AMZ10595704 | denver | 2026-10-13 | ~63d old | 42 | [apply](https://www.amazon.jobs/jobs/10577490/apply) | blocked |
 | Akima | Junior Data Scientist | us md | 2026-10-09 | ~67d old | 42 | [apply](https://careers-akima.icims.com/jobs/26163/job) | ok |
 | TobogganLabs | Junior Data Scientist | montreal | 2026-10-06 | 70d old | 42 | [apply](https://job-boards.greenhouse.io/tobogganlabs/jobs/8014569003) | ok |
-| Meta | Software Engineer - Product | nyc | 2026-10-05 | ~70d old | 42 | [apply](https://www.metacareers.com/jobs/1412629094407475) | blocked |
+| Meta | Software Engineer - Product | nyc | 2026-10-05 | ~71d old | 42 | [apply](https://www.metacareers.com/jobs/1412629094407475) | blocked |
 | Versant Media | Data Engineer II | us fl | 2026-10-05 | ~71d old | 42 | [apply](https://jobs.smartrecruiters.com/Versant3/744000153488694-data-engineer-ii?oga=true) | blocked |
 | Switchboard Hiring | Associate Data Engineer | us co | 2026-10-01 | ~75d old | 42 | [apply](https://jobs.ashbyhq.com/switchboard/1699538e-eca3-4626-89a6-0eaa88130dcd) | ok |
 | CACI | Data Engineering/Analytics Support | us ca | 2026-09-30 | ~77d old | 42 | [apply](https://caci.wd1.myworkdayjobs.com/external/job/Norco-CA-US/Data-Engineering-Analytics-Support_334802) | - |
@@ -6029,7 +6029,7 @@ _120 of these carry a `~` age: the source states a whole day or a date, so membe
 | GovWell Technologies | Software Engineer | nyc | 2026-05-19 | ~210d old | 42 | [apply](https://jobs.ashbyhq.com/govwell/5d6a3d2d-065b-48ae-942b-fbcfd83d4bdd) | ok |
 | TSC | Systems Engineer 1 | us md | 2026-05-16 | 213d old | 42 | [apply](https://tsc.wd12.myworkdayjobs.com/en-US/TSC-Careers/job/Silver-Spring-MD/Systems-Engineer-I_JR2566) | ok |
 | The Walt Disney Company | Data Engineer 1 | la | 2026-04-23 | 236d old | 42 | [apply](https://disney.wd5.myworkdayjobs.com/disneycareer/job/Santa-Monica-CA-USA/Data-Engineer-I_10147074) | ok |
-| Jobsbridge | Entry Level Mobile Developer | sf bay | 2026-02-23 | 294d old | 42 | [apply](https://jobs.smartrecruiters.com/Jobsbridge1/88661485) | - |
+| Jobsbridge | Entry Level Mobile Developer | sf bay | 2026-02-23 | 295d old | 42 | [apply](https://jobs.smartrecruiters.com/Jobsbridge1/88661485) | - |
 | Amazon | Cloud HDE II - AMZ009076 | austin | 2026-11-06 | ~39d old | 41 | [apply](https://www.amazon.jobs/jobs/10598761/apply) | blocked |
 | Applied Materials | Business Intelligence Analyst 1 - Global Supply Chain - Supply Chain Rotational Program | austin | 2026-08-31 | ~107d old | 41 | [apply](https://amat.wd1.myworkdayjobs.com/External/job/AustinTX/Global-Supply-Chain-Rotational-Program--Business-Intelligence-Analyst-I--New-College-Grad--Bachelor-s--Austin-TX-_R2627400) | ok |
 | LPL Financial | New Grad 2027 - Software Engineer | austin | 2026-08-18 | ~119d old | 41 | [apply](https://lplfinancial.wd1.myworkdayjobs.com/en-US/university/job/Fort-MillCharlotte/New-Grad-2027---Software-Engineering_R-052475) | ok |
@@ -6046,20 +6046,20 @@ _120 of these carry a `~` age: the source states a whole day or a date, so membe
 | Symbotic | Software Engineer New Grad | boston | 2026-05-19 | 210d old | 41 | [apply](https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/New-Grad--Software-Engineer_R6770) | ok |
 | Allen Control Systems | Software Engineer - All Levels | austin | 2026-05-18 | 211d old | 41 | [apply](https://jobs.ashbyhq.com/allen-control-systems/ea9cfc80-583c-48a9-a719-a17f572c6486/application?embed=true) | ok |
 | Axon | Software Engineer 1 | boston | 2026-04-07 | 252d old | 41 | [apply](https://job-boards.greenhouse.io/axontalentcommunity/jobs/8010994003) | - |
-| North Star Staffing Solutions | Software Engineer - Multiple Teams | boston | 2026-02-24 | 293d old | 41 | [apply](https://jobs.smartrecruiters.com/NorthStarStaffingSolutions1/84325294) | blocked |
-| Future Technologies | Junior Engineer/Analyst | us va | 2026-12-15 | 11h old | 40 | [apply](https://secure7.saashr.com/ta/6208390.careers?ShowJob=654816043&lang=en-US) | ok |
+| North Star Staffing Solutions | Software Engineer - Multiple Teams | boston | 2026-02-24 | 294d old | 41 | [apply](https://jobs.smartrecruiters.com/NorthStarStaffingSolutions1/84325294) | blocked |
+| Future Technologies | Junior Engineer/Analyst | us va | 2026-12-15 | 12h old | 40 | [apply](https://secure7.saashr.com/ta/6208390.careers?ShowJob=654816043&lang=en-US) | ok |
 | PathStone | Placement & Career Services Developer | us nj | 2026-12-15 | ~just posted | 40 | [apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=89066319-3d2d-43f2-88e4-ea45aa701c73&jobId=601512) | ok |
 | Dr. Squatch | Fragrance Product Developer | us ca | 2026-12-15 | ~just posted | 40 | [apply](https://job-boards.greenhouse.io/drsquatch/jobs/6294059004) | ok |
 | Barclays | Customer and Digital Data Science Graduate Programme | london | 2026-12-15 | ~1d old | 40 | [apply](https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Canary-Wharf-1-Churchill-Place/XMLNAME-2027-Customer-and-Digital---Data-Science-Graduate-Programme-London_JR-0000129330) | ok |
-| Triple Point | Junior Developer | london | 2026-12-15 | 22h old | 40 | [apply](https://job-boards.eu.greenhouse.io/triplepointllp/jobs/5073624101) | ok |
+| Triple Point | Junior Developer | london | 2026-12-15 | 23h old | 40 | [apply](https://job-boards.eu.greenhouse.io/triplepointllp/jobs/5073624101) | ok |
 | HSBC | Data Graduate | sheffield uk | 2026-12-14 | 1d old | 40 | [apply](https://apply.careers.hsbc.com/emergingtalent/job/Sheffield-Data-Graduate-S1-4NB/1379804357/?ats=successfactors) | ok |
 | TXSE | Core Exchange Developer | dallas | 2026-12-14 | 1d old | 40 | [apply](https://jobs.lever.co/txse/5853e3e9-24d2-4c36-b23f-d527fa911a21/apply) | ok |
 | Scotiabank | Developer | toronto | 2026-12-14 | 1d old | 40 | [apply](https://jobs.scotiabank.com/job/Scarborough-Developer-ON-M1L4S2/606157917/?ats=successfactors) | ok |
 | SOCOTEC UK & Ireland | GIS Engineer | derby uk | 2026-12-14 | 1d old | 40 | [apply](https://jobs.smartrecruiters.com/SOCOTECUKIreland/744000166995245) | blocked |
-| American Family Insurance | Associate Technical Engineer - Data Science - Hybrid | madison | 2026-12-14 | ~23h old | 40 | [apply](https://amfam.wd1.myworkdayjobs.com/en-US/amfam-private/job/WI-Madison/Associate-Technical-Engineer---Data-Science--Hybrid-_R39916) | ok |
+| American Family Insurance | Associate Technical Engineer - Data Science - Hybrid | madison | 2026-12-14 | ~1d old | 40 | [apply](https://amfam.wd1.myworkdayjobs.com/en-US/amfam-private/job/WI-Madison/Associate-Technical-Engineer---Data-Science--Hybrid-_R39916) | ok |
 | Wellmark | Associate Enterprise Cloud Engineer - Open to hiring at the Enterprise Cloud Engineer 1 level | us ia | 2026-12-13 | ~2d old | 40 | [apply](https://jobs.smartrecruiters.com/WellmarkInc/744000166789739-associate-enterprise-cloud-engineer-open-to-hiring-at-the-enterprise-cloud-engineer-1-level-?oga=true) | blocked |
 | Persona AI | Engineer 1 - Perception | houston | 2026-12-13 | ~3d old | 40 | [apply](https://jobs.ashbyhq.com/persona.ai/7f823766-f874-4406-b2a4-86bb79d34bf6/application?embed=true) | ok |
-| KeyBank | Sailpoint IIQ Developer | us oh | 2026-12-13 | ~1d old | 40 | [apply](https://keybank.wd5.myworkdayjobs.com/en-US/external_career_site/job/Brooklyn-OH/Sailpoint-IIQ-Developer_R-43738) | ok |
+| KeyBank | Sailpoint IIQ Developer | us oh | 2026-12-13 | ~2d old | 40 | [apply](https://keybank.wd5.myworkdayjobs.com/en-US/external_career_site/job/Brooklyn-OH/Sailpoint-IIQ-Developer_R-43738) | ok |
 | Medtronic | Data Analyst Apprentice - Supply Chain Insights | watford uk | 2026-12-11 | ~5d old | 40 | [apply](https://medtronic.wd1.myworkdayjobs.com/redeploymentmedtroniccareers/job/Watford-Hertfordshire-United-Kingdom/Data-Analyst-Apprentice---Supply-Chain-Insights_R83329) | - |
 | New Jersey Resources | Associate Business Application Developer | us nj | 2026-12-11 | ~4d old | 40 | [apply](https://jobs.dayforcehcm.com/en-US/njr/candidateportal/jobs/8703) | ok |
 | Intetics | Field Data Researcher | detroit | 2026-12-11 | 4d old | 40 | [apply](https://apply.workable.com/intetics-2/j/C438FAFDBA/apply) | ok |
@@ -6068,10 +6068,10 @@ _120 of these carry a `~` age: the source states a whole day or a date, so membe
 | PNC | Quantitative Analytics & Model Development Analyst - Retail Lending | pittsburgh | 2026-12-11 | ~4d old | 40 | [apply](https://pnc.wd5.myworkdayjobs.com/en-US/external/job/PA---Pittsburgh-15222/Quantitative-Analytics---Model-Development-Analyst---Retail-Lending_R241184-1) | ok |
 | Vortexa | Graduate Energy Market Analyst | london | 2026-12-10 | 5d old | 40 | [apply](https://apply.workable.com/vortexa/j/DD82EA2D3B/apply) | ok |
 | Accenture | Application Developer Springboot Java | dc metro | 2026-12-10 | ~6d old | 40 | [apply](https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/VA---Reston/Application-Developer-Springboot-Java-6616263_14944850) | ok |
-| REI Systems | Associate Java Developer | us va | 2026-12-10 | ~4d old | 40 | [apply](https://careers-reisystems.icims.com/jobs/3796/associate-java-developer/job) | ok |
+| REI Systems | Associate Java Developer | us va | 2026-12-10 | ~5d old | 40 | [apply](https://careers-reisystems.icims.com/jobs/3796/associate-java-developer/job) | ok |
 | DFX5 | AWS Developer Entry Level | alberta canada | 2026-12-09 | 6d old | 40 | [apply](https://dfx5hq.bamboohr.com/careers/70/) | ok |
-| Stitch Consulting Services | Associate Email Developer | us in | 2026-12-09 | ~5d old | 40 | [apply](https://apply.workable.com/stitch-consulting-services-inc/j/31CCDF9448/) | ok |
-| KeyBank | Quant Analytics Associate - Market Risk | us oh | 2026-12-09 | ~5d old | 40 | [apply](https://keybank.wd5.myworkdayjobs.com/en-US/external_career_site/job/Cleveland-OH/Quant-Analytics-Associate_R-42718) | ok |
+| Stitch Consulting Services | Associate Email Developer | us in | 2026-12-09 | ~6d old | 40 | [apply](https://apply.workable.com/stitch-consulting-services-inc/j/31CCDF9448/) | ok |
+| KeyBank | Quant Analytics Associate - Market Risk | us oh | 2026-12-09 | ~6d old | 40 | [apply](https://keybank.wd5.myworkdayjobs.com/en-US/external_career_site/job/Cleveland-OH/Quant-Analytics-Associate_R-42718) | ok |
 | Remarcable | Associate Analytics Engineer 1 | vancouver | 2026-12-08 | ~8d old | 40 | [apply](https://jobs.ashbyhq.com/remarcable-inc/c1429908-55c0-4e0b-849c-00424ed89aa3/application?embed=true) | ok |
 | Caterpillar | Autonomy Engineer | us az | 2026-12-08 | ~7d old | 40 | [apply](https://cat.wd5.myworkdayjobs.com/en-US/caterpillarcareers/job/Green-Valley-Arizona/Autonomy-Engineer_R0000408766) | ok |
 | Persona AI | Engineer I - DevOps | houston | 2026-12-08 | ~7d old | 40 | [apply](https://jobs.ashbyhq.com/persona.ai/ded9b440-0dbf-4cd8-948c-d85120dea6d0) | ok |
@@ -6164,7 +6164,7 @@ _120 of these carry a `~` age: the source states a whole day or a date, so membe
 | USAN | Application Developer New Grad | us ga | 2026-11-20 | 25d old | 40 | [apply](https://usan.bamboohr.com/careers/204/) | ok |
 | Amazon | Network Deployment Engineer - Amazon Dedicated Cloud - NIDD | denver | 2026-11-20 | ~25d old | 40 | [apply](https://www.amazon.jobs/jobs/10610384/apply) | - |
 | MetaPhase | Junior Forward Deployed Engineer | dc metro | 2026-11-19 | 26d old | 40 | [apply](https://jobs.jobvite.com/metaphaseconsulting/job/oaR7Afws?nl=1&nl=1&fr=false) | ok |
-| Veregy | Energy Engineer | us il | 2026-11-19 | 25d old | 40 | [apply](https://workforcenow.adp.com/job?cid=c5bf927d-75b0-4e6e-8d59-de5517866227&jobId=9201302533317_48) | ok |
+| Veregy | Energy Engineer | us il | 2026-11-19 | 26d old | 40 | [apply](https://workforcenow.adp.com/job?cid=c5bf927d-75b0-4e6e-8d59-de5517866227&jobId=9201302533317_48) | ok |
 | Frost Bank | Engineer I - DevOps | us tx | 2026-11-19 | ~26d old | 40 | [apply](https://frostbank.wd5.myworkdayjobs.com/en-US/external/job/San-Antonio-TX---One-Frost/Engineer-I---DevOps_R262343) | ok |
 | CDPQ | Developer - Digital Solutions and Analytics - Liquid Markets | montreal | 2026-11-19 | ~27d old | 40 | [apply](https://cdpq.wd10.myworkdayjobs.com/CDPQ/job/Montreal/Analyste--Analytique---Marchs-boursiers_R05211) | ok |
 | Target | Associate Technical Developer - Owned Brands - Intimates/Sleep | minneapolis | 2026-11-19 | ~26d old | 40 | [apply](https://target.wd5.myworkdayjobs.com/en-US/targetcareers/job/1000-Nicollet-Mall-MinneapolisMN-55403-2542/Associate-Technical-Developer--Owned-Brands---Intimates-Sleep_R0000481357) | ok |
@@ -6211,7 +6211,7 @@ _120 of these carry a `~` age: the source states a whole day or a date, so membe
 | WME Express | Robotics Data Collection Operator | us ca | 2026-11-11 | 34d old | 40 | [apply](https://wmeexpress.applytojob.com/apply/k9CWwYbRvW/Vehicle-Data-Collector-Robotic) | ok |
 | PathStone | Placement & Career Services Developer | us ny | 2026-11-10 | ~35d old | 40 | [apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=89066319-3d2d-43f2-88e4-ea45aa701c73&jobId=605576) | ok |
 | Cisco | Cloud Engineer II - Full Time - United States | us nc | 2026-11-10 | ~35d old | 40 | [apply](https://cisco.wd5.myworkdayjobs.com/en-US/cisco_careers/job/RTP-North-Carolina-US/Cloud-Engineer-II--Full-Time----United-States_2031378) | ok |
-| Nutanix | Member of Technical Staff 3 | vancouver | 2026-11-10 | 34d old | 40 | [apply](https://jobs.jobvite.com/nutanix/job/ob35AfwD?nl=1&nl=1&fr=false) | ok |
+| Nutanix | Member of Technical Staff 3 | vancouver | 2026-11-10 | 35d old | 40 | [apply](https://jobs.jobvite.com/nutanix/job/ob35AfwD?nl=1&nl=1&fr=false) | ok |
 | Legal & General | Asset Management Data Apprentice | cardiff uk | 2026-11-10 | 35d old | 40 | [apply](https://jobs.smartrecruiters.com/LegalAndGeneral/744000160854169) | blocked |
 | OmegaHires | Cloud IAM Security Engineer | dc metro | 2026-11-10 | ~35d old | 40 | [apply](https://omegahires.applytojob.com/apply/wAnhTvCb3o/Cloud-IAM-Security-Engineer) | ok |
 | Johns Hopkins Applied Physics Laboratory | Algorithm Development Engineer | us md | 2026-11-10 | 35d old | 40 | [apply](https://careers.jhuapl.edu/jobs/60916?icims=1&lang=en-us) | ok |
@@ -6891,7 +6891,7 @@ _120 of these carry a `~` age: the source states a whole day or a date, so membe
 | Luminance | R&D Engineer | london | 2026-08-06 | 131d old | 40 | [apply](https://apply.workable.com/luminance-1/j/A1D847B654/apply) | ok |
 | Walleye Capital | Quantitative Researcher - Single Stock Volatility | miami | 2026-08-06 | 131d old | 40 | [apply](https://job-boards.greenhouse.io/walleyecapital-external-fulltime/jobs/4690167006) | ok |
 | Luminance | Applications Engineer | london | 2026-08-06 | 131d old | 40 | [apply](https://apply.workable.com/luminance-1/j/6415D21465/apply) | ok |
-| SBT Global | Jr. Java Developer | dallas | 2026-08-06 | ~131d old | 40 | [apply](https://jobs.smartrecruiters.com/SBTGlobalInc/3743990014439091-jr-java-developer?oga=true) | blocked |
+| SBT Global | Jr. Java Developer | dallas | 2026-08-06 | ~132d old | 40 | [apply](https://jobs.smartrecruiters.com/SBTGlobalInc/3743990014439091-jr-java-developer?oga=true) | blocked |
 | PNC | Quantitative Analytics & Model Associate - Data - Modeling - & Analytics | pittsburgh | 2026-08-06 | ~131d old | 40 | [apply](https://pnc.wd5.myworkdayjobs.com/en-US/external/job/PA---Pittsburgh-15222/Quantitative-Analytics---Model-Associate---Data--Modeling----Analytics_R231921-1) | ok |
 | Faraday Future | Robotics Data Operator | la | 2026-08-05 | 132d old | 40 | [apply](https://job-boards.greenhouse.io/faradayfuture/jobs/7828491003) | ok |
 | RTX | Digital Product Configuration Management Engineer 1 | us ma | 2026-08-05 | ~133d old | 40 | [apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MA-WOBURN-WB1--235-Presidential-Way--SPENCER-BLDG/Digital-Product-Configuration-Management-Engineer-I--Onsite-_01864368) | ok |
@@ -7134,11 +7134,11 @@ _120 of these carry a `~` age: the source states a whole day or a date, so membe
 | Fortinet | Software Developer | vancouver | 2026-04-08 | 251d old | 36 | [apply](https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22633) | ok |
 | Matic | UX Engineer / Design Engineer | sf bay | 2026-03-30 | 260d old | 36 | [apply](https://jobs.ashbyhq.com/MaticRobots/2d90711b-10e4-4caa-ac31-78cd66657412/application?embed=true) | ok |
 | Miracle Software Systems | Software Developer - Full time | us ar | 2026-02-24 | 294d old | 36 | [apply](https://jobs.smartrecruiters.com/MiracleSoftwareSystem1/743999691008059) | blocked |
-| Jobsbridge | Junior Java Developer | sf bay | 2026-02-23 | 294d old | 36 | [apply](https://jobs.smartrecruiters.com/Jobsbridge1/93714341) | blocked |
-| Jobsbridge | Java Developer | sf bay | 2026-02-23 | 294d old | 36 | [apply](https://jobs.smartrecruiters.com/Jobsbridge1/91943497) | blocked |
-| Jobsbridge | Java Web Services Developer | nyc | 2026-02-23 | 294d old | 36 | [apply](https://jobs.smartrecruiters.com/Jobsbridge1/88618378) | blocked |
-| Jobsbridge | C++ / C# Software Engineer | dc metro | 2026-02-23 | 294d old | 36 | [apply](https://jobs.smartrecruiters.com/Jobsbridge1/88618434) | blocked |
-| Jobsbridge | Web Developer - Entry-level | san diego | 2026-02-23 | 294d old | 36 | [apply](https://jobs.smartrecruiters.com/Jobsbridge1/93677898) | - |
+| Jobsbridge | Junior Java Developer | sf bay | 2026-02-23 | 295d old | 36 | [apply](https://jobs.smartrecruiters.com/Jobsbridge1/93714341) | blocked |
+| Jobsbridge | Java Developer | sf bay | 2026-02-23 | 295d old | 36 | [apply](https://jobs.smartrecruiters.com/Jobsbridge1/91943497) | blocked |
+| Jobsbridge | Java Web Services Developer | nyc | 2026-02-23 | 295d old | 36 | [apply](https://jobs.smartrecruiters.com/Jobsbridge1/88618378) | blocked |
+| Jobsbridge | C++ / C# Software Engineer | dc metro | 2026-02-23 | 295d old | 36 | [apply](https://jobs.smartrecruiters.com/Jobsbridge1/88618434) | blocked |
+| Jobsbridge | Web Developer - Entry-level | san diego | 2026-02-23 | 295d old | 36 | [apply](https://jobs.smartrecruiters.com/Jobsbridge1/93677898) | - |
 | IMC | Graduate Software Engineer (2026) | amsterdam | 2025-08-27 | 475d old | 36 | [apply](https://job-boards.eu.greenhouse.io/imc/jobs/4667814101) | - |
 | Palantir | Software Engineer, New Grad | singapore | 2024-09-24 | 812d old | 36 | [apply](https://jobs.lever.co/palantir/2458ba08-de79-4e8f-b553-060f9568727e) | ok |
 | Verkada | Associate Solutions Engineer, San Mateo | sf bay | 2023-11-10 | 1131d old | 36 | [apply](https://job-boards.greenhouse.io/verkada/jobs/4135277007) | ok |
@@ -7172,7 +7172,7 @@ _120 of these carry a `~` age: the source states a whole day or a date, so membe
 | M&G | Technology Data Graduate | stirling uk | 2026-11-19 | ~27d old | 32 | [apply](https://mgpru.wd3.myworkdayjobs.com/mandgprudential/job/Stirling/Technology-Data-Graduate--Stirling-_R20951) | ok |
 | Zeit AI (YC S24) | Forward-Deployed Engineer | london | 2026-11-19 | ~27d old | 32 | [apply](https://jobs.ashbyhq.com/zeit-ai/66203527-9373-4664-93d0-fa3078d7ca92/application?embed=true) | ok |
 | M&G | Technology Data Graduate | london | 2026-11-19 | ~27d old | 32 | [apply](https://mgpru.wd3.myworkdayjobs.com/mandgprudential/job/London/Technology-Data-Graduate--London-_R20950) | ok |
-| Syracuse Research Corporation | Machine Intelligence and Autonomy Engineer - Entry Level | us ny | 2026-11-18 | ~26d old | 32 | [apply](https://jobs.jobvite.com/src-inc/job/oXK7Afw8) | ok |
+| Syracuse Research Corporation | Machine Intelligence and Autonomy Engineer - Entry Level | us ny | 2026-11-18 | ~27d old | 32 | [apply](https://jobs.jobvite.com/src-inc/job/oXK7Afw8) | ok |
 | State of Nebraska | Information Technology Applications Developer - Webteam Java | us ne | 2026-11-18 | ~28d old | 32 | [apply](https://son.wd108.myworkdayjobs.com/NebraskaStateCareers/job/Lincoln-NE/Information-Technology-Applications-Developer---WebTeam-Java_JR2026-00030592-1) | ok |
 | American Express Global Business Travel | Solutions Engineer | manchester uk | 2026-11-17 | ~29d old | 32 | [apply](https://travelhrportal.wd1.myworkdayjobs.com/jobs/job/Manchester-United-Kingdom/Solutions-Engineer_J-83663) | ok |
 | Foxconn Industrial Internet - FII | Site Reliability Engineer | houston | 2026-11-12 | ~33d old | 32 | [apply](https://foxconnassemblyllc.applytojob.com/apply/R2s19hSWdZ/Site-Reliability-Engineer) | ok |
@@ -7261,7 +7261,7 @@ _120 of these carry a `~` age: the source states a whole day or a date, so membe
 | Highmark Health | Cloud Database Administrator | us pa | 2026-08-19 | ~118d old | 32 | [apply](https://highmarkhealth.wd1.myworkdayjobs.com/en-US/highmark/job/PA-Working-at-Home---Pennsylvania/Cloud-Database-Administrator_J284057) | ok |
 | Stifel | Cloud Engineer | us tn | 2026-08-19 | ~118d old | 32 | [apply](https://careers-stifel.icims.com/jobs/9794/cloud-engineer/job) | ok |
 | Nakupuna Companies | Database Sustainment Specialist | us ak | 2026-08-18 | 119d old | 32 | [apply](https://careers-nakupuna.icims.com/jobs/6836/job?mobile=true&needsRedirect=false) | ok |
-| University of St. Thomas | Purchasing Analyst Student Assistant | minneapolis | 2026-08-18 | 119d old | 32 | [apply](https://studentemployment-stthomas.icims.com/jobs/9515/job?mobile=true&needsRedirect=false) | ok |
+| University of St. Thomas | Purchasing Analyst Student Assistant | minneapolis | 2026-08-18 | 120d old | 32 | [apply](https://studentemployment-stthomas.icims.com/jobs/9515/job?mobile=true&needsRedirect=false) | ok |
 | Vanguard | Technology Leadership Program - Risk & Security - Engineering | philadelphia | 2026-08-17 | ~121d old | 32 | [apply](https://vanguard.wd5.myworkdayjobs.com/en-US/vanguard_external/job/Malvern-PA/Technology-Leadership-Program---Risk---Security-Engineer--PA-_180075-1) | ok |
 | ICF | Appian Developer- Remote | dc metro | 2026-08-13 | ~124d old | 32 | [apply](https://icf.wd5.myworkdayjobs.com/en-US/icfexternal_career_site/job/Reston-VA/Appian-Developer--Remote_R2603675) | - |
 | The Nuclear Company | Nuclear Engineer 1 | dc metro | 2026-08-13 | 124d old | 32 | [apply](https://job-boards.greenhouse.io/thenuclearcompany/jobs/5389735008) | ? |
@@ -7315,13 +7315,13 @@ _120 of these carry a `~` age: the source states a whole day or a date, so membe
 | Hewlett Packard | Graduate Web Developer | london | 2026-05-30 | 199d old | 30 | [apply](https://hp.wd5.myworkdayjobs.com/externalcareersite/job/Cambridge-Cambridgeshire-United-Kingdom/Graduate-Web-Developer--1-year-Placement_3159344-1) | - |
 | Liquid | Member of Technical Staff | nyc | 2026-04-16 | 243d old | 30 | [apply](https://jobs.ashbyhq.com/liquid/7b47044b-4b81-44b4-8986-ea5eaaa85c27) | ok |
 | Veeva Systems | Associate Technical Consultant - Entry-Level Consulting - Life Sciences | nyc | 2026-03-24 | 266d old | 30 | [apply](https://jobs.lever.co/veeva/2f1ed4cd-5999-47a0-8c06-38898fed4711/apply) | ok |
-| Jobsbridge | Front End / Web UI HTML5 Developer | us nj | 2026-02-23 | 294d old | 30 | [apply](https://jobs.smartrecruiters.com/Jobsbridge1/89813274) | blocked |
-| Infojini | Web Developer | us md | 2026-02-23 | 294d old | 30 | [apply](https://jobs.smartrecruiters.com/InfojiniInc1/89285304) | blocked |
-| Jobs for Humanity | Web Search Evaluator | us fl | 2026-02-23 | 294d old | 30 | [apply](https://jobs.smartrecruiters.com/JobsForHumanity/744000033689075) | blocked |
-| Jobsbridge | Junior Java Developer | san diego | 2026-02-23 | 294d old | 30 | [apply](https://jobs.smartrecruiters.com/Jobsbridge1/93541896) | blocked |
-| Jobsbridge | Entry Level Java/J2EE Application Developer | san diego | 2026-02-23 | 294d old | 30 | [apply](https://jobs.smartrecruiters.com/Jobsbridge1/89813254) | blocked |
+| Jobsbridge | Front End / Web UI HTML5 Developer | us nj | 2026-02-23 | 295d old | 30 | [apply](https://jobs.smartrecruiters.com/Jobsbridge1/89813274) | blocked |
+| Infojini | Web Developer | us md | 2026-02-23 | 295d old | 30 | [apply](https://jobs.smartrecruiters.com/InfojiniInc1/89285304) | blocked |
+| Jobs for Humanity | Web Search Evaluator | us fl | 2026-02-23 | 295d old | 30 | [apply](https://jobs.smartrecruiters.com/JobsForHumanity/744000033689075) | blocked |
+| Jobsbridge | Junior Java Developer | san diego | 2026-02-23 | 295d old | 30 | [apply](https://jobs.smartrecruiters.com/Jobsbridge1/93541896) | blocked |
+| Jobsbridge | Entry Level Java/J2EE Application Developer | san diego | 2026-02-23 | 295d old | 30 | [apply](https://jobs.smartrecruiters.com/Jobsbridge1/89813254) | blocked |
 | Data Cloud Merge | Entry Level Business Analyst | nyc | 2026-02-20 | 298d old | 30 | [apply](https://jobs.smartrecruiters.com/DataCloudMerge/744000039092000) | blocked |
-| Atria Group | Web/UI Developer - Replacement Position | us mi | 2026-02-18 | 299d old | 30 | [apply](https://jobs.smartrecruiters.com/AtriaGroupLLC/77136535) | blocked |
+| Atria Group | Web/UI Developer - Replacement Position | us mi | 2026-02-18 | 300d old | 30 | [apply](https://jobs.smartrecruiters.com/AtriaGroupLLC/77136535) | blocked |
 | Amazon | Cloud Hardware Development Engineer I - Annapurna Labs - Early Career - 2027 | austin | 2026-09-24 | ~82d old | 29 | [apply](https://www.amazon.jobs/jobs/10558923/apply) | blocked |
 | Man Group | Junior Quant - MBS | boston | 2026-09-21 | ~85d old | 29 | [apply](https://job-boards.eu.greenhouse.io/mangroup/jobs/4960828101) | ok |
 | PTC | Associate Enterprise Integration Engineer | boston | 2026-09-02 | ~105d old | 29 | [apply](https://ptc.wd1.myworkdayjobs.com/ptc/job/Boston-MA-USA/Associate-Enterprise-Integration-Engineer_JR112677) | ok |
@@ -7332,7 +7332,7 @@ _120 of these carry a `~` age: the source states a whole day or a date, so membe
 | Contoro | Robotics Engineer - Motion Planning | austin | 2026-07-02 | 166d old | 29 | [apply](https://jobs.ashbyhq.com/contoro/0f41e38e-ee2b-4abb-b232-7ee72e37509f/application?embed=true) | ok |
 | Saronic | Weld Engineer | austin | 2026-06-29 | 169d old | 29 | [apply](https://jobs.ashbyhq.com/saronic/2716eacb-2a2f-485c-bf89-8f23da656f32/application?embed=true) | ok |
 | Veeva Systems | Associate Technical Consultant - Entry-Level Consulting - Life Sciences | boston | 2026-03-24 | 266d old | 29 | [apply](https://jobs.lever.co/veeva/0893f708-83d9-4a62-8011-5223ec3d373b/apply) | ok |
-| Testing Xperts | Manhattan WMOS Developer | boston | 2026-02-26 | 291d old | 29 | [apply](https://jobs.smartrecruiters.com/TestingXperts/110249930) | blocked |
+| Testing Xperts | Manhattan WMOS Developer | boston | 2026-02-26 | 292d old | 29 | [apply](https://jobs.smartrecruiters.com/TestingXperts/110249930) | blocked |
 | Sunday Robotics | Memory Developer | us in / remote | 2026-06-29 | 169d old | 28 | [apply](https://jobs.ashbyhq.com/sunday/f92adbe3-da24-4edd-8599-4f60dec7bd5f/application?embed=true) | ok |
 | MJH Life Sciences | Associate Product Engineer | us in / remote | 2026-05-11 | 218d old | 28 | [apply](https://mjhlifesciences.wd1.myworkdayjobs.com/Careers/job/United-States/Associate-Product-Engineer_JR102409-1) | ok |
 | Unconventional AI | Junior Member of Technical Staff, System Modeling | us in / remote | 2026-04-01 | 258d old | 28 | [apply](https://unconv.ai/careers/?gh_jid=4206025009) | ok |
@@ -7409,13 +7409,13 @@ _120 of these carry a `~` age: the source states a whole day or a date, so membe
 | TSMG | Motion Capture Participant - Robotics Project | toronto | 2026-03-19 | 271d old | 24 | [apply](https://jobs.lever.co/tsmg/5421e8b9-dedb-4ee8-ab54-f504606a7e53/apply) | ok |
 | TSMG | Motion Capture Participant - Robotics Project | us fl | 2026-03-19 | 271d old | 24 | [apply](https://jobs.lever.co/tsmg/7c3e0093-05e5-467f-a8be-fcc998dc8478/apply) | ok |
 | TSMG | Motion Capture Participant - Robotics Project | miami | 2026-03-19 | 271d old | 24 | [apply](https://jobs.lever.co/tsmg/1e896174-fc6f-4f83-8448-2616551a8570/apply) | ok |
-| STEM Xpert | Java Developer | philadelphia | 2026-02-26 | 291d old | 24 | [apply](https://jobs.smartrecruiters.com/StemXpert1/76511434) | blocked |
-| Jobsbridge | UX/UI Developer | houston | 2026-02-23 | 294d old | 24 | [apply](https://jobs.smartrecruiters.com/Jobsbridge1/91943569) | blocked |
-| Direct Staffing | Product Engineer | us mi | 2026-02-22 | 295d old | 24 | [apply](https://jobs.smartrecruiters.com/dstaff/82133512) | blocked |
+| STEM Xpert | Java Developer | philadelphia | 2026-02-26 | 292d old | 24 | [apply](https://jobs.smartrecruiters.com/StemXpert1/76511434) | blocked |
+| Jobsbridge | UX/UI Developer | houston | 2026-02-23 | 295d old | 24 | [apply](https://jobs.smartrecruiters.com/Jobsbridge1/91943569) | blocked |
+| Direct Staffing | Product Engineer | us mi | 2026-02-22 | 296d old | 24 | [apply](https://jobs.smartrecruiters.com/dstaff/82133512) | blocked |
 | Data Cloud Merge | Entry Level Business Analyst | philadelphia | 2026-02-20 | 298d old | 24 | [apply](https://jobs.smartrecruiters.com/DataCloudMerge/744000039093905) | blocked |
-| Atria Group | Cognos Developer | houston | 2026-02-18 | 299d old | 24 | [apply](https://jobs.smartrecruiters.com/AtriaGroupLLC/87671152) | blocked |
+| Atria Group | Cognos Developer | houston | 2026-02-18 | 300d old | 24 | [apply](https://jobs.smartrecruiters.com/AtriaGroupLLC/87671152) | blocked |
 | UW Health | Cardiovascular Operating Room Surgical Technologist - Robotics | us il | 2026-02-06 | 312d old | 24 | [apply](https://eimy.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/45169) | ok |
-| Amazon | Applied Scientist | boston | 2026-12-15 | 4h old | 0 | [apply](https://amazon.jobs/en/jobs/10630464/applied-scientist-amazon-cryptographic-libraries-amazon-cryptographic-libraries) | blocked |
+| Amazon | Applied Scientist | boston | 2026-12-15 | 5h old | 0 | [apply](https://amazon.jobs/en/jobs/10630464/applied-scientist-amazon-cryptographic-libraries-amazon-cryptographic-libraries) | blocked |
 | KLA | AI Deep Learning and Image Processing Engineer | sf bay | 2026-12-15 | ~1d old | 0 | [apply](https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/AI-Deep-Learning-and-Image-Processing-Engineer_2638582) | ok |
 | Samsung | Research Scientist | london | 2026-12-15 | ~1d old | 0 | [apply](https://sec.wd3.myworkdayjobs.com/Samsung_Careers/job/5060-Station-Road-Cambridge-United-Kingdom/Research-Scientist_R122971) | ok |
 | January | Applied Scientist - Machine Learning | nyc | 2026-12-14 | ~2d old | 0 | [apply](https://jobs.ashbyhq.com/january/26901465-0cd7-4d2d-a201-318b46037c90/application?embed=true) | ok |
@@ -7479,7 +7479,7 @@ _120 of these carry a `~` age: the source states a whole day or a date, so membe
 | neurohire.ai | Data Scientist | us in / remote | 2026-11-06 | 39d old | 0 | [apply](https://apply.workable.com/neurohire-dot-a-i/j/FC707275E0/apply) | ok |
 | neurohire.ai | Software AI Engineer | us in / remote | 2026-11-05 | 40d old | 0 | [apply](https://apply.workable.com/neurohire-dot-a-i/j/E5A5756725/apply) | ok |
 | Shield AI | Engineer 2 New Grad - Software - Factory | dc metro | 2026-11-04 | ~42d old | 0 | [apply](https://jobs.ashbyhq.com/shield/0e7ecf76-b4f6-4159-aa44-4814af263c86/application?embed=true) | ok |
-| Susquehanna International Group | Quantitative Sports Researcher – Graduate Hire | us pa | 2026-11-04 | 40d old | 0 | [apply](https://careers-sig.icims.com/jobs/4454/job?mobile=true&needsRedirect=false) | ok |
+| Susquehanna International Group | Quantitative Sports Researcher – Graduate Hire | us pa | 2026-11-04 | 41d old | 0 | [apply](https://careers-sig.icims.com/jobs/4454/job?mobile=true&needsRedirect=false) | ok |
 | Shield AI | Engineer 2 New Grad - Simulation Framework | san diego | 2026-11-04 | ~42d old | 0 | [apply](https://jobs.ashbyhq.com/shield/a9e2509c-fa35-4bf7-b50d-a557666b629d/application?embed=true) | ok |
 | ByteDance | Video/Image AI/ML Software Engineer Graduate - Video and Edge - Multimedia Lab | sf bay | 2026-11-03 | 42d old | 0 | [apply](https://jobs.bytedance.com/en/position/7704089625815468293/detail) | ok |
 | Equifax | Data Scientist - Alternative Finance | atlanta | 2026-11-03 | ~43d old | 0 | [apply](https://equifax.wd5.myworkdayjobs.com/external/job/USA---Georgia---Alpharetta---30005/Data-Scientist---Alternative-Finance_J00180061) | ok |
@@ -7736,7 +7736,7 @@ _120 of these carry a `~` age: the source states a whole day or a date, so membe
 | OptionMetrics | Quantitative Associate - Quantitative Research | nyc | 2026-08-07 | 130d old | 0 | [apply](https://jobs.lever.co/optionmetrics/cd628723-e18f-4f4c-985f-4740d23c22ab/apply) | ok |
 | Amazon | Research Scientist - Amazon Music - Disco | seattle | 2026-08-07 | 130d old | 0 | [apply](https://amazon.jobs/en/jobs/10418485/research-scientist-amazon-music-disco) | blocked |
 | ByteDance | Research Scientist Graduate - Multimodal Interaction and World Model | sf bay | 2026-08-06 | 131d old | 0 | [apply](https://jobs.bytedance.com/en/position/7671026650366183685/detail) | - |
-| Elanco | Machine Learning & Computer Vision Scientist - R&D - Junior/Associate | us in | 2026-08-06 | ~131d old | 0 | [apply](https://elanco.wd5.myworkdayjobs.com/en-US/external_career/job/Indianapolis-IN/Machine-Learning---Computer-Vision-Scientist---R-D--Junior-Associate-_R0026698) | ok |
+| Elanco | Machine Learning & Computer Vision Scientist - R&D - Junior/Associate | us in | 2026-08-06 | ~132d old | 0 | [apply](https://elanco.wd5.myworkdayjobs.com/en-US/external_career/job/Indianapolis-IN/Machine-Learning---Computer-Vision-Scientist---R-D--Junior-Associate-_R0026698) | ok |
 | Capgemini | Frontend Developer - Mobile | dallas | 2026-08-06 | 131d old | 0 | [apply](https://careers.capgemini.com/job/Dallas,-TX-Mobile-Front-end-developer-TX-75201/1424082933/?ats=successfactors) | ok |
 | ByteDance | AI Molecular Dynamics Algorithm Researcher Graduate - Seed AI for Science - Atomistic AI | seattle | 2026-08-06 | 131d old | 0 | [apply](https://jobs.bytedance.com/en/position/7670550401380878645/detail) | ok |
 | Visa | Data Scientist Graduate - Multiple Teams | london | 2026-08-06 | ~132d old | 0 | [apply](https://visa.wd5.myworkdayjobs.com/Visa/job/GB---London-United-Kingdom/Data-Science-Graduate_REF93870J-3) | ok |
@@ -7812,10 +7812,10 @@ _120 of these carry a `~` age: the source states a whole day or a date, so membe
 | RoboForce | AI Resident | sf bay | 2026-04-21 | 238d old | 0 | [apply](https://job-boards.greenhouse.io/roboforce/jobs/5459229008) | - |
 | Cambridge Consultants | PhD Graduate AI and Algorithms Engineer | uk | 2026-04-21 | 238d old | 0 | [apply](https://job-boards.eu.greenhouse.io/cambridgeconsultantslimited/jobs/4718809101) | ok |
 | ByteDance | Research Scientist - Global Frontier Tech Recruitment Program | sf bay | 2026-04-20 | 239d old | 0 | [apply](https://jobs.bytedance.com/en/position/7629483617265289525/detail) | ok |
-| TikTok | Applied Scientist - Multiple Teams | sf bay | 2026-04-16 | 243d old | 0 | [apply](https://lifeattiktok.com/search/7629188203299735813) | ok |
-| ByteDance | Graduate Research Scientist - Multiple Teams | sf bay | 2026-04-16 | 243d old | 0 | [apply](https://jobs.bytedance.com/en/position/7716613823698241797/detail) | - |
+| TikTok | Applied Scientist - Multiple Teams | sf bay | 2026-04-16 | 244d old | 0 | [apply](https://lifeattiktok.com/search/7629188203299735813) | ok |
+| ByteDance | Graduate Research Scientist - Multiple Teams | sf bay | 2026-04-16 | 244d old | 0 | [apply](https://jobs.bytedance.com/en/position/7716613823698241797/detail) | - |
 | TikTok | Applied Scientist - Business Integrity - Global Frontier Tech Recruitment Program | sf bay | 2026-04-16 | 243d old | 0 | [apply](https://lifeattiktok.com/search/7629209727155996981) | ok |
-| ByteDance | Graduate Research Scientist - Multimedia Standards - Global Tech Research Program | san diego | 2026-04-16 | 243d old | 0 | [apply](https://jobs.bytedance.com/en/position/7629137778379557173/detail) | ok |
+| ByteDance | Graduate Research Scientist - Multimedia Standards - Global Tech Research Program | san diego | 2026-04-16 | 244d old | 0 | [apply](https://jobs.bytedance.com/en/position/7629137778379557173/detail) | ok |
 | ByteDance | Research Scientist - Seed Model - Vision | sf bay | 2026-03-13 | 277d old | 0 | [apply](https://jobs.bytedance.com/en/position/7362026100950321459/detail) | ok |
 | Schmidt Sciences | AI Institute Fellow in Residence | nyc | 2026-03-10 | 280d old | 0 | [apply](https://jobs.lever.co/schmidt-entities/c42b4c52-d92a-4bd6-bac6-6b2d94159b35/apply) | ok |
 | RTX | Modeling Simulation & Analysis Engineer 2 | us az | 2026-03-09 | 281d old | 0 | [apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-AZ-TUCSON-9020--9020-S-Rita-Rd--BLDG-9020/XMLNAME-2026-Modeling-Simulation---Analysis-Engineer-II---Onsite_01828985) | ok |
@@ -7914,17 +7914,17 @@ _120 of these carry a `~` age: the source states a whole day or a date, so membe
 | Amgen | Grad Intern - Machine Learning Engineer - Amgen’s Technology & Medical Organizations - Summer 2027 | remote / remote | 2026-09-11 | ~95d old | 48 | [apply](https://amgen.wd1.myworkdayjobs.com/en-US/careers/job/United-States---Remote/Grad-Intern---Machine-Learning-Engineer---Amgen-s-Technology---Medical-Organizations--Summer-2027-_R-255743) | ok |
 | Sierra | Software Engineer Intern, Agent (Summer 2027) | sf bay | 2026-08-31 | 106d old | 48 | [apply](https://jobs.ashbyhq.com/Sierra/34b31b67-268c-4270-b48f-72e59064c96e) | - |
 | Workiva | Summer 2027 Intern - Machine Learning Engineering | remote / remote | 2026-08-27 | ~110d old | 48 | [apply](https://workiva.wd503.myworkdayjobs.com/en-US/careers/job/USA---Remote/Summer-2027-Intern---Machine-Learning-Engineering_R12194-1) | ok |
-| NVIDIA | Applied Physics ML Research Intern - Summer 2027 | sf bay | 2026-12-14 | ~23h old | 46 | [apply](https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Applied-Physics-ML-Research-Intern---Summer-2027_JR2031239) | ok |
-| Genentech | 2027 Summer Intern - CSCoE - AI for Drug Discovery - Machine Learning Infrastructure | sf bay | 2026-12-14 | ~23h old | 46 | [apply](https://roche.wd3.myworkdayjobs.com/en-US/rog-a2o-gene/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---CSCoE---AI-for-Drug-Discovery---Machine-Learning-Infrastructure_202612-130847) | ok |
-| Genentech | 2027 Summer Intern - AI Biology & Translation - Data Science & Statistics | sf bay | 2026-12-14 | ~23h old | 46 | [apply](https://roche.wd3.myworkdayjobs.com/en-US/rog-a2o-gene/job/South-San-Francisco/XMLNAME--2027-Summer-Intern---AI-Biology---Translation--Data-Science---Statistics_202612-131986) | ok |
+| NVIDIA | Applied Physics ML Research Intern - Summer 2027 | sf bay | 2026-12-14 | ~1d old | 46 | [apply](https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Applied-Physics-ML-Research-Intern---Summer-2027_JR2031239) | ok |
+| Genentech | 2027 Summer Intern - CSCoE - AI for Drug Discovery - Machine Learning Infrastructure | sf bay | 2026-12-14 | ~1d old | 46 | [apply](https://roche.wd3.myworkdayjobs.com/en-US/rog-a2o-gene/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---CSCoE---AI-for-Drug-Discovery---Machine-Learning-Infrastructure_202612-130847) | ok |
+| Genentech | 2027 Summer Intern - AI Biology & Translation - Data Science & Statistics | sf bay | 2026-12-14 | ~1d old | 46 | [apply](https://roche.wd3.myworkdayjobs.com/en-US/rog-a2o-gene/job/South-San-Francisco/XMLNAME--2027-Summer-Intern---AI-Biology---Translation--Data-Science---Statistics_202612-131986) | ok |
 | Genentech | 2027 Summer Machine Learning Scientist Intern - AI for Drug Discovery - AIDD | sf bay | 2026-12-14 | ~1d old | 46 | [apply](https://roche.wd3.myworkdayjobs.com/en-US/rog-a2o-gene/job/South-San-Francisco/XMLNAME-2027-Summer-Machine-Learning-Scientist-Intern---AI-for-Drug-Discovery--AIDD-_202612-130852) | ok |
 | Genentech | 2027 Summer Intern - AIBT CsCoE - Agentic AI for Drug Discovery | sf bay | 2026-12-14 | ~1d old | 46 | [apply](https://roche.wd3.myworkdayjobs.com/en-US/rog-a2o-gene/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---AIBT-CsCoE--Agentic-AI-for-Drug-Discovery-_202612-131832) | ok |
 | NVIDIA | AI Operations Technical Program Management Intern - Summer 2027 | sf bay | 2026-12-11 | ~4d old | 46 | [apply](https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-CA-Santa-Clara/AI-Operations-Technical-Program-Management-Intern---Summer-2027_JR2031058) | ok |
 | Genentech | 2027 Summer Intern - Generative AI & Scientific Reasoning - AI for Biology Translation - AIBT | sf bay | 2026-12-11 | ~4d old | 46 | [apply](https://roche.wd3.myworkdayjobs.com/en-US/rog-a2o-gene/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Generative-AI---Scientific-Reasoning---AI-for-Biology-Translation--AIBT-_202612-131185) | ok |
-| NVIDIA | Research Intern - AI Agent Evaluation and Generation - Summer 2027 | sf bay | 2026-12-09 | ~5d old | 46 | [apply](https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Research-Intern--AI-Agent-Evaluation-and-Generation---Summer-2027_JR2030956) | ok |
-| Genentech | 2027 Summer Intern - AI for Biology and Translation - AIBT | sf bay | 2026-12-09 | ~5d old | 46 | [apply](https://roche.wd3.myworkdayjobs.com/en-US/rog-a2o-gene/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Clinical-Translation---AI-for-Biology-Translation--AIBT-_202612-131456) | - |
-| Genentech | 2027 Summer Intern - Multimodal AI - Lab Automation | sf bay | 2026-12-09 | ~5d old | 46 | [apply](https://roche.wd3.myworkdayjobs.com/en-US/rog-a2o-gene/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Multimodal-AI---Lab-Automation_202612-130830) | ok |
-| Genentech | 2027 Summer Intern - Computational Biology and Medicine / AI for Drug Response Modeling | sf bay | 2026-12-09 | ~5d old | 46 | [apply](https://roche.wd3.myworkdayjobs.com/en-US/rog-a2o-gene/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Computational-Biology-and-Medicine---AI-for-Drug-Response-Modeling_202612-131035) | ok |
+| NVIDIA | Research Intern - AI Agent Evaluation and Generation - Summer 2027 | sf bay | 2026-12-09 | ~6d old | 46 | [apply](https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Research-Intern--AI-Agent-Evaluation-and-Generation---Summer-2027_JR2030956) | ok |
+| Genentech | 2027 Summer Intern - AI for Biology and Translation - AIBT | sf bay | 2026-12-09 | ~6d old | 46 | [apply](https://roche.wd3.myworkdayjobs.com/en-US/rog-a2o-gene/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Clinical-Translation---AI-for-Biology-Translation--AIBT-_202612-131456) | - |
+| Genentech | 2027 Summer Intern - Multimodal AI - Lab Automation | sf bay | 2026-12-09 | ~6d old | 46 | [apply](https://roche.wd3.myworkdayjobs.com/en-US/rog-a2o-gene/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Multimodal-AI---Lab-Automation_202612-130830) | ok |
+| Genentech | 2027 Summer Intern - Computational Biology and Medicine / AI for Drug Response Modeling | sf bay | 2026-12-09 | ~6d old | 46 | [apply](https://roche.wd3.myworkdayjobs.com/en-US/rog-a2o-gene/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Computational-Biology-and-Medicine---AI-for-Drug-Response-Modeling_202612-131035) | ok |
 | Lucid Motors | Intern, AI Strategy and Governance, Summer 2027 | sf bay | 2026-12-08 | 7d old | 46 | [apply](https://lucidmotors.com/careers/search/5290803007?gh_jid=5290803007) | ok |
 | Lucid Motors | Intern, AI Strategy and Value Realization, Summer 2027 | sf bay | 2026-12-08 | 7d old | 46 | [apply](https://lucidmotors.com/careers/search/5290807007?gh_jid=5290807007) | ok |
 | Samsung AI Research Center | 2027 Summer Intern - ML Research Engineer - AI Agent Security | sf bay | 2026-12-08 | ~7d old | 46 | [apply](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8971522002) | ok |
@@ -8084,7 +8084,7 @@ _120 of these carry a `~` age: the source states a whole day or a date, so membe
 | TikTok | Machine Learning Eningeer Intern - Brand Ads - 2027 Summer | sf bay | 2026-07-31 | ~137d old | 42 | [apply](https://lifeattiktok.com/search/7668654528822954245) | ok |
 | Salesforce | Summer 2027 Intern - AI Builder | nyc | 2026-12-14 | ~1d old | 40 | [apply](https://salesforce.wd12.myworkdayjobs.com/en-US/external_career_site/job/New-York---New-York/Summer-2027-Intern---AI-Builder_JR372300-1) | ok |
 | ICONIQ Capital | AI - Summer 2027 Intern | nyc | 2026-12-09 | ~6d old | 40 | [apply](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8958792002) | ok |
-| Genentech | 2027 Summer Intern - AI for Drug Discovery | nyc | 2026-12-09 | ~5d old | 40 | [apply](https://roche.wd3.myworkdayjobs.com/en-US/rog-a2o-gene/job/New-York-City/XMLNAME-2027-Summer-Intern---AI-for-Drug-Discovery_202612-131160) | ok |
+| Genentech | 2027 Summer Intern - AI for Drug Discovery | nyc | 2026-12-09 | ~6d old | 40 | [apply](https://roche.wd3.myworkdayjobs.com/en-US/rog-a2o-gene/job/New-York-City/XMLNAME-2027-Summer-Intern---AI-for-Drug-Discovery_202612-131160) | ok |
 | Benchling | Software Engineer, Intern (Summer 2027) | sf bay | 2026-11-23 | 22d old | 40 | [apply](https://jobs.ashbyhq.com/benchling/96370d1b-d35e-446b-8e26-dce088860099) | ok |
 | Genentech | 2027 Summer Intern - AI for Drug Discovery - AIDD | nyc | 2026-11-19 | ~26d old | 40 | [apply](https://roche.wd3.myworkdayjobs.com/en-US/rog-a2o-gene/job/New-York-City/XMLNAME-2027-Summer-Intern---AI-for-Drug-Discovery--AIDD-_202611-130703-1) | - |
 | StepStone Group | 2027 AI Quant Summer Analyst | san diego | 2026-11-12 | ~33d old | 40 | [apply](https://www.stepstonegroup.com/current-opportunities/?gh_jid=8368989) | ok |
@@ -8178,9 +8178,9 @@ _120 of these carry a `~` age: the source states a whole day or a date, so membe
 | Tokyo Electron | Research Scientist - ATG Optical Sensor Development Intern - Summer 2027 | austin | 2026-11-04 | ~41d old | 37 | [apply](https://tel.wd3.myworkdayjobs.com/en-US/tel-careers/job/Austin-RiverSouth/Research-Scientist---ATG-Optical-Sensor-Development-Intern--Summer-2027-_R26-02311) | ok |
 | Tokyo Electron | Research Scientist - Multiscale Modeling Summer 2027 Intern | austin | 2026-09-14 | ~92d old | 37 | [apply](https://tel.wd3.myworkdayjobs.com/en-US/tel-careers/job/Austin-MET-15/Research-Scientist--Multiscale-Modeling-Summer-2027-Intern_R26-01559) | ok |
 | Tokyo Electron | Research Scientist - Simulation Summer 2027 Intern | austin | 2026-09-11 | ~95d old | 37 | [apply](https://tel.wd3.myworkdayjobs.com/en-US/tel-careers/job/Austin-MET-15/Research-Scientist--Simulation-Summer-2027-Intern_R26-01506) | ok |
-| Skydio | Wireless Software Engineer Intern - Summer 2027 | sf bay | 2026-12-15 | ~19h old | 36 | [apply](https://jobs.ashbyhq.com/skydio/2282be30-b1b5-41d5-b0b3-d72215338639) | ok |
+| Skydio | Wireless Software Engineer Intern - Summer 2027 | sf bay | 2026-12-15 | ~20h old | 36 | [apply](https://jobs.ashbyhq.com/skydio/2282be30-b1b5-41d5-b0b3-d72215338639) | ok |
 | Genentech | 2027 Summer Intern - Agentic AI - AI for Drug Discovery | nyc | 2026-12-10 | ~5d old | 36 | [apply](https://roche.wd3.myworkdayjobs.com/en-US/rog-a2o-gene/job/New-York/XMLNAME-2027-Summer-Intern---Agentic-AI---AI-for-Drug-Discovery_202612-131324) | ok |
-| Samsung AI Research Center | 2027 Summer Intern - Software Engineer - Knox Security | sf bay | 2026-12-10 | ~4d old | 36 | [apply](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8976875002) | ok |
+| Samsung AI Research Center | 2027 Summer Intern - Software Engineer - Knox Security | sf bay | 2026-12-10 | ~5d old | 36 | [apply](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8976875002) | ok |
 | Roche | 2027 Summer Intern - RDS Sequencing Network - Sequencing Software Chapter | sf bay | 2026-12-08 | ~7d old | 36 | [apply](https://roche.wd3.myworkdayjobs.com/en-US/roche-ext/job/Santa-Clara/XMLNAME-2027-Summer-Intern---RDS-Sequencing-Network---Sequencing-Software-Chapter_202611-129253) | ok |
 | HeartFlow | Software Development Intern - Reporting and Visualization - Summer 2027 | sf bay | 2026-12-07 | ~8d old | 36 | [apply](https://job-boards.greenhouse.io/heartflowinc/jobs/6282222004) | ok |
 | GoFundMe | Software Engineer Intern - Summer 2027 | sf bay | 2026-12-03 | ~12d old | 36 | [apply](https://job-boards.greenhouse.io/gofundme/jobs/8380406) | ok |
@@ -8290,11 +8290,11 @@ _120 of these carry a `~` age: the source states a whole day or a date, so membe
 | Anduril Industries | 2027 Systems Engineer Intern | boston | 2026-10-05 | 71d old | 35 | [apply](https://boards.greenhouse.io/andurilindustries/jobs/5257690007?gh_jid=5257690007) | ok |
 | Klaviyo | AI Engineer Intern - Summer 2027 | boston | 2026-09-24 | ~82d old | 35 | [apply](https://job-boards.greenhouse.io/klaviyocampus/jobs/8003260003) | ok |
 | GDIT | Summer 2027 Artificial Intelligence / Software Developer Internship | us va | 2026-12-11 | ~4d old | 34 | [apply](https://gdit.wd5.myworkdayjobs.com/en-US/gdit_earlytalent/job/USA-VA-Sterling/Summer-2027-Artificial-Intelligence---Software-Developer-Internship_RQ233477-1) | ok |
-| GDIT | Summer 2027 Artificial Intelligence/Machine Learning Associate Internship | dc metro | 2026-12-09 | ~5d old | 34 | [apply](https://gdit.wd5.myworkdayjobs.com/en-US/gdit_earlytalent/job/USA-VA-Chantilly/Summer-2027-Artificial-Intelligence-Machine-Learning-Associate-Internship_RQ233852) | ok |
-| Assurant | 2027 Summer Intern: Digital & AI Transformation Intern | atlanta | 2026-12-09 | ~5d old | 34 | [apply](https://assurant.wd1.myworkdayjobs.com/en-US/assurant_careers/job/Atlanta-GA/XMLNAME-2027-Summer-Intern--Digital---AI-Transformation-Intern_R-116556) | ok |
+| GDIT | Summer 2027 Artificial Intelligence/Machine Learning Associate Internship | dc metro | 2026-12-09 | ~6d old | 34 | [apply](https://gdit.wd5.myworkdayjobs.com/en-US/gdit_earlytalent/job/USA-VA-Chantilly/Summer-2027-Artificial-Intelligence-Machine-Learning-Associate-Internship_RQ233852) | ok |
+| Assurant | 2027 Summer Intern: Digital & AI Transformation Intern | atlanta | 2026-12-09 | ~6d old | 34 | [apply](https://assurant.wd1.myworkdayjobs.com/en-US/assurant_careers/job/Atlanta-GA/XMLNAME-2027-Summer-Intern--Digital---AI-Transformation-Intern_R-116556) | ok |
 | Samsung AI Research Center | 2027 Summer Intern - Wireless Connectivity & AI Incubation Research | dallas | 2026-12-09 | ~6d old | 34 | [apply](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8971836002) | ok |
 | Motorola Solutions | Edge AI Engineering Intern - Summer 2027 | us fl | 2026-12-08 | ~7d old | 34 | [apply](https://motorolasolutions.wd5.myworkdayjobs.com/en-US/careers/job/Plantation-FL/Edge-AI-Engineering-Intern--Summer-2027-_R71568) | ok |
-| Bose | Audio Machine Learning Research Intern - Summer 2027 | us ma | 2026-12-08 | ~6d old | 34 | [apply](https://boseallaboutme.wd503.myworkdayjobs.com/en-US/bose_careers/job/US-MA---Framingham/Audio-Machine-Learning-Research-Intern---Summer-2027_R29446) | - |
+| Bose | Audio Machine Learning Research Intern - Summer 2027 | us ma | 2026-12-08 | ~7d old | 34 | [apply](https://boseallaboutme.wd503.myworkdayjobs.com/en-US/bose_careers/job/US-MA---Framingham/Audio-Machine-Learning-Research-Intern---Summer-2027_R29446) | - |
 | CACI | Finance Operations - Automation and AI Intern - Summer 2027 | dc metro | 2026-12-06 | ~9d old | 34 | [apply](https://caci.wd1.myworkdayjobs.com/en-US/external/job/Reston-VA-US/Finance-Operations--Automation-and-AI-Intern---Summer-2027_335566-1) | ok |
 | General Motors | 2027 Summer Intern - AI Acceleration Engineering | us mi | 2026-12-04 | ~11d old | 34 | [apply](https://generalmotors.wd5.myworkdayjobs.com/en-US/careers_gm/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---AI-Acceleration-Engineering_JR-202625048) | ok |
 | The Andersons | AI Development Intern - Information Services - Summer 2027 | us oh | 2026-12-03 | ~12d old | 34 | [apply](https://andersonsinc.wd1.myworkdayjobs.com/en-US/theandersonscareers/job/Maumee-OH/AI-Development-Intern---Information-Services--Summer-2027-_R12472) | ok |
@@ -8503,10 +8503,10 @@ _120 of these carry a `~` age: the source states a whole day or a date, so membe
 | TikTok | Software Engineer Intern - TikTok-Agentic Creation-AIGC - 2027 Summer | sf bay | 2026-07-31 | ~137d old | 32 | [apply](https://lifeattiktok.com/search/7668675500744837381) | ok |
 | TikTok | Software Engineer Intern - Creative Intelligence and Brand Innovation - 2027 Summer | sf bay | 2026-07-31 | ~137d old | 32 | [apply](https://lifeattiktok.com/search/7668642761473902901) | ok |
 | TikTok | Software Engineer Intern - Ads Measurement Signal and Privacy - 2027 Summer | sf bay | 2026-07-31 | ~137d old | 32 | [apply](https://lifeattiktok.com/search/7668582031916435717) | ok |
-| SharkNinja | Summer 2027: AI Sharks Applied AI & Analytics Intern - May to August | boston | 2026-12-01 | ~13d old | 31 | [apply](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4730382006) | ok |
-| Infleqtion | Summer 2027 Embedded Systems Intern - Distributed Online Decoders | denver | 2026-12-14 | ~23h old | 30 | [apply](https://apply.workable.com/coldquanta/j/27D1E1EC6A/) | ok |
-| Infleqtion | Summer 2027 Embedded Systems Intern - Time-Sensitive Networks | denver | 2026-12-14 | ~23h old | 30 | [apply](https://apply.workable.com/coldquanta/j/08C5925B21/) | ok |
-| Infleqtion | Summer 2027 Embedded Systems Intern - Hardware Acceleration for QEC | denver | 2026-12-14 | ~23h old | 30 | [apply](https://apply.workable.com/coldquanta/j/588EF5FDD7/) | ok |
+| SharkNinja | Summer 2027: AI Sharks Applied AI & Analytics Intern - May to August | boston | 2026-12-01 | ~14d old | 31 | [apply](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4730382006) | ok |
+| Infleqtion | Summer 2027 Embedded Systems Intern - Distributed Online Decoders | denver | 2026-12-14 | ~1d old | 30 | [apply](https://apply.workable.com/coldquanta/j/27D1E1EC6A/) | ok |
+| Infleqtion | Summer 2027 Embedded Systems Intern - Time-Sensitive Networks | denver | 2026-12-14 | ~1d old | 30 | [apply](https://apply.workable.com/coldquanta/j/08C5925B21/) | ok |
+| Infleqtion | Summer 2027 Embedded Systems Intern - Hardware Acceleration for QEC | denver | 2026-12-14 | ~1d old | 30 | [apply](https://apply.workable.com/coldquanta/j/588EF5FDD7/) | ok |
 | Mercury | Software Engineering Intern - Summer 2027 | nyc | 2026-12-08 | ~7d old | 30 | [apply](https://job-boards.greenhouse.io/mercury/jobs/6284031004) | ok |
 | Caterpillar | 2027 Summer Corporate Intern - Autonomy & Intelligent Systems Engineering - AISE | dallas | 2026-12-08 | ~7d old | 30 | [apply](https://cat.wd5.myworkdayjobs.com/en-US/caterpillarcareers/job/Irving-Texas/XMLNAME-2027-Summer-Corporate-Intern---Autonomy---Intelligent-Systems-Engineering--AISE-_R0000409025-1) | ok |
 | Podium Automation | Software Engineer Intern - Summer 2027 | nyc | 2026-12-03 | ~12d old | 30 | [apply](https://jobs.ashbyhq.com/podium-automation/6dc6b245-29ff-4ba5-97b9-c7c535426aa8) | ok |
@@ -8578,7 +8578,7 @@ _120 of these carry a `~` age: the source states a whole day or a date, so membe
 | TikTok | Software Development Engineer in Test Intern - Global E-Commerce - 2027 Summer | seattle | 2026-08-01 | ~136d old | 30 | [apply](https://lifeattiktok.com/search/7668837276597127477) | ok |
 | TikTok | Software Engineer Intern - Data Arch - E-commerce - 2027 Summer | seattle | 2026-07-31 | ~137d old | 30 | [apply](https://lifeattiktok.com/search/7668582086899763461) | - |
 | Air Space Intelligence | Software Engineer Intern - Summer '27 | boston | 2026-12-15 | ~just posted | 29 | [apply](https://jobs.ashbyhq.com/airspace-intelligence.com/210a7893-d9e1-4f75-9efb-cbe7879ed018) | ok |
-| Draper | Software Engineering Intern - Summer 2027 | boston | 2026-12-09 | ~5d old | 29 | [apply](https://draper.wd5.myworkdayjobs.com/en-US/draper_careers/job/Cambridge-MA/Software-Engineering-Intern--Summer-2027-_JR003218-1) | ok |
+| Draper | Software Engineering Intern - Summer 2027 | boston | 2026-12-09 | ~6d old | 29 | [apply](https://draper.wd5.myworkdayjobs.com/en-US/draper_careers/job/Cambridge-MA/Software-Engineering-Intern--Summer-2027-_JR003218-1) | ok |
 | The American Housing Corporation | Software Engineering Internship - Summer 2027 | austin | 2026-12-08 | ~7d old | 29 | [apply](https://jobs.ashbyhq.com/american-housing/b74655eb-0ac4-4603-8fbc-557b14247c9b) | ok |
 | SharkNinja | Summer 2027: Software Development Test Engineering Co-op- May to August | boston | 2026-11-24 | ~21d old | 29 | [apply](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4725867006) | ok |
 | Formlabs | Manufacturing Test Software Intern - Summer 2027 | boston | 2026-11-11 | ~34d old | 29 | [apply](https://careers.formlabs.com/job/8374598/apply/?gh_jid=8374598) | - |
@@ -8598,7 +8598,7 @@ _120 of these carry a `~` age: the source states a whole day or a date, so membe
 | CesiumAstro | Summer 2027 - Embedded Software Engineering Internship | austin | 2026-08-27 | ~110d old | 29 | [apply](https://jobs.lever.co/CesiumAstro/d25bf640-2b2b-48d6-ab79-8a06b246caaa) | - |
 | CesiumAstro | Summer 2027 - Software Engineering Internship | austin | 2026-08-27 | ~110d old | 29 | [apply](https://jobs.lever.co/CesiumAstro/d406d2ed-cc05-4346-90ea-b13dfa07e411) | ok |
 | PIMCO | 2027 Summer Intern - Technology Analyst - Software Engineering | austin | 2026-08-18 | ~119d old | 29 | [apply](https://pimco.wd1.myworkdayjobs.com/en-US/pimco-careers/job/Austin-TX-USA/XMLNAME-2027-Summer-Intern---Technology-Analyst--Software-Engineering_R106745) | ok |
-| Motorola Solutions | Software Development Intern - Summer 2027 Internship | us ut / remote | 2026-12-14 | ~23h old | 28 | [apply](https://motorolasolutions.wd5.myworkdayjobs.com/en-US/careers/job/Utah-Remote-Work/Software-Development-Intern---Summer-2027-Internship_R70446) | ok |
+| Motorola Solutions | Software Development Intern - Summer 2027 Internship | us ut / remote | 2026-12-14 | ~1d old | 28 | [apply](https://motorolasolutions.wd5.myworkdayjobs.com/en-US/careers/job/Utah-Remote-Work/Software-Development-Intern---Summer-2027-Internship_R70446) | ok |
 | Motorola Solutions | Software Engineer Cybersecurity Services - 2027 Summer Internship | us mo / remote | 2026-12-11 | ~4d old | 28 | [apply](https://motorolasolutions.wd5.myworkdayjobs.com/en-US/careers/job/Missouri-US-Offsite/Software-Engineer-Cybersecurity-Services---2027-Summer-Internship_R70364-1) | ok |
 | Amazon | Software Development Engineer Intern - Artificial General Intelligence - Summer 2027 | sf bay | 2026-11-11 | ~34d old | 28 | [apply](https://www.amazon.jobs/jobs/10606968/apply) | blocked |
 | Addepar | Data Engineering Intern - Summer 2027 | nyc | 2026-11-10 | ~35d old | 28 | [apply](https://job-boards.greenhouse.io/addepar1/jobs/8910327002) | ok |
@@ -8674,17 +8674,17 @@ _120 of these carry a `~` age: the source states a whole day or a date, so membe
 | TikTok | Frontend Engineer Intern - Ads Interface - 2027 Summer | sf bay | 2026-08-07 | ~130d old | 26 | [apply](https://lifeattiktok.com/search/7671211313289398581) | ok |
 | TikTok | Frontend Engineer Intern - Global CRM - 2027 Summer | sf bay | 2026-08-03 | ~134d old | 26 | [apply](https://lifeattiktok.com/search/7669711026846058757) | ok |
 | TikTok | General Hire Software Engineer Intern - Trust and Safety-Engineering - 2027 Summer | seattle | 2026-07-15 | ~153d old | 26 | [apply](https://lifeattiktok.com/search/7662684280234232117) | ok |
-| Lucid Motors | Intern, IT Applications Engineering, Summer 2027 | sf bay | 2026-12-15 | 5h old | 24 | [apply](https://lucidmotors.com/careers/search/5290760007?gh_jid=5290760007) | ok |
+| Lucid Motors | Intern, IT Applications Engineering, Summer 2027 | sf bay | 2026-12-15 | 6h old | 24 | [apply](https://lucidmotors.com/careers/search/5290760007?gh_jid=5290760007) | ok |
 | Freddie Mac | Software Engineering and Data Intern - Summer 2027 | dc metro | 2026-12-14 | ~1d old | 24 | [apply](https://freddiemac.wd5.myworkdayjobs.com/en-US/external/job/McLean-VA/Software-Engineering-and-Data-Intern---Summer-2027_JR17892) | ok |
-| Infleqtion | Summer 2027 Software Engineering Intern | madison | 2026-12-14 | ~23h old | 24 | [apply](https://apply.workable.com/coldquanta/j/762CA7A812/) | ok |
-| Infleqtion | Summer 2027 Software Engineering Intern | denver | 2026-12-14 | ~23h old | 24 | [apply](https://apply.workable.com/coldquanta/j/C9C9A6A200/) | ok |
+| Infleqtion | Summer 2027 Software Engineering Intern | madison | 2026-12-14 | ~1d old | 24 | [apply](https://apply.workable.com/coldquanta/j/762CA7A812/) | ok |
+| Infleqtion | Summer 2027 Software Engineering Intern | denver | 2026-12-14 | ~1d old | 24 | [apply](https://apply.workable.com/coldquanta/j/C9C9A6A200/) | ok |
 | Rocket Lab | Flight Software Intern Summer 2027 | us ca | 2026-12-12 | ~3d old | 24 | [apply](https://job-boards.greenhouse.io/rocketlab/jobs/8232634003) | ok |
 | Zebra Technologies | 2027 Summer Internship - US - Software Engineer | us il | 2026-12-11 | ~4d old | 24 | [apply](https://zebra.wd501.myworkdayjobs.com/en-US/zebra_careers/job/Lincolnshire-Illinois/XMLNAME-2027-Summer-Internship--US----Software-Engineer_JR103651) | ok |
 | Lucid Motors | Intern, ADAS Product Benchmarking & Analytics, Summer 2027 | sf bay | 2026-12-10 | 5d old | 24 | [apply](https://lucidmotors.com/careers/search/5290782007?gh_jid=5290782007) | ok |
-| GDIT | GDIT Summer Internship Program - Summer 2027 Software Development Internship | dc metro | 2026-12-09 | ~5d old | 24 | [apply](https://gdit.wd5.myworkdayjobs.com/en-US/gdit_earlytalent/job/USA-VA-Chantilly/GDIT-Summer-Internship-Program---Summer-2027-Software-Development-Internship--_RQ233859) | ok |
-| Motorola Solutions | 2027 Summer Internship - Embedded Software | us il | 2026-12-09 | ~5d old | 24 | [apply](https://motorolasolutions.wd5.myworkdayjobs.com/en-US/careers/job/Schaumburg-IL/Summer-Intern---Embedded-Software_R71553) | ok |
+| GDIT | GDIT Summer Internship Program - Summer 2027 Software Development Internship | dc metro | 2026-12-09 | ~6d old | 24 | [apply](https://gdit.wd5.myworkdayjobs.com/en-US/gdit_earlytalent/job/USA-VA-Chantilly/GDIT-Summer-Internship-Program---Summer-2027-Software-Development-Internship--_RQ233859) | ok |
+| Motorola Solutions | 2027 Summer Internship - Embedded Software | us il | 2026-12-09 | ~6d old | 24 | [apply](https://motorolasolutions.wd5.myworkdayjobs.com/en-US/careers/job/Schaumburg-IL/Summer-Intern---Embedded-Software_R71553) | ok |
 | Lucid Motors | Intern, IT Salesforce Engineering, Summer 2027 | sf bay | 2026-12-09 | 6d old | 24 | [apply](https://lucidmotors.com/careers/search/5290774007?gh_jid=5290774007) | ok |
-| American Family Insurance | Summer 2027 Intern - Software Engineering - Hybrid | madison | 2026-12-09 | ~5d old | 24 | [apply](https://amfam.wd1.myworkdayjobs.com/en-US/amfam-private/job/WI-Madison/Summer-2027-Intern---Software-Engineering--Hybrid-_R39666) | ok |
+| American Family Insurance | Summer 2027 Intern - Software Engineering - Hybrid | madison | 2026-12-09 | ~6d old | 24 | [apply](https://amfam.wd1.myworkdayjobs.com/en-US/amfam-private/job/WI-Madison/Summer-2027-Intern---Software-Engineering--Hybrid-_R39666) | ok |
 | Medpace | Software Development Co-Op - Summer 2027 | us oh | 2026-12-08 | ~7d old | 24 | [apply](https://uscareers-medpace.icims.com/jobs/14082/job) | ok |
 | QTS Data Centers | Summer 2027 Internship: Software Product Development Team | us va | 2026-12-08 | ~7d old | 24 | [apply](https://qtsdatacenters.wd5.myworkdayjobs.com/en-US/qts/job/US-VA-Ashburn-3-DC2/Summer-2027-Internship--Software-Product-Development-Team_R2026-2684) | ok |
 | Zoox | UX Researcher Intern, Rider Experience (Summer 2027) | sf bay | 2026-12-08 | 7d old | 24 | [apply](https://jobs.lever.co/zoox/0bb7b3e0-d003-4c08-a00e-c21f6a697c6d) | ok |
@@ -8698,7 +8698,7 @@ _120 of these carry a `~` age: the source states a whole day or a date, so membe
 | GoFundMe | Data Science Intern - Summer 2027 | sf bay | 2026-12-01 | ~14d old | 24 | [apply](https://job-boards.greenhouse.io/gofundme/jobs/8380488) | ok |
 | QTS Data Centers | Summer 2027 Internship: Software Engineering & DevOps | us va | 2026-12-01 | ~14d old | 24 | [apply](https://qtsdatacenters.wd5.myworkdayjobs.com/en-US/qts/job/US-VA-Ashburn-3-DC2/Summer-2027-Internship--Software-Engineering---DevOps_R2026-2591) | ok |
 | NVIDIA | Developer Relationship Management Intern - NVIDIA DRIVE Automotive - Summer 2027 | sf bay | 2026-11-30 | ~15d old | 24 | [apply](https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Developer-Relationship-Management-Intern--NVIDIA-DRIVE-Automotive---Summer-2027_JR2029332) | ok |
-| Apex Technology | Software Engineering - Flight Software Security - Summer 2027 | la | 2026-11-25 | ~19d old | 24 | [apply](https://jobs.ashbyhq.com/apex-technology-inc/3ce65300-2818-4601-9ee4-34a3c012d915) | ok |
+| Apex Technology | Software Engineering - Flight Software Security - Summer 2027 | la | 2026-11-25 | ~20d old | 24 | [apply](https://jobs.ashbyhq.com/apex-technology-inc/3ce65300-2818-4601-9ee4-34a3c012d915) | ok |
 | Bandwidth | Software Engineer Intern - Summer 2027 | rtp | 2026-11-25 | ~20d old | 24 | [apply](https://job-boards.greenhouse.io/bandwidth/jobs/8414440) | - |
 | Motorola Solutions | Mission Critical Networks Software Engineer - Summer 2027 Internship | us il | 2026-11-23 | ~22d old | 24 | [apply](https://motorolasolutions.wd5.myworkdayjobs.com/en-US/careers/job/Schaumburg-IL/Mission-Critical-Networks-Software-Engineer---Summer-2027-Internship_R70631) | ok |
 | Neros Technologies | Firmware/Embedded Software Engineer Intern - Summer 2027 | us ca | 2026-11-22 | ~23d old | 24 | [apply](https://job-boards.greenhouse.io/nerostechnologies/jobs/5278981007) | ok |
@@ -8971,14 +8971,14 @@ _120 of these carry a `~` age: the source states a whole day or a date, so membe
 | Fifth Third Bank | Software Engineer Co-Op - Enterprise Finance Applications - Summer 2027 | us oh | 2026-08-20 | ~117d old | 24 | [apply](https://fifththird.wd5.myworkdayjobs.com/en-US/53careers/job/Cincinnati-OH/Software-Engineer-Co-Op---Enterprise-Finance-Applications---Summer-2027_R71588) | ok |
 | Conagra Brands | Software Development Internship - Summer 2027 | us ne | 2026-08-17 | ~120d old | 24 | [apply](https://conagrabrands.wd1.myworkdayjobs.com/en-US/careers_us/job/Omaha-Nebraska/Software-Development-Internship---Summer-2027_Req-039787) | ok |
 | Teledyne | NHRC Software Engineering Internship - Summer 2027 | us al | 2026-08-13 | ~124d old | 24 | [apply](https://flir.wd1.myworkdayjobs.com/en-US/flircareers/job/US---Huntsville-AL/NHRC-Software-Engineering-Internship--Summer-2027-_REQ36194-2) | - |
-| GDIT | Summer 2027 Software Developer Internship | us | 2026-08-06 | ~131d old | 24 | [apply](https://gdit.wd5.myworkdayjobs.com/en-US/external_career_site/job/USA-MD-Annapolis-Junction/Summer-2027-Software-Developer-Internship_RQ225717-1) | - |
+| GDIT | Summer 2027 Software Developer Internship | us | 2026-08-06 | ~132d old | 24 | [apply](https://gdit.wd5.myworkdayjobs.com/en-US/external_career_site/job/USA-MD-Annapolis-Junction/Summer-2027-Software-Developer-Internship_RQ225717-1) | - |
 | Sargent & Lundy | Software Engineer Intern - Summer 2027 | chicago | 2026-08-06 | ~131d old | 24 | [apply](https://careers-sargentlundy.icims.com/jobs/25889/software-engineer-intern-%28summer-2027%29/job) | ok |
 | TikTok | LLM Post-training Engineer Intern - Research & Product - 2027 Summer | sf bay | 2026-08-05 | ~132d old | 24 | [apply](https://lifeattiktok.com/search/7670285031018432773) | ok |
 | IMC | Deep Learning Research Intern - Summer 2027 - Chicago, New York | nyc | 2026-07-01 | 167d old | 24 | [apply](https://job-boards.eu.greenhouse.io/imc/jobs/4907430101) | ok |
 | IMC | Deep Learning Research Intern - Summer 2027 - New York | nyc | 2026-07-01 | 167d old | 24 | [apply](https://job-boards.eu.greenhouse.io/imc/jobs/4907430101) | ok |
 | Saronic Technologies | Enterprise Technology Intern - AI and Automation - Summer 2027 | austin | 2026-09-10 | ~96d old | 23 | [apply](https://jobs.ashbyhq.com/saronic/6118e5ce-36b0-4f9a-a0c4-34dceb46b9c1) | ok |
 | Lutron | Summer 2027 - Data Science and Machine Learning Intern - Boston - MA | boston | 2026-08-03 | ~134d old | 23 | [apply](https://studentopportunities-lutron.icims.com/jobs/5519/summer-2027-%e2%80%93-data-science-and-machine-learning-intern---boston%2c-ma/job) | ok |
-| Medpace | Data Engineer Intern - Summer 2027 | us oh | 2026-12-15 | ~19h old | 22 | [apply](https://uscareers-medpace.icims.com/jobs/14444/job) | ok |
+| Medpace | Data Engineer Intern - Summer 2027 | us oh | 2026-12-15 | ~20h old | 22 | [apply](https://uscareers-medpace.icims.com/jobs/14444/job) | ok |
 | Booz Allen | University - 2027 Summer Games Data Scientist Intern - Atlanta - GA | atlanta | 2026-12-14 | ~1d old | 22 | [apply](https://bah.wd1.myworkdayjobs.com/en-US/bah_jobs/job/Atlanta-GA/University--2027-Summer-Games-Data-Scientist-Intern_R0248140) | ok |
 | Aireon | Data Engineering Internship - Summer 2027 | phoenix | 2026-12-09 | ~6d old | 22 | [apply](https://careers-aireon.icims.com/jobs/5353/data-engineering-internship-%e2%80%93-summer-2027/job) | ok |
 | Iridium Satellite Communications | Data Engineering Internship - Summer 2027 | phoenix | 2026-12-09 | ~6d old | 22 | [apply](https://careers-iridium.icims.com/jobs/5353/data-engineering-internship-%e2%80%93-summer-2027/job) | ok |
@@ -9103,7 +9103,7 @@ _120 of these carry a `~` age: the source states a whole day or a date, so membe
 | Meta | Data Scientist Intern - Product Analytics - Summer 2027 | sf bay | 2026-07-28 | ~140d old | 18 | [apply](https://www.metacareers.com/jobs/1633096478817942) | blocked |
 | IMC | Deep Learning Research Intern - Summer 2027 - Amsterdam | amsterdam | 2026-07-06 | 162d old | 18 | [apply](https://job-boards.eu.greenhouse.io/imc/jobs/4912874101) | ok |
 | IMC | Deep Learning Research Intern - Summer 2027 - Chicago, New York | chicago | 2026-07-01 | 167d old | 18 | [apply](https://job-boards.eu.greenhouse.io/imc/jobs/4907430101) | ok |
-| Sanofi | 2027 Summer Co op Process and CMC Data Science Waltham MA | boston | 2026-12-09 | ~5d old | 17 | [apply](https://sanofi.wd3.myworkdayjobs.com/en-US/sanoficareers/job/Waltham-MA/XMLNAME-2027-Summer-Co-op-Process-and-CMC-Data-Science-Waltham-MA_R2864640) | - |
+| Sanofi | 2027 Summer Co op Process and CMC Data Science Waltham MA | boston | 2026-12-09 | ~6d old | 17 | [apply](https://sanofi.wd3.myworkdayjobs.com/en-US/sanoficareers/job/Waltham-MA/XMLNAME-2027-Summer-Co-op-Process-and-CMC-Data-Science-Waltham-MA_R2864640) | - |
 | Takeda | 2027 Summer Internship Program: R&D Quality Data Science Intern | boston | 2026-12-07 | ~8d old | 17 | [apply](https://takeda.wd502.myworkdayjobs.com/en-US/external/job/Lexington-MA/XMLNAME-2027-Summer-Internship-Program--R-D-Quality-Data-Science-Intern_R0193408) | ok |
 | Lightmatter | Firmware Intern - Summer 2027 | boston | 2026-11-25 | ~20d old | 17 | [apply](https://boards.greenhouse.io/lightmatter/jobs/5492829008?gh_jid=5492829008) | ok |
 | SharkNinja | Summer 2027: Firmware Engineering Intern - Advanced Development - May to August | boston | 2026-11-24 | ~21d old | 17 | [apply](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4721682006) | ok |
@@ -9123,7 +9123,7 @@ _120 of these carry a `~` age: the source states a whole day or a date, so membe
 | DraftKings | Data Science Intern - Summer 2027 | boston | 2026-09-01 | ~105d old | 17 | [apply](https://draftkings.wd1.myworkdayjobs.com/en-US/campus_career_portal/job/Boston-MA/Data-Science-Intern--Summer-2027-_JR14958) | ok |
 | DraftKings | Data Science Intern-Referral - Summer 2027 | boston | 2026-09-01 | ~105d old | 17 | [apply](https://draftkings.wd1.myworkdayjobs.com/en-US/employee_referral_portal/job/Boston-MA/Data-Science-Intern-Referral--Summer-2027-_JR14960) | ok |
 | WhiteWater Midstream | Data Science Intern - Summer 2027 | austin | 2026-08-26 | ~111d old | 17 | [apply](https://job-boards.greenhouse.io/whitewatermidstream/jobs/5217853007) | ok |
-| GoFundMe | Data Science Intern - Masters or PHD Summer 2027 | sf bay | 2026-11-30 | ~14d old | 16 | [apply](https://job-boards.greenhouse.io/gofundme/jobs/8380488) | ok |
+| GoFundMe | Data Science Intern - Masters or PHD Summer 2027 | sf bay | 2026-11-30 | ~15d old | 16 | [apply](https://job-boards.greenhouse.io/gofundme/jobs/8380488) | ok |
 | Scout Space | Embedded Firmware Engineering Intern - Summer 2027 | dc metro / remote | 2026-11-19 | ~26d old | 16 | [apply](https://job-boards.greenhouse.io/scoutspace/jobs/5489232008) | ok |
 | Systems Planning and Analysis | UI/UX Software Intern - Summer 2027 | dc metro | 2026-10-29 | ~47d old | 16 | [apply](https://careers-spa.icims.com/jobs/23699/job) | ok |
 | Systems Planning and Analysis | UI/UX Software Intern - Summer 2027 | us ut | 2026-10-29 | ~47d old | 16 | [apply](https://careers-spa.icims.com/jobs/23699/job) | ok |
@@ -9158,13 +9158,13 @@ _120 of these carry a `~` age: the source states a whole day or a date, so membe
 | Lutron | Summer 2027 - Software Engineering Intern - Austin - TX | austin | 2026-08-03 | ~134d old | 13 | [apply](https://studentopportunities-lutron.icims.com/jobs/5388/summer-2027---software-engineering-intern---austin%2c-tx/job) | ok |
 | Quantiq | Software Developer Internship - Summer 2027 | austin | 2026-06-17 | ~181d old | 13 | [apply](https://job-boards.greenhouse.io/quantiq/jobs/4287936009) | ok |
 | Red Bull | 2027 Internship - Summer - Data Science | us nj | 2026-12-15 | ~just posted | 12 | [apply](https://jobs.smartrecruiters.com/RedBull/744000167090889-2027-internship-summer-data-science?oga=true) | blocked |
-| CACI | Application Developer Intern - Summer 2027 | us va | 2026-12-14 | ~23h old | 12 | [apply](https://caci.wd1.myworkdayjobs.com/en-US/external/job/King-George-VA-US/Application-Developer-Intern---Summer-2027_336149) | ok |
+| CACI | Application Developer Intern - Summer 2027 | us va | 2026-12-14 | ~1d old | 12 | [apply](https://caci.wd1.myworkdayjobs.com/en-US/external/job/King-George-VA-US/Application-Developer-Intern---Summer-2027_336149) | ok |
 | CIBC | 2027 Summer Intern Data Science and Reporting | chicago | 2026-12-14 | ~1d old | 12 | [apply](https://cibc.wd3.myworkdayjobs.com/en-US/campus/job/Chicago-IL/XMLNAME-2027-Summer-Intern--Data-Science-and-Reporting_2620124) | - |
 | T-Mobile | Summer 2027 Site Reliability Engineering Intern | atlanta | 2026-12-11 | ~4d old | 12 | [apply](https://tmobile.wd1.myworkdayjobs.com/en-US/external/job/Atlanta-Georgia/Summer-2027-Site-Reliability-Engineering-Intern_REQ383621) | ok |
-| GDIT | Summer 2027 Cloud Services Internship | dc metro | 2026-12-09 | ~5d old | 12 | [apply](https://gdit.wd5.myworkdayjobs.com/en-US/external_career_site/job/USA-VA-Chantilly/Summer-2027-Cloud-Services-Internship_RQ233855-1) | - |
-| GDIT | GDIT Summer Internship Program - Summer 2027 Data Analytics Associate Internship | dc metro | 2026-12-09 | ~5d old | 12 | [apply](https://gdit.wd5.myworkdayjobs.com/en-US/gdit_earlytalent/job/USA-VA-Chantilly/GDIT-Summer-Internship-Program---Summer-2027-Data-Analytics-Associate-Internship_RQ233857) | ok |
-| Salesforce | Summer 2027 Intern - DevOps Engineer - Security & Government | us ca | 2026-12-09 | ~5d old | 12 | [apply](https://salesforce.wd12.myworkdayjobs.com/en-US/external_career_site/job/California---San-Francisco/Summer-2027-Intern---DevOps-Engineer---Security---Government_JR364927-2) | ok |
-| GDIT | Summer 2027 Cloud Developer Intern | us va | 2026-12-09 | ~5d old | 12 | [apply](https://gdit.wd5.myworkdayjobs.com/en-US/gdit_earlytalent/job/USA-VA-Falls-Church/Summer-2027-Cloud-Developer-Intern_RQ233797-3) | - |
+| GDIT | Summer 2027 Cloud Services Internship | dc metro | 2026-12-09 | ~6d old | 12 | [apply](https://gdit.wd5.myworkdayjobs.com/en-US/external_career_site/job/USA-VA-Chantilly/Summer-2027-Cloud-Services-Internship_RQ233855-1) | - |
+| GDIT | GDIT Summer Internship Program - Summer 2027 Data Analytics Associate Internship | dc metro | 2026-12-09 | ~6d old | 12 | [apply](https://gdit.wd5.myworkdayjobs.com/en-US/gdit_earlytalent/job/USA-VA-Chantilly/GDIT-Summer-Internship-Program---Summer-2027-Data-Analytics-Associate-Internship_RQ233857) | ok |
+| Salesforce | Summer 2027 Intern - DevOps Engineer - Security & Government | us ca | 2026-12-09 | ~6d old | 12 | [apply](https://salesforce.wd12.myworkdayjobs.com/en-US/external_career_site/job/California---San-Francisco/Summer-2027-Intern---DevOps-Engineer---Security---Government_JR364927-2) | ok |
+| GDIT | Summer 2027 Cloud Developer Intern | us va | 2026-12-09 | ~6d old | 12 | [apply](https://gdit.wd5.myworkdayjobs.com/en-US/gdit_earlytalent/job/USA-VA-Falls-Church/Summer-2027-Cloud-Developer-Intern_RQ233797-3) | - |
 | Lucid Motors | Intern, Supplier Industrialization Engineer, Summer 2027 | us mi | 2026-12-08 | 7d old | 12 | [apply](https://lucidmotors.com/careers/search/5321001007?gh_jid=5321001007) | ok |
 | Raytheon | Statistics & Data Analytics Intern - Summer 2027 | us ct | 2026-12-06 | ~9d old | 12 | [apply](https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-CT-EAST-HARTFORD-ETC--400-Main-St--BLDG-ETC/Statistics---Data-Analytics-Intern---Summer-2027_01891089) | ok |
 | Solventum | Data Science Intern - Solventum - Summer 2027 | us mn | 2026-12-05 | ~10d old | 12 | [apply](https://healthcare.wd1.myworkdayjobs.com/en-US/search/job/US-Minnesota-Eagan/Data-Science-Intern--Solventum---Summer-2027-_R01135929) | ok |
@@ -9317,7 +9317,7 @@ _120 of these carry a `~` age: the source states a whole day or a date, so membe
 | Wells Fargo | 2027 Quantitative Analytics Summer Internship Capital Markets - PhD - Early Careers | us nc | 2026-08-13 | ~124d old | 12 | [apply](https://wf.wd1.myworkdayjobs.com/en-US/wellsfargojobs/job/CHARLOTTE-NC/XMLNAME-2027-Quantitative-Analytics-Summer-Internship-Capital-Markets--PhD----Early-Careers_R-568279) | ok |
 | Wells Fargo | 2027 Quantitative Analytics Summer Internship Risk Analytics and Decision Sciences - Masters - Early Careers | us nc | 2026-08-13 | ~124d old | 12 | [apply](https://wf.wd1.myworkdayjobs.com/en-US/wellsfargojobs/job/CHARLOTTE-NC/XMLNAME-2027-Quantitative-Analytics-Summer-Internship-Risk-Analytics-and-Decision-Sciences--Masters----Early-Careers_R-568259) | ok |
 | Northwestern Mutual | Public Investments Quantitative Analyst Intern - Summer 2027 | us wi | 2026-08-12 | ~125d old | 12 | [apply](https://northwesternmutual.wd5.myworkdayjobs.com/en-US/corporate-careers/job/Milwaukee-WI-Corporate/Public-Investments-Quantitative-Analyst-Intern--Summer-2027_JR-45807) | ok |
-| DV Trading | Quantitative Risk Intern - Summer 2027 | chicago | 2026-08-06 | ~131d old | 12 | [apply](https://job-boards.greenhouse.io/dvtrading/jobs/4719118005) | ok |
+| DV Trading | Quantitative Risk Intern - Summer 2027 | chicago | 2026-08-06 | ~132d old | 12 | [apply](https://job-boards.greenhouse.io/dvtrading/jobs/4719118005) | ok |
 | Beli | Data Science Intern - Summer 2027 | nyc | 2026-11-11 | ~34d old | 10 | [apply](https://beli.breezy.hr/p/7faefc00059e-data-science-intern-summer-2027) | ok |
 | InfiniteQuant | Quantitative Researcher - Internship - Summer 2027 | nyc | 2026-10-22 | ~54d old | 10 | [apply](https://jobs.smartrecruiters.com/InfiniteQuant/744000157170821-quantitative-researcher-internship-summer-2027?oga=true) | blocked |
 | Viking Global Investors | Data Science Intern - Summer 2027 | nyc | 2026-09-22 | ~84d old | 10 | [apply](https://job-boards.greenhouse.io/vikingglobalinvestors/jobs/6202755004) | ok |
@@ -9351,7 +9351,7 @@ _120 of these carry a `~` age: the source states a whole day or a date, so membe
 | Lutron | Summer 2027 - Software Engineering Intern - Lehigh Valley - PA | us pa | 2026-08-03 | ~134d old | 8 | [apply](https://studentopportunities-lutron.icims.com/jobs/5382/summer-2027---software-engineering-intern---lehigh-valley%2c-pa/job) | ok |
 | Lutron | Summer 2027 - Embedded Software Engineering Intern - Lehigh Valley - PA | us pa | 2026-08-03 | ~134d old | 8 | [apply](https://studentopportunities-lutron.icims.com/jobs/5363/summer-2027---embedded-software-engineering-intern---lehigh-valley%2c-pa/job) | ok |
 | SpaceX | Summer 2027 Civil Engineering Internship | unknown | 2026-08-03 | 134d old | 8 | [apply](https://boards.greenhouse.io/spacex/jobs/8636144002?gh_jid=8636144002) | ok |
-| Quest Analytics | Data Engineer Intern - Summer 2027 | us ks | 2026-10-20 | ~55d old | 6 | [apply](https://jobs.lever.co/questanalytics/1ae59516-1e3c-4206-b9c5-9b6bf79b63c0) | ok |
+| Quest Analytics | Data Engineer Intern - Summer 2027 | us ks | 2026-10-20 | ~56d old | 6 | [apply](https://jobs.lever.co/questanalytics/1ae59516-1e3c-4206-b9c5-9b6bf79b63c0) | ok |
 | Lutron | Summer 2027 - Data Engineering Intern - Coopersburg - PA | us pa | 2026-08-03 | ~134d old | 6 | [apply](https://studentopportunities-lutron.icims.com/jobs/5517/summer-2027-%e2%80%93-data-engineering-intern---coopersburg%2c-pa/job) | ok |
 | Lutron | Summer 2027 - Data Engineering Intern - Philadelphia - PA | philadelphia | 2026-08-03 | ~134d old | 6 | [apply](https://studentopportunities-lutron.icims.com/jobs/5421/summer-2027-%e2%80%93-data-engineering-intern---philadelphia%2c-pa/job) | ok |
 | Raft | DevOps Engineering Intern - Summer 2027 | dc metro | 2026-11-06 | ~39d old | 4 | [apply](https://job-boards.greenhouse.io/raft/jobs/6239819004) | ok |
@@ -9376,7 +9376,7 @@ _120 of these carry a `~` age: the source states a whole day or a date, so membe
 | Point72 | Quantitative Developer Intern | nyc | 2024-08-23 | 844d old | 2 | [apply](https://boards.greenhouse.io/point72/jobs/7609197002?gh_jid=7609197002) | ok |
 | Lutron | Summer 2027 - Embedded Firmware Engineering Intern - Austin - TX | austin | 2026-08-03 | ~134d old | 1 | [apply](https://studentopportunities-lutron.icims.com/jobs/5361/summer-2027---embedded-firmware-engineering-intern---austin%2c-tx/job) | ok |
 | Lutron | Summer 2027 - Embedded Firmware Engineering Intern - Boston - MA | boston | 2026-08-03 | ~134d old | 1 | [apply](https://studentopportunities-lutron.icims.com/jobs/5360/summer-2027---embedded-firmware-engineering-intern---boston%2c-ma/job) | ok |
-| Waymo | 2027 Summer Intern, MS/PhD, Machine Learning, Driver Refinement Foundations | sf bay | 2026-10-01 | 75d old | 0 | [apply](https://careers.withwaymo.com/jobs?gh_jid=8304574) | - |
+| Waymo | 2027 Summer Intern, MS/PhD, Machine Learning, Driver Refinement Foundations | sf bay | 2026-10-01 | 75d old | 0 | [apply](https://careers.withwaymo.com/jobs?gh_jid=8243556) | - |
 | Zipline | Droid Autonomy Intern - Summer 2027 - Master's Required | sf bay | 2026-09-23 | ~83d old | 0 | [apply](https://www.zipline.com/open-roles/8002829003?gh_jid=8002829003) | ok |
 | Applied Materials | Physicist/Scientist New Grad - 2027 Summer Cohort | sf bay | 2026-09-15 | ~92d old | 0 | [apply](https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/New-College-Grad---Physicist-Scientist-III---PhD--2027-Summer-Cohort-_R2627969) | ok |
 | Lyft | Data Science Intern, Algorithms (Summer 2027 - Toronto) | toronto | 2026-09-11 | 95d old | 0 | [apply](https://app.careerpuck.com/job-board/lyft/job/8767697002?gh_jid=8767697002) | ok |
@@ -9566,9 +9566,9 @@ _120 of these carry a `~` age: the source states a whole day or a date, so membe
 | Anthropic | Research Engineer, Knowledge Team | remote / remote | 2024-04-23 | 966d old | 58 | [apply](https://job-boards.greenhouse.io/anthropic/jobs/4017331008) | ok |
 | MongoDB | 2027 - Software Engineering Intern - AMER | austin | 2026-10-23 | ~53d old | 57 | [apply](https://www.mongodb.com/careers/job/?gh_jid=8209134) | ok |
 | Datadog | Software Engineering Intern (Winter) | boston | 2026-08-17 | 120d old | 57 | [apply](https://careers.datadoghq.com/detail/8052118/?gh_jid=8052118) | - |
-| Instacart | Machine Learning Engineer, PhD Intern | remote / remote | 2026-12-15 | 9h old | 56 | [apply](https://instacart.careers/job/?gh_jid=8487902) | ok |
-| Instacart | Machine Learning PhD Intern, Economics | remote / remote | 2026-12-15 | 9h old | 56 | [apply](https://instacart.careers/job/?gh_jid=8487972) | ok |
-| Vertex | AI & Automation Intern - People + Culture | remote / remote | 2026-12-14 | ~23h old | 56 | [apply](https://vertexinc.wd1.myworkdayjobs.com/en-US/vertexinc/job/Remote-USA/AI---Automation-Intern--People---Culture_JR102890-1) | ok |
+| Instacart | Machine Learning Engineer, PhD Intern | remote / remote | 2026-12-15 | 10h old | 56 | [apply](https://instacart.careers/job/?gh_jid=8487902) | ok |
+| Instacart | Machine Learning PhD Intern, Economics | remote / remote | 2026-12-15 | 10h old | 56 | [apply](https://instacart.careers/job/?gh_jid=8487972) | ok |
+| Vertex | AI & Automation Intern - People + Culture | remote / remote | 2026-12-14 | ~1d old | 56 | [apply](https://vertexinc.wd1.myworkdayjobs.com/en-US/vertexinc/job/Remote-USA/AI---Automation-Intern--People---Culture_JR102890-1) | ok |
 | Rescale | Intern - Software Engineer - AI | remote / remote | 2026-12-05 | ~10d old | 56 | [apply](https://jobs.ashbyhq.com/rescale/bd05ed91-5452-4e83-8698-f1445aa50912) | ok |
 | Rescale | Intern - Agentic AI Solutions | remote / remote | 2026-12-04 | ~11d old | 56 | [apply](https://jobs.ashbyhq.com/rescale/c89075b5-eee3-4fbd-b104-ac25ae26e4d3) | ok |
 | DLH | AI & Technology Support Intern - Job 1552 | remote / remote | 2026-12-04 | ~11d old | 56 | [apply](https://job-boards.greenhouse.io/dlhcorporation/jobs/5316431007) | ok |
@@ -9601,7 +9601,7 @@ _120 of these carry a `~` age: the source states a whole day or a date, so membe
 | OpenAI | Research Engineer / Research Scientist - Post Training, Memory | sf bay | 2026-08-03 | 134d old | 56 | [apply](https://jobs.ashbyhq.com/openai/ecfe655c-1369-4bcd-aae0-4a3b75fdf61b) | - |
 | OpenAI | Research Engineer / Research Scientist - Post Training, Personalization | sf bay | 2026-08-03 | 134d old | 56 | [apply](https://jobs.ashbyhq.com/openai/1bf678c5-1058-45ca-b9bd-b0029fccd60e) | ok |
 | OpenAI | Research Engineer/Research Scientist- Post Training, Model Experience | sf bay | 2026-07-22 | 146d old | 56 | [apply](https://jobs.ashbyhq.com/openai/bc85c1a9-0f75-4c3a-807b-6d2bb26c8445) | - |
-| Cohere | Research Scientist, Cohere Labs | london / remote | 2026-07-21 | 147d old | 56 | [apply](https://jobs.ashbyhq.com/cohere/7ec9eaf4-8cfc-4977-9041-86f73e7ab10b) | ok |
+| Cohere | Research Scientist, Cohere Labs | london / remote | 2026-07-21 | 148d old | 56 | [apply](https://jobs.ashbyhq.com/cohere/7ec9eaf4-8cfc-4977-9041-86f73e7ab10b) | ok |
 | Perplexity | Member of Technical Staff (Software Engineer, Integrations) | sf bay | 2026-07-09 | 159d old | 56 | [apply](https://jobs.ashbyhq.com/Perplexity/ea87532c-69a0-497d-9cf3-04cc2a6c6410) | - |
 | Perplexity | Member of Technical Staff (Software Engineer, Enterprise Adoption) | sf bay | 2026-07-09 | 159d old | 56 | [apply](https://jobs.ashbyhq.com/perplexity/2c5fdd71-472a-4c62-bc53-deafb66e7941) | - |
 | Anthropic | Research Scientist, Life Sciences (Experimental Biology) | sf bay | 2026-07-08 | 160d old | 56 | [apply](https://job-boards.greenhouse.io/anthropic/jobs/5285250008) | ok |
@@ -9648,10 +9648,10 @@ _120 of these carry a `~` age: the source states a whole day or a date, so membe
 | Together AI | Systems Research Engineer, GPU Programming | sf bay | 2024-01-16 | 1064d old | 56 | [apply](https://job-boards.greenhouse.io/togetherai/jobs/4188119007) | ok |
 | Woven by Toyota | Machine Learning Platform Engineer - Internship | sf bay | 2026-12-15 | ~just posted | 54 | [apply](https://jobs.lever.co/woven-by-toyota/bdfc9bba-b623-4c73-a45e-88341a15bc4c) | ok |
 | Toyota Research Institute | Human-Centered AI Research Intern - Human Computer Interaction | sf bay | 2026-12-12 | ~3d old | 54 | [apply](https://jobs.lever.co/tri/84e8a9b2-9835-4e89-ab1a-f7915341237e) | ok |
-| TikTok | Machine Learning Engineer - Intern - TikTok Privacy and Security - 2027 Start | sf bay | 2026-12-10 | ~4d old | 54 | [apply](https://lifeattiktok.com/search/7717552744619428101) | ok |
-| Planet | Intern - Software Engineer - Enterprise AI | sf bay | 2026-12-10 | ~4d old | 54 | [apply](https://job-boards.greenhouse.io/planetlabs/jobs/8448489) | ok |
-| TikTok | Machine Learning Engineer Intern - TikTok Eng - Privacy and Security - 2027 Start - PhD | sf bay | 2026-12-10 | ~4d old | 54 | [apply](https://lifeattiktok.com/search/7717553051272661253) | ok |
-| Hewlett Packard Enterprise | AI Efficiency Intern | sf bay | 2026-12-09 | ~5d old | 54 | [apply](https://hpe.wd5.myworkdayjobs.com/en-US/jobsathpe/job/San-Jose-California-United-States-of-America/AI-Efficiency-Intern_1216068) | ok |
+| TikTok | Machine Learning Engineer - Intern - TikTok Privacy and Security - 2027 Start | sf bay | 2026-12-10 | ~5d old | 54 | [apply](https://lifeattiktok.com/search/7717552744619428101) | ok |
+| Planet | Intern - Software Engineer - Enterprise AI | sf bay | 2026-12-10 | ~5d old | 54 | [apply](https://job-boards.greenhouse.io/planetlabs/jobs/8448489) | ok |
+| TikTok | Machine Learning Engineer Intern - TikTok Eng - Privacy and Security - 2027 Start - PhD | sf bay | 2026-12-10 | ~5d old | 54 | [apply](https://lifeattiktok.com/search/7717553051272661253) | ok |
+| Hewlett Packard Enterprise | AI Efficiency Intern | sf bay | 2026-12-09 | ~6d old | 54 | [apply](https://hpe.wd5.myworkdayjobs.com/en-US/jobsathpe/job/San-Jose-California-United-States-of-America/AI-Efficiency-Intern_1216068) | ok |
 | Forward Networks | AI Engineering Intern | sf bay | 2026-12-09 | ~6d old | 54 | [apply](https://job-boards.greenhouse.io/forwardnetworks/jobs/8228732003) | ok |
 | ASML | Internship-Algorithm/Deep Learning | sf bay | 2026-12-08 | ~7d old | 54 | [apply](https://asml.wd3.myworkdayjobs.com/en-US/asmlext1/job/San-Jose-CA-USA/Internship-Algorithm-Deep-Learning_J-00359297) | ok |
 | Samsung Semiconductor | Intern - Generative AI Software Engineer | sf bay | 2026-12-08 | ~7d old | 54 | [apply](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8227801003) | ok |
@@ -9837,13 +9837,13 @@ _120 of these carry a `~` age: the source states a whole day or a date, so membe
 | Modal | Member of Technical Staff - Product (Backend) | sf bay | 2026-01-09 | 340d old | 54 | [apply](https://jobs.ashbyhq.com/modal/a4b8b2b6-5d0c-4ba6-9256-b84be84fb79e) | ok |
 | Cohere | Staff Research Engineer, Model Efficiency | nyc / remote | 2025-11-07 | 403d old | 54 | [apply](https://jobs.ashbyhq.com/cohere/c80f0fe9-3fc4-49fe-9f26-a7115350b1fc) | ok |
 | Microsoft | Research Intern - AI GPU Optimization for Inference | seattle | 2026-12-15 | ~just posted | 52 | [apply](https://apply.careers.microsoft.com/careers/job/1970393557138831) | blocked |
-| Mistral AI | Applied Scientist - Internship | sf bay | 2026-12-15 | ~19h old | 52 | [apply](https://jobs.ashbyhq.com/mistral.ai/5aad1970-d552-4de6-a677-4ecee946508e) | ok |
+| Mistral AI | Applied Scientist - Internship | sf bay | 2026-12-15 | ~20h old | 52 | [apply](https://jobs.ashbyhq.com/mistral.ai/5aad1970-d552-4de6-a677-4ecee946508e) | ok |
 | Meta | Research Science Intern - Optimization and ML | seattle | 2026-12-15 | ~just posted | 52 | [apply](https://www.metacareers.com/jobs/1209043004893414) | blocked |
 | Perplexity | Member of Technical Staff (Application Security Engineer) | sf bay | 2026-12-13 | 2d old | 52 | [apply](https://jobs.ashbyhq.com/Perplexity/63abf041-c7ba-4bd6-840c-1a4ac7925dee) | ok |
 | Truveta | ML PhD Intern - LLMs & Generative AI | seattle | 2026-12-12 | ~3d old | 52 | [apply](https://job-boards.greenhouse.io/truveta/jobs/6290567004) | ok |
-| Rescale | Intern - Software Engineer - Agent Platform | remote / remote | 2026-12-11 | ~3d old | 52 | [apply](https://jobs.ashbyhq.com/rescale/e8cc3cce-efc0-4d25-82a1-da198842248f) | ok |
-| Smartsheet | Software Engineering Internship - AI Experience Team | seattle | 2026-12-11 | ~3d old | 52 | [apply](https://job-boards.greenhouse.io/smartsheetjobads/jobs/8477285) | ok |
-| Visa | Staff Research Scientist - Intern - PhD Quantum Security - Communications - and/or Networking | sf bay | 2026-12-09 | ~5d old | 52 | [apply](https://visa.wd5.myworkdayjobs.com/en-US/visa_early_careers/job/US---Foster-City-CA/Staff-Research-Scientist--Intern---PhD-Quantum-Security--Communications--and-or-Networking_REF091614W) | - |
+| Rescale | Intern - Software Engineer - Agent Platform | remote / remote | 2026-12-11 | ~4d old | 52 | [apply](https://jobs.ashbyhq.com/rescale/e8cc3cce-efc0-4d25-82a1-da198842248f) | ok |
+| Smartsheet | Software Engineering Internship - AI Experience Team | seattle | 2026-12-11 | ~4d old | 52 | [apply](https://job-boards.greenhouse.io/smartsheetjobads/jobs/8477285) | ok |
+| Visa | Staff Research Scientist - Intern - PhD Quantum Security - Communications - and/or Networking | sf bay | 2026-12-09 | ~6d old | 52 | [apply](https://visa.wd5.myworkdayjobs.com/en-US/visa_early_careers/job/US---Foster-City-CA/Staff-Research-Scientist--Intern---PhD-Quantum-Security--Communications--and-or-Networking_REF091614W) | - |
 | Meta | Research Scientist Intern - Exocentric-to-Egocentric Video Generation - PhD | sf bay | 2026-12-08 | ~7d old | 52 | [apply](https://www.metacareers.com/jobs/1700962954937243) | blocked |
 | XPENG | Research Scientist Intern — Foundation Models - World Models - and Closed-Loop RL | sf bay | 2026-12-07 | ~8d old | 52 | [apply](https://job-boards.greenhouse.io/xpengmotors/jobs/8975276002) | ok |
 | Bristol Myers Squibb | Summer Intern - AI for Single-Cell & Spatial Genomics in Neurodegeneration | seattle | 2026-12-07 | ~8d old | 52 | [apply](https://bristolmyerssquibb.wd5.myworkdayjobs.com/en-US/bms/job/Seattle-400-Dexter---WA---US/Summer-Intern---AI-for-Single-Cell---Spatial-Genomics-in-Neurodegeneration_R1609308) | ok |
@@ -9975,19 +9975,19 @@ _120 of these carry a `~` age: the source states a whole day or a date, so membe
 | Pear VC | AI Research Intern - Optexity - USA | austin / remote | 2026-08-12 | ~125d old | 51 | [apply](https://jobs.ashbyhq.com/pear-vc/ec6028da-190c-4cf3-949c-e130e8ba099a) | ok |
 | Collaborative Robotics | SWE Intern - Platform | sf bay | 2026-12-15 | ~just posted | 50 | [apply](https://jobs.ashbyhq.com/cobot/e51cd317-2fa5-4f58-8bd7-e3cd1e6d1f8a) | ok |
 | Meta | Research Scientist Intern - Physical Foundational Model - PhD | seattle | 2026-12-15 | ~just posted | 50 | [apply](https://www.metacareers.com/jobs/2220426085498247) | blocked |
-| Meta | Research Scientist Intern - Flexible and Stretchable Electronics - PhD | seattle | 2026-12-14 | ~23h old | 50 | [apply](https://www.metacareers.com/jobs/1455976896722903) | blocked |
-| Meta | Research Scientist Intern - Machine Perception for Input and Interaction - PhD | seattle | 2026-12-11 | ~3d old | 50 | [apply](https://www.metacareers.com/jobs/1129574636745960) | blocked |
-| Meta | Research Scientist Intern - Actuation Materials & Devices - PhD | seattle | 2026-12-10 | ~4d old | 50 | [apply](https://www.metacareers.com/jobs/1510227117690776) | blocked |
+| Meta | Research Scientist Intern - Flexible and Stretchable Electronics - PhD | seattle | 2026-12-14 | ~1d old | 50 | [apply](https://www.metacareers.com/jobs/1455976896722903) | blocked |
+| Meta | Research Scientist Intern - Machine Perception for Input and Interaction - PhD | seattle | 2026-12-11 | ~4d old | 50 | [apply](https://www.metacareers.com/jobs/1129574636745960) | blocked |
+| Meta | Research Scientist Intern - Actuation Materials & Devices - PhD | seattle | 2026-12-10 | ~5d old | 50 | [apply](https://www.metacareers.com/jobs/1510227117690776) | blocked |
 | Meta | Research Scientist Intern - Display Optics & Photonics - PhD | seattle | 2026-12-09 | ~6d old | 50 | [apply](https://www.metacareers.com/jobs/1816476056131136) | blocked |
-| AstraZeneca | Process Development AI & Data Science Engineering Intern | la | 2026-12-09 | ~5d old | 50 | [apply](https://astrazeneca.wd3.myworkdayjobs.com/en-US/careers/job/US--Santa-Monica-Colorado-Avenue--CA/Process-Development-AI---Data-Science-Engineering-Intern_R-266331) | ok |
+| AstraZeneca | Process Development AI & Data Science Engineering Intern | la | 2026-12-09 | ~6d old | 50 | [apply](https://astrazeneca.wd3.myworkdayjobs.com/en-US/careers/job/US--Santa-Monica-Colorado-Avenue--CA/Process-Development-AI---Data-Science-Engineering-Intern_R-266331) | ok |
 | Hypercubic | Founding Software Engineer - Backend - Intern | sf bay | 2026-12-09 | ~6d old | 50 | [apply](https://jobs.ashbyhq.com/hypercubic/3eccd189-8e95-4279-abf5-b790534fca2f) | ok |
 | Meta | Research Scientist Intern - Optical Design and Fabrication - PhD | seattle | 2026-12-09 | ~6d old | 50 | [apply](https://www.metacareers.com/jobs/989634800608919) | blocked |
-| TikTok | Machine Learning Engineer - Project Intern - Global Monetization Product and Technology - 2027 Start | sf bay | 2026-12-08 | ~6d old | 50 | [apply](https://lifeattiktok.com/search/7716921021072296245) | ok |
+| TikTok | Machine Learning Engineer - Project Intern - Global Monetization Product and Technology - 2027 Start | sf bay | 2026-12-08 | ~7d old | 50 | [apply](https://lifeattiktok.com/search/7716921021072296245) | ok |
 | Meta | Research Scientist Intern - Soft Materials for Robotic Skins and Wearables - PhD | seattle | 2026-12-08 | ~7d old | 50 | [apply](https://www.metacareers.com/jobs/1881544286327829) | blocked |
 | TikTok | Platform & Automation - Project Intern - TikTok AI Data Service and Operations - 2027 Start | sf bay | 2026-12-08 | ~7d old | 50 | [apply](https://lifeattiktok.com/search/7716609901754370357) | ok |
 | Meta | Research Scientist Intern - Eye Tracking and Health - PhD | seattle | 2026-12-08 | ~7d old | 50 | [apply](https://www.metacareers.com/jobs/2406739783423460) | blocked |
 | Meta | Research Scientist Intern - Optical System Researcher - PhD | seattle | 2026-12-08 | ~7d old | 50 | [apply](https://www.metacareers.com/jobs/1837238490757659) | blocked |
-| Meta | Research Scientist Intern - Image Sensor Design and Characterization - PhD | seattle | 2026-12-08 | ~6d old | 50 | [apply](https://www.metacareers.com/jobs/2317716962106354) | blocked |
+| Meta | Research Scientist Intern - Image Sensor Design and Characterization - PhD | seattle | 2026-12-08 | ~7d old | 50 | [apply](https://www.metacareers.com/jobs/2317716962106354) | blocked |
 | Anduril Industries | Fluids Systems Engineer, Space Emerging Talent | orange county | 2026-12-04 | 11d old | 50 | [apply](https://boards.greenhouse.io/andurilindustries/jobs/5317205007?gh_jid=5317205007) | ok |
 | Meta | Research Scientist Intern - Robotics Sim-to-Real Learning - PhD | seattle | 2026-12-03 | ~12d old | 50 | [apply](https://www.metacareers.com/jobs/2080894872740181) | blocked |
 | Meta | Research Scientist Intern - Agentic Robot Policy - PhD | seattle | 2026-12-03 | ~12d old | 50 | [apply](https://www.metacareers.com/jobs/2145755106044175) | blocked |
@@ -10093,7 +10093,7 @@ _120 of these carry a `~` age: the source states a whole day or a date, so membe
 | DoorDash USA | Member of Technical Staff - Applied AI | sf bay | 2026-08-04 | 133d old | 50 | [apply](https://job-boards.greenhouse.io/doordashusa/jobs/8105894) | ok |
 | Cloudflare | Systems Engineer - Global Resource Management (Data Residency) | hybrid | 2026-07-01 | 167d old | 50 | [apply](https://boards.greenhouse.io/cloudflare/jobs/8015230?gh_jid=8015230) | ok |
 | Perplexity | Member of Technical Staff (AI Infrastructure Engineer) | london / remote | 2026-04-13 | 246d old | 50 | [apply](https://jobs.ashbyhq.com/Perplexity/60deb376-51b5-46c6-9e17-55377a5ef34e) | - |
-| Confluent | Staff Software Engineer I - SRE | remote / remote | 2026-02-15 | 302d old | 50 | [apply](https://jobs.ashbyhq.com/confluent/0b2a4106-7f01-4205-813d-81e4fa1abdb4) | ok |
+| Confluent | Staff Software Engineer I - SRE | remote / remote | 2026-02-15 | 303d old | 50 | [apply](https://jobs.ashbyhq.com/confluent/0b2a4106-7f01-4205-813d-81e4fa1abdb4) | ok |
 | Anthropic | Research Engineer, Visual Knowledge Work | nyc | 2026-01-16 | 333d old | 50 | [apply](https://job-boards.greenhouse.io/anthropic/jobs/5074217008) | ok |
 | Cohere | Member of Technical Staff - Sovereign AI | canada | 2025-11-12 | 398d old | 50 | [apply](https://jobs.ashbyhq.com/cohere/b9306620-a110-46b5-b4c4-7363e1d03a8d) | ok |
 | Anthropic | Research Engineer / Research Scientist, Tokens | nyc | 2025-10-10 | 431d old | 50 | [apply](https://job-boards.greenhouse.io/anthropic/jobs/4951814008) | ok |
@@ -10218,9 +10218,9 @@ _120 of these carry a `~` age: the source states a whole day or a date, so membe
 | Audax Group | AI Engineer Co-Op | boston | 2026-08-24 | ~113d old | 47 | [apply](https://job-boards.greenhouse.io/audaxgroup/jobs/4722801005) | ok |
 | Businessolver | Software Engineering Internship - Java - Work-from-Home | remote / remote | 2026-12-15 | ~just posted | 46 | [apply](https://www.businessolver.com/careers/openings/?gh_jid=8487756) | ok |
 | Amazon | Applied Scientist Intern - Prime Air Flight Sciences — Vehicle Design - Modeling - & Test - Vehicle Design & Test - Prime Air-Dev | seattle | 2026-12-03 | ~12d old | 46 | [apply](https://www.amazon.jobs/jobs/10623992/apply) | blocked |
-| TikTok | Partnership Management - Project Intern - TikTok AI Data Service and Operations - 2027 Start | sf bay | 2026-12-03 | ~11d old | 46 | [apply](https://lifeattiktok.com/search/7715237359910291717) | ok |
-| TikTok | Product Operations - Project Intern - TikTok AI Data Service and Operations - 2027 Start | sf bay | 2026-12-03 | ~11d old | 46 | [apply](https://lifeattiktok.com/search/7715247750312544517) | - |
-| TikTok | Eco & Social Creation - Project Intern - TikTok AI Data Service and Operations - 2027 Start | sf bay | 2026-12-03 | ~11d old | 46 | [apply](https://lifeattiktok.com/search/7715237361527572741) | ok |
+| TikTok | Partnership Management - Project Intern - TikTok AI Data Service and Operations - 2027 Start | sf bay | 2026-12-03 | ~12d old | 46 | [apply](https://lifeattiktok.com/search/7715237359910291717) | ok |
+| TikTok | Product Operations - Project Intern - TikTok AI Data Service and Operations - 2027 Start | sf bay | 2026-12-03 | ~12d old | 46 | [apply](https://lifeattiktok.com/search/7715247750312544517) | - |
+| TikTok | Eco & Social Creation - Project Intern - TikTok AI Data Service and Operations - 2027 Start | sf bay | 2026-12-03 | ~12d old | 46 | [apply](https://lifeattiktok.com/search/7715237361527572741) | ok |
 | Aerospace | 2027 Software Systems Engineer and Acquisition Grad Intern | la | 2026-11-20 | ~25d old | 46 | [apply](https://aero.wd5.myworkdayjobs.com/en-US/external/job/El-Segundo-CA/XMLNAME-2027-Software-Systems-Engineer-and-Acquisition-Grad-Intern_R017175) | ok |
 | Microsoft | Research Intern - Data Center and AI Networking | sf bay | 2026-11-18 | ~27d old | 46 | [apply](https://apply.careers.microsoft.com/careers/job/1970393557075457) | blocked |
 | Strava | Software Engineering Intern - AI/ML Data Products | sf bay | 2026-11-14 | ~31d old | 46 | [apply](https://jobs.ashbyhq.com/Strava/e4e04f82-bc91-4bc1-b775-85b2b2549023) | ok |
@@ -10289,10 +10289,10 @@ _120 of these carry a `~` age: the source states a whole day or a date, so membe
 | Datadog | AI Research Scientist - Datadog AI Research (DAIR) | paris | 2025-04-18 | 606d old | 46 | [apply](https://careers.datadoghq.com/detail/6652564/?gh_jid=6652564) | ok |
 | Anduril Industries | Research Scientist, Path Planning | boston | 2026-12-10 | 5d old | 45 | [apply](https://boards.greenhouse.io/andurilindustries/jobs/5323757007?gh_jid=5323757007) | ok |
 | Anduril Industries | Staff Threat & Attack Research Engineer | boston | 2026-09-15 | 91d old | 45 | [apply](https://boards.greenhouse.io/andurilindustries/jobs/5239221007?gh_jid=5239221007) | ok |
-| Until | Robotics & Software Intern | sf bay | 2026-12-09 | ~5d old | 44 | [apply](https://jobs.lever.co/until/b4d67737-7062-458d-8fa9-96faef5f320c) | ok |
+| Until | Robotics & Software Intern | sf bay | 2026-12-09 | ~6d old | 44 | [apply](https://jobs.lever.co/until/b4d67737-7062-458d-8fa9-96faef5f320c) | ok |
 | Forward Networks | Software Engineer Intern - Java - Apps Team | sf bay | 2026-12-09 | ~6d old | 44 | [apply](https://job-boards.greenhouse.io/forwardnetworks/jobs/8228746003) | ok |
-| Lanteris Space | Intern - 300 Flight Software Engineering | sf bay | 2026-12-08 | ~6d old | 44 | [apply](https://intuitivemachines.wd115.myworkdayjobs.com/en-US/lanterisspace/job/Palo-Alto-CA/Intern--Flight-Software-Engineering_R24633) | - |
-| Lanteris Space | Intern - Flight Software Integrated Computer Unit - ICU | sf bay | 2026-12-08 | ~6d old | 44 | [apply](https://intuitivemachines.wd115.myworkdayjobs.com/en-US/lanterisspace/job/Palo-Alto-CA/Intern--Flight-Software-Integrated-Computer-Unit--ICU-_R24631) | ok |
+| Lanteris Space | Intern - 300 Flight Software Engineering | sf bay | 2026-12-08 | ~7d old | 44 | [apply](https://intuitivemachines.wd115.myworkdayjobs.com/en-US/lanterisspace/job/Palo-Alto-CA/Intern--Flight-Software-Engineering_R24633) | - |
+| Lanteris Space | Intern - Flight Software Integrated Computer Unit - ICU | sf bay | 2026-12-08 | ~7d old | 44 | [apply](https://intuitivemachines.wd115.myworkdayjobs.com/en-US/lanterisspace/job/Palo-Alto-CA/Intern--Flight-Software-Integrated-Computer-Unit--ICU-_R24631) | ok |
 | Twitch | Software Engineer I, Ads | sf bay | 2026-12-04 | 11d old | 44 | [apply](https://job-boards.greenhouse.io/twitch/jobs/8971865002) | ok |
 | Bloom Energy | MLOps Software Engineering Intern - MS/PhD | sf bay | 2026-12-04 | ~11d old | 44 | [apply](https://bloomenergy.wd1.myworkdayjobs.com/en-US/bloomenergycareers/job/San-Jose-California/MLOps-Software-Engineering-Intern--MS-PhD-_JR-25612) | ok |
 | Amazon | Software Engineering Intern | sf bay | 2026-12-04 | ~11d old | 44 | [apply](https://www.amazon.jobs/jobs/10619681/apply) | - |
@@ -10437,31 +10437,31 @@ _120 of these carry a `~` age: the source states a whole day or a date, so membe
 | Draper | Embedded Quality & Fielded Systems Intern | boston | 2026-08-05 | ~132d old | 43 | [apply](https://draper.wd5.myworkdayjobs.com/en-US/draper_careers/job/Cambridge-MA/Embedded-Quality---Fielded-Systems-Intern_JR002718) | ok |
 | Maya Hotels | AI & Automation Intern | us nc | 2026-12-15 | ~just posted | 42 | [apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=fd4ce269-65ec-4166-b8a6-1a84cd9a5db4&jobId=574355) | ok |
 | HERE Technologies | Intern - Physical-AI Research | chicago | 2026-12-14 | ~1d old | 42 | [apply](https://careers-here.icims.com/jobs/85991/intern---physical-ai-research/job) | ok |
-| Daimler Truck | Supply Chain Artificial Intelligence & Digital Transformation Intern | portland | 2026-12-14 | ~23h old | 42 | [apply](https://dtna.wd5.myworkdayjobs.com/en-US/dtna_affiliate/job/Portland-OR-US/Supply-Chain-Artificial-Intelligence---Digital-Transformation-Intern_DT-21054-1) | ok |
+| Daimler Truck | Supply Chain Artificial Intelligence & Digital Transformation Intern | portland | 2026-12-14 | ~1d old | 42 | [apply](https://dtna.wd5.myworkdayjobs.com/en-US/dtna_affiliate/job/Portland-OR-US/Supply-Chain-Artificial-Intelligence---Digital-Transformation-Intern_DT-21054-1) | ok |
 | Institute for Building Technology and Safety | Intern - AI Customer Contact Testing | us va | 2026-12-14 | ~1d old | 42 | [apply](https://careers-ibts.icims.com/jobs/2951/intern---ai-customer-contact-testing/job) | ok |
-| Intel | Agentic AI - Data Science & Analytics - Graduate Intern | portland | 2026-12-14 | ~23h old | 42 | [apply](https://intel.wd1.myworkdayjobs.com/en-US/external/job/US-Oregon-Hillsboro/Agentic-AI---Data-Science---Analytics--Graduate-Intern-_JR0290044) | ok |
+| Intel | Agentic AI - Data Science & Analytics - Graduate Intern | portland | 2026-12-14 | ~1d old | 42 | [apply](https://intel.wd1.myworkdayjobs.com/en-US/external/job/US-Oregon-Hillsboro/Agentic-AI---Data-Science---Analytics--Graduate-Intern-_JR0290044) | ok |
 | Invenergy | Intern - Applied AI - Enterprise Analytics & AI | chicago | 2026-12-14 | ~1d old | 42 | [apply](https://invenergyllc.wd1.myworkdayjobs.com/en-US/invenergycareers/job/Chicago-IL/Intern--Applied-AI--Enterprise-Analytics---AI-_R11904-1) | ok |
 | Gerresheimer | Business Analyst Intern - Digital Transformation and AI | us ga | 2026-12-12 | ~3d old | 42 | [apply](https://jobs.smartrecruiters.com/Gerresheimer/744000166691199-business-analyst-intern-digital-transformation-and-ai?oga=true) | blocked |
 | CME Group | Applied AI Research Internship - Year Round | chicago | 2026-12-11 | ~4d old | 42 | [apply](https://cmegroup.wd1.myworkdayjobs.com/en-US/cme_careers/job/Chicago---20-S-Wacker/Applied-AI-Research-Internship---Year-Round_35121) | ok |
 | GDIT | Summer 2026 Artificial Intelligence/Machine Learning Associate Internship | us va | 2026-12-11 | ~4d old | 42 | [apply](https://gdit.wd5.myworkdayjobs.com/en-US/gdit_earlytalent/job/USA-VA-Falls-Church/Summer-2026-Artificial-Intelligence-Machine-Learning-Associate-Internship_RQ232949-1) | - |
-| Smartsheet | Software Engineering Internship - Resource Management Team | seattle | 2026-12-10 | ~4d old | 42 | [apply](https://job-boards.greenhouse.io/smartsheetjobads/jobs/8473930) | ok |
-| AstraZeneca | Biologics Engineering Intern: Benchmarking AI-Guided Bispecific Antibody Design and Characterization | us md | 2026-12-09 | ~5d old | 42 | [apply](https://astrazeneca.wd3.myworkdayjobs.com/en-US/careers/job/US---Gaithersburg---MD/Biologics-Engineering-Intern--Benchmarking-AI-Guided-Bispecific-Antibody-Design-and-Characterization_R-266326) | ok |
+| Smartsheet | Software Engineering Internship - Resource Management Team | seattle | 2026-12-10 | ~5d old | 42 | [apply](https://job-boards.greenhouse.io/smartsheetjobads/jobs/8473930) | ok |
+| AstraZeneca | Biologics Engineering Intern: Benchmarking AI-Guided Bispecific Antibody Design and Characterization | us md | 2026-12-09 | ~6d old | 42 | [apply](https://astrazeneca.wd3.myworkdayjobs.com/en-US/careers/job/US---Gaithersburg---MD/Biologics-Engineering-Intern--Benchmarking-AI-Guided-Bispecific-Antibody-Design-and-Characterization_R-266326) | ok |
 | Redapt | Artificial Intelligence - AI Intern | us nv | 2026-12-09 | ~6d old | 42 | [apply](https://job-boards.greenhouse.io/redapt/jobs/5507059008) | ok |
 | Lowes Foods | Internship - Construction : AI Tools - Reporting and Project Estimating | us nc | 2026-12-09 | ~6d old | 42 | [apply](https://careers-lowesfoods.icims.com/jobs/144357/internship---construction-%3a-ai-tools%2c-reporting-and-project-estimating/job) | ok |
 | Systems Planning and Analysis | Full Stack AI Developer Intern | dc metro | 2026-12-09 | ~6d old | 42 | [apply](https://careers-spa.icims.com/jobs/25121/job) | ok |
 | Persona AI | Intern - Machine Learning Engineer | houston | 2026-12-09 | ~6d old | 42 | [apply](https://jobs.ashbyhq.com/persona.ai/ed9a7425-9798-471e-b46a-fefd59570630) | ok |
-| KLA | Edge AI / Smart Sensors Intern | detroit | 2026-12-09 | ~5d old | 42 | [apply](https://kla.wd1.myworkdayjobs.com/en-US/ur/job/Ann-Arbor-MI/Edge-AI---Smart-Sensors-Intern_2643530) | - |
-| Proofpoint | AI Intern — Education | salt lake | 2026-12-09 | ~5d old | 42 | [apply](https://proofpoint.wd5.myworkdayjobs.com/en-US/proofpointcareers/job/Draper-UT/AI-Intern---Education_R15115) | ok |
+| KLA | Edge AI / Smart Sensors Intern | detroit | 2026-12-09 | ~6d old | 42 | [apply](https://kla.wd1.myworkdayjobs.com/en-US/ur/job/Ann-Arbor-MI/Edge-AI---Smart-Sensors-Intern_2643530) | - |
+| Proofpoint | AI Intern — Education | salt lake | 2026-12-09 | ~6d old | 42 | [apply](https://proofpoint.wd5.myworkdayjobs.com/en-US/proofpointcareers/job/Draper-UT/AI-Intern---Education_R15115) | ok |
 | Smartsheet | Software Engineering Internship - Agent Engineering | seattle | 2026-12-09 | ~6d old | 42 | [apply](https://job-boards.greenhouse.io/smartsheetjobads/jobs/8469895) | ok |
-| Trimble | AI Quality Assurance Intern | us or | 2026-12-09 | ~5d old | 42 | [apply](https://trimble.wd1.myworkdayjobs.com/en-US/trimblecareers/job/US---OR-Lake-Oswego/AI-Quality-Assurance-Intern_R57840) | ok |
+| Trimble | AI Quality Assurance Intern | us or | 2026-12-09 | ~6d old | 42 | [apply](https://trimble.wd1.myworkdayjobs.com/en-US/trimblecareers/job/US---OR-Lake-Oswego/AI-Quality-Assurance-Intern_R57840) | ok |
 | Marmon | AI Development Intern - Data Services Intern | chicago | 2026-12-08 | ~7d old | 42 | [apply](https://marmon.wd501.myworkdayjobs.com/en-US/marmon_careers/job/Chicago-IL/AI-Development-Intern--Data-Services-Intern_JR0000047460-1) | - |
 | Smartsheet | Software Engineering Internship - Knowledge Graph Team | seattle | 2026-12-08 | ~7d old | 42 | [apply](https://job-boards.greenhouse.io/smartsheetjobads/jobs/8464329) | ok |
 | ASML | Internship - DevOps AI Engineer | us ct | 2026-12-08 | ~7d old | 42 | [apply](https://asml.wd3.myworkdayjobs.com/en-US/asmlext1/job/Wilton-CT-USA/Internship---DevOps-AI-Engineer_J-00356311) | ok |
-| Magna | AI & Business Process Improvement Intern | us mi | 2026-12-08 | ~6d old | 42 | [apply](https://magna.wd3.myworkdayjobs.com/en-US/magna/job/Highland-Park-Michigan-US/AI---Business-Process-Improvement-Intern_R00273270) | ok |
+| Magna | AI & Business Process Improvement Intern | us mi | 2026-12-08 | ~7d old | 42 | [apply](https://magna.wd3.myworkdayjobs.com/en-US/magna/job/Highland-Park-Michigan-US/AI---Business-Process-Improvement-Intern_R00273270) | ok |
 | Symbotic | Intern - Physical AI Engineering | us ma | 2026-12-08 | ~7d old | 42 | [apply](https://symbotic.wd504.myworkdayjobs.com/en-US/symbotic/job/USA-Wilmington--MA---HQ/Intern--Machine-Learning-Ops_R8202) | ok |
 | Innovative Defense Technologies | AI Software Engineer Intern - JobID-0364 | dc metro | 2026-12-08 | ~7d old | 42 | [apply](https://idtus.pinpointhq.com/en/postings/f2e5c34f-0544-477e-9424-ba1f6062a6c0) | ok |
 | Keysight Technologies | AI and Business Analytics Intern | us ca | 2026-12-08 | ~7d old | 42 | [apply](https://careers-keysight.icims.com/jobs/58523/job) | ok |
-| Cisco | Software Engineer Data & AI I - Intern - United States | us md | 2026-12-08 | ~6d old | 42 | [apply](https://cisco.wd5.myworkdayjobs.com/en-US/cisco_careers/job/Fulton-Maryland-US/Software-Engineer-Data---AI-I--Intern----United-States_2033704) | ok |
+| Cisco | Software Engineer Data & AI I - Intern - United States | us md | 2026-12-08 | ~7d old | 42 | [apply](https://cisco.wd5.myworkdayjobs.com/en-US/cisco_careers/job/Fulton-Maryland-US/Software-Engineer-Data---AI-I--Intern----United-States_2033704) | ok |
 | Innovative Defense Technologies | AI Software Engineer Intern | us nj | 2026-12-08 | ~7d old | 42 | [apply](https://idtus.pinpointhq.com/en/postings/fd4036d0-0fe6-48d7-bdc5-fae2764ed960) | ok |
 | Smartsheet | Software Engineering Internship - Find Team | seattle | 2026-12-08 | ~7d old | 42 | [apply](https://job-boards.greenhouse.io/smartsheetjobads/jobs/8460665) | ok |
 | Smartsheet | Software Engineering Internship - vsActual | seattle | 2026-12-08 | ~7d old | 42 | [apply](https://job-boards.greenhouse.io/smartsheetjobads/jobs/8460760) | ok |
@@ -10770,7 +10770,7 @@ _120 of these carry a `~` age: the source states a whole day or a date, so membe
 | Microsoft | Applied Science: PhD Microsoft AI Internship Opportunities | dc metro | 2026-08-26 | ~111d old | 42 | [apply](https://apply.careers.microsoft.com/careers/job/1970393556868271) | blocked |
 | Bosch | AI Security Research Intern | pittsburgh | 2026-08-25 | ~112d old | 42 | [apply](https://jobs.smartrecruiters.com/BoschGroup/744000145507908-ai-security-research-intern?oga=true) | blocked |
 | Susquehanna International Group | AI Co-op with Drexel University | us pa | 2026-08-25 | ~112d old | 42 | [apply](https://careers-sig.icims.com/jobs/11368/ai-co-op-with-drexel-university/job) | ok |
-| Jump Trading | Campus AI/ML Researcher | shanghai | 2026-08-24 | 113d old | 42 | [apply](https://www.jumptrading.com/hr/job?gh_jid=8027938) | ok |
+| Jump Trading | Campus AI/ML Researcher | shanghai | 2026-08-24 | 114d old | 42 | [apply](https://www.jumptrading.com/hr/job?gh_jid=8027938) | ok |
 | P&G - Procter & Gamble | Data & AI Engineering Internship | us oh | 2026-08-24 | ~113d old | 42 | [apply](https://pg.wd5.myworkdayjobs.com/en-US/1000/job/CINCINNATI-GENERAL-OFFICES/Data---AI-Engineering-Internship_R000157499) | ok |
 | SimIS | Aerospace/Aviation Artificial Intelligence Developer - Intern | us va | 2026-08-22 | ~115d old | 42 | [apply](https://simisinc.applytojob.com/apply/U1yOSyvkvH/AerospaceAviation-Artificial-Intelligence-Developer-Intern) | - |
 | Microsoft | AI Software Engineering Intern - Edge | dc metro | 2026-08-22 | ~115d old | 42 | [apply](https://apply.careers.microsoft.com/careers/job/1970393556979054) | blocked |
@@ -10869,7 +10869,7 @@ _120 of these carry a `~` age: the source states a whole day or a date, so membe
 | ASML | Internship-EUV Software Engineer | san diego | 2026-12-11 | ~4d old | 38 | [apply](https://asml.wd3.myworkdayjobs.com/en-US/asmlext1/job/San-Diego-CA-USA/Internship-EUV-Software-Engineer_J-00359439) | ok |
 | Bosch | Scalable Firmware Update Systems Intern | pittsburgh | 2026-12-09 | ~6d old | 38 | [apply](https://jobs.smartrecruiters.com/BoschGroup/744000166268159-scalable-firmware-update-systems-intern?oga=true) | blocked |
 | Viasat | Software Engineer Intern | san diego | 2026-12-08 | ~7d old | 38 | [apply](https://careers-viasat.icims.com/jobs/12557/job) | ok |
-| Cisco | Software Engineer Full Stack Backend I - Intern - United States | us md | 2026-12-08 | ~6d old | 38 | [apply](https://cisco.wd5.myworkdayjobs.com/en-US/cisco_careers/job/Fulton-Maryland-US/Software-Engineer-Full-Stack-Backend-I--Intern----United-States_2033710) | ok |
+| Cisco | Software Engineer Full Stack Backend I - Intern - United States | us md | 2026-12-08 | ~7d old | 38 | [apply](https://cisco.wd5.myworkdayjobs.com/en-US/cisco_careers/job/Fulton-Maryland-US/Software-Engineer-Full-Stack-Backend-I--Intern----United-States_2033710) | ok |
 | Bosch | Scalable Firmware Update Systems | pittsburgh | 2026-12-07 | ~8d old | 38 | [apply](https://jobs.smartrecruiters.com/BoschGroup/744000165827644-scalable-firmware-update-systems?oga=true) | blocked |
 | Viasat | Cybersecurity Software Engineer Intern | san diego | 2026-12-07 | ~8d old | 38 | [apply](https://careers-viasat.icims.com/jobs/10907/job) | - |
 | Aerospace | 2027 Computer Science/Data Engineering Grad Intern | la | 2026-12-07 | ~8d old | 38 | [apply](https://aero.wd5.myworkdayjobs.com/en-US/external/job/El-Segundo-CA/XMLNAME-2027-Computer-Science-Data-Engineering-Grad-Intern_R017436) | ok |
@@ -10977,7 +10977,7 @@ _120 of these carry a `~` age: the source states a whole day or a date, so membe
 | Maximor AI | Software engineering Intern | nyc | 2026-08-26 | ~111d old | 38 | [apply](https://jobs.ashbyhq.com/maximor/3ff6e57d-5430-4836-b6f0-19044d8ee6d8) | ok |
 | Brunswick | Mercury Marine - Systems/Software Engineering Co-op | us wi | 2026-08-25 | ~112d old | 38 | [apply](https://brunswick.wd1.myworkdayjobs.com/en-US/search/job/Fond-du-Lac-WI/Mercury-Marine---Systems-Software-Engineering-Co-op_JR-051212) | ok |
 | P&G - Procter & Gamble | IT Engineering Internship - Software - Platform - & Network | us oh | 2026-08-24 | ~113d old | 38 | [apply](https://pg.wd5.myworkdayjobs.com/en-US/1000/job/CINCINNATI-GENERAL-OFFICES/IT-Engineering-Internship--Software--Platform----Network-_R000157503) | ok |
-| Jump Trading | Campus AI/ML Researcher (Intern) | hong kong | 2026-08-24 | 113d old | 38 | [apply](https://www.jumptrading.com/hr/job?gh_jid=8027938) | ok |
+| Jump Trading | Campus AI/ML Researcher (Intern) | hong kong | 2026-08-24 | 114d old | 38 | [apply](https://www.jumptrading.com/hr/job?gh_jid=8027938) | ok |
 | Ambrook | Software Engineering Intern | nyc | 2026-08-22 | ~115d old | 38 | [apply](https://jobs.ashbyhq.com/ambrook/e458b046-aa7f-4022-bca5-63cdfd495456) | - |
 | Phoebe | Software Engineering Intern | nyc | 2026-08-21 | ~116d old | 38 | [apply](https://jobs.ashbyhq.com/phoebe-work/1ffe3e63-2163-447e-a8b0-1fff8b87e0ca) | ok |
 | Garda Capital Partners | Software Engineer Intern | nyc | 2026-08-19 | ~118d old | 38 | [apply](https://job-boards.greenhouse.io/gardacp/jobs/6146213004) | ok |
@@ -10996,7 +10996,7 @@ _120 of these carry a `~` age: the source states a whole day or a date, so membe
 | Anduril Industries | Machine Learning Research Engineer | orange county | 2025-12-05 | 375d old | 38 | [apply](https://boards.greenhouse.io/andurilindustries/jobs/4998882007?gh_jid=4998882007) | ? |
 | Nuro | Machine Learning Research Scientist, Behavior Planning and Prediction | sf bay | 2023-11-03 | 1138d old | 38 | [apply](https://nuro.ai/careersitem?gh_jid=5434059) | ok |
 | Nuro | Machine Learning Research Scientist: Generative Modeling for Planning | sf bay | 2023-10-17 | 1155d old | 38 | [apply](https://nuro.ai/careersitem?gh_jid=5416913) | ok |
-| Cross Insurance | Software Development Intern | boston | 2026-12-08 | ~6d old | 37 | [apply](https://crossagency.wd1.myworkdayjobs.com/en-US/crossfinancialcareers/job/MA---Boston---99-High-Street/Software-Development-Intern_JR1477) | ok |
+| Cross Insurance | Software Development Intern | boston | 2026-12-08 | ~7d old | 37 | [apply](https://crossagency.wd1.myworkdayjobs.com/en-US/crossfinancialcareers/job/MA---Boston---99-High-Street/Software-Development-Intern_JR1477) | ok |
 | Austin Sensing | Software Test Engineer Intern | austin | 2026-12-07 | ~8d old | 37 | [apply](https://jobs.ashbyhq.com/austinsensing/d22b37f7-0d13-406b-a7aa-527f824d036d) | ok |
 | Contoro Robotics | Robotics Software Engineer Intern - Autonomy - Automation | austin | 2026-11-24 | ~21d old | 37 | [apply](https://jobs.ashbyhq.com/contoro/6a1f0c10-3e5f-4899-ad86-38036a9cd434) | ok |
 | Cadence | Software Engineering Intern - Circuit Simulation | austin | 2026-11-23 | ~22d old | 37 | [apply](https://cadence.wd1.myworkdayjobs.com/en-US/external_careers/job/AUSTIN/Software-Engineering-Intern---Circuit-Simulation_R57251-1) | ok |
@@ -11165,28 +11165,28 @@ _120 of these carry a `~` age: the source states a whole day or a date, so membe
 | Visa | Software Engineer - Intern - 2027 Austin - TX | austin | 2026-09-17 | ~89d old | 33 | [apply](https://visa.wd5.myworkdayjobs.com/en-US/visa/job/US---Austin-TX/Software-Engineer--Intern---2027-Austin--TX_REF089918W-1) | - |
 | Visa | 2027 Sophomore Internship Program - Software Engineer Intern - Austin | austin | 2026-09-17 | ~89d old | 33 | [apply](https://visa.wd5.myworkdayjobs.com/en-US/visa/job/US---Austin-TX/XMLNAME-2027-Sophomore-Internship-Program---Software-Engineer-Intern--Austin_REF088596W-1) | - |
 | Corcept Therapeutics | Data Science & Engineering Intern - Market Planning & Operations | sf bay | 2026-12-15 | ~just posted | 32 | [apply](https://www.corcept.com/careers/current-opportunities/?gh_jid=6290310004) | ok |
-| Foot Locker | Technology - IOS Mobile Engineering - Intern | nyc | 2026-12-15 | ~19h old | 32 | [apply](https://us-corp-footlocker.icims.com/jobs/75798/job) | ok |
-| Xscape Photonics | Firmware Development Internship | sf bay | 2026-12-15 | ~19h old | 32 | [apply](https://www.xscapephotonics.com/join-us?gh_jid=4551491009) | ok |
+| Foot Locker | Technology - IOS Mobile Engineering - Intern | nyc | 2026-12-15 | ~20h old | 32 | [apply](https://us-corp-footlocker.icims.com/jobs/75798/job) | ok |
+| Xscape Photonics | Firmware Development Internship | sf bay | 2026-12-15 | ~20h old | 32 | [apply](https://www.xscapephotonics.com/join-us?gh_jid=4551491009) | ok |
 | Keysight Technologies | Software Verification Engineering Intern | us ca | 2026-12-15 | ~just posted | 32 | [apply](https://careers-keysight.icims.com/jobs/61986/job) | ok |
 | Neptune Medical | FPGA & Embedded Vision Engineer Co-op | sf bay | 2026-12-15 | ~just posted | 32 | [apply](https://job-boards.greenhouse.io/neptunemedical/jobs/4764895005) | ok |
-| Unisys | Software Engineer Intern | us mn | 2026-12-14 | ~23h old | 32 | [apply](https://unisys.wd5.myworkdayjobs.com/en-US/external/job/Eagan-MN-United-States-of-America/Software-Engineer-Intern_REQ575422) | ok |
+| Unisys | Software Engineer Intern | us mn | 2026-12-14 | ~1d old | 32 | [apply](https://unisys.wd5.myworkdayjobs.com/en-US/external/job/Eagan-MN-United-States-of-America/Software-Engineer-Intern_REQ575422) | ok |
 | KLA | Software Engineering Intern - Tooling Analytics & Automation | detroit | 2026-12-14 | ~1d old | 32 | [apply](https://kla.wd1.myworkdayjobs.com/en-US/search/job/Ann-Arbor-MI/Software-Engineering-Intern---Tooling-Analytics---Automation_2643517-1) | - |
 | Trimble | Hardware/Software Test Engineer Intern | us oh | 2026-12-14 | ~1d old | 32 | [apply](https://trimble.wd1.myworkdayjobs.com/en-US/trimblecareers/job/US---OH-Dayton/Hardware-Software-Test-Engineer-Intern_R58763) | ok |
 | Intel | Software Engineer Undergraduate Intern | portland | 2026-12-14 | ~1d old | 32 | [apply](https://intel.wd1.myworkdayjobs.com/en-US/external/job/US-Oregon-Hillsboro/Software-Engineer-Undergraduate-Intern_JR0290009) | ok |
 | Northrop Grumman | 2027 Software Engineer Intern - Baltimore MD | us md | 2026-12-14 | ~1d old | 32 | [apply](https://ngc.wd1.myworkdayjobs.com/en-US/northrop_grumman_external_site/job/United-States-Maryland-Linthicum/XMLNAME-2027-Software-Engineer-Intern---Baltimore-MD_R10264008) | ok |
 | Baxter | Intern - R&D Software | rtp | 2026-12-14 | ~1d old | 32 | [apply](https://baxter.wd1.myworkdayjobs.com/en-US/baxter/job/Raleigh-North-Carolina/Intern--R-D-Software_JR-214588-1) | ok |
-| RAVE Aerospace | Intern - Manufacturing Software Engineering | us ca | 2026-12-14 | ~23h old | 32 | [apply](https://apply.workable.com/raveaerospace/j/D583C1C288/) | ok |
+| RAVE Aerospace | Intern - Manufacturing Software Engineering | us ca | 2026-12-14 | ~1d old | 32 | [apply](https://apply.workable.com/raveaerospace/j/D583C1C288/) | ok |
 | Veradigm | Software Development Intern | rtp | 2026-12-11 | ~4d old | 32 | [apply](https://veradigm.wd12.myworkdayjobs.com/en-US/vr/job/Raleigh-NC/Software-Development-Intern_JR11267) | ok |
-| Humble Robotics | Autonomy Engineer - Data - 2027 Internship | sf bay | 2026-12-10 | ~4d old | 32 | [apply](https://jobs.lever.co/humble-robotics/01948ad0-47d3-48c0-9961-340c0d8e6aeb) | ok |
-| Microsoft | Research Intern - Compiler and Runtime Optimization of LLM Inference | sf bay | 2026-12-10 | ~4d old | 32 | [apply](https://apply.careers.microsoft.com/careers/job/1970393557132582) | blocked |
-| AeroVironment | Software Quality Assurance Engineering Intern | sydney | 2026-12-09 | ~5d old | 32 | [apply](https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Melbourne-FL/Software-Quality-Assurance-Engineering-Intern_9586) | ok |
+| Humble Robotics | Autonomy Engineer - Data - 2027 Internship | sf bay | 2026-12-10 | ~5d old | 32 | [apply](https://jobs.lever.co/humble-robotics/01948ad0-47d3-48c0-9961-340c0d8e6aeb) | ok |
+| Microsoft | Research Intern - Compiler and Runtime Optimization of LLM Inference | sf bay | 2026-12-10 | ~5d old | 32 | [apply](https://apply.careers.microsoft.com/careers/job/1970393557132582) | blocked |
+| AeroVironment | Software Quality Assurance Engineering Intern | sydney | 2026-12-09 | ~6d old | 32 | [apply](https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Melbourne-FL/Software-Quality-Assurance-Engineering-Intern_9586) | ok |
 | Penlink | Software Support Intern | us ne | 2026-12-09 | ~6d old | 32 | [apply](https://www.comeet.com/jobs/penlink/E5.002/software-support-intern/97.675) | - |
-| Lanteris Space | Intern - Data Analytics and Automation | sf bay | 2026-12-09 | ~5d old | 32 | [apply](https://intuitivemachines.wd115.myworkdayjobs.com/en-US/lanterisspace/job/Palo-Alto-CA/Intern--Data-Analytics-and-Automation_R24625) | ok |
-| Johnson Controls | Software Engineering Intern | us wi | 2026-12-09 | ~5d old | 32 | [apply](https://jci.wd5.myworkdayjobs.com/en-US/jci/job/Glendale-Wisconsin-United-States-of-America/Software-Engineering-Intern_WD30287196) | ok |
-| FormFactor | Intern - Automation Software Engineer | us ca | 2026-12-09 | ~5d old | 32 | [apply](https://formfactor.wd1.myworkdayjobs.com/en-US/ffi-careers/job/Livermore-CA/Intern--Automation-Software-Engineer_JR101588) | ok |
-| Trimble | Software Testing Engineer Intern | us co | 2026-12-09 | ~5d old | 32 | [apply](https://trimble.wd1.myworkdayjobs.com/en-US/trimblecareers/job/US---CO-Westminster/Software-Testing-Engineer-Intern_R58077) | ok |
-| General Dynamics Mission Systems | Software Test Engineering Intern | us ma | 2026-12-09 | ~5d old | 32 | [apply](https://careers-gdms.icims.com/jobs/89952/software-test-engineering-intern/job) | ok |
-| Leidos | Software Engineering Intern | us al | 2026-12-09 | ~5d old | 32 | [apply](https://leidos.wd5.myworkdayjobs.com/en-US/external/job/Huntsville-AL/Software-Engineering-Intern_R-00198842) | ok |
+| Lanteris Space | Intern - Data Analytics and Automation | sf bay | 2026-12-09 | ~6d old | 32 | [apply](https://intuitivemachines.wd115.myworkdayjobs.com/en-US/lanterisspace/job/Palo-Alto-CA/Intern--Data-Analytics-and-Automation_R24625) | ok |
+| Johnson Controls | Software Engineering Intern | us wi | 2026-12-09 | ~6d old | 32 | [apply](https://jci.wd5.myworkdayjobs.com/en-US/jci/job/Glendale-Wisconsin-United-States-of-America/Software-Engineering-Intern_WD30287196) | ok |
+| FormFactor | Intern - Automation Software Engineer | us ca | 2026-12-09 | ~6d old | 32 | [apply](https://formfactor.wd1.myworkdayjobs.com/en-US/ffi-careers/job/Livermore-CA/Intern--Automation-Software-Engineer_JR101588) | ok |
+| Trimble | Software Testing Engineer Intern | us co | 2026-12-09 | ~6d old | 32 | [apply](https://trimble.wd1.myworkdayjobs.com/en-US/trimblecareers/job/US---CO-Westminster/Software-Testing-Engineer-Intern_R58077) | ok |
+| General Dynamics Mission Systems | Software Test Engineering Intern | us ma | 2026-12-09 | ~6d old | 32 | [apply](https://careers-gdms.icims.com/jobs/89952/software-test-engineering-intern/job) | ok |
+| Leidos | Software Engineering Intern | us al | 2026-12-09 | ~6d old | 32 | [apply](https://leidos.wd5.myworkdayjobs.com/en-US/external/job/Huntsville-AL/Software-Engineering-Intern_R-00198842) | ok |
 | RAVE Aerospace | Intern - Software Release Management | us ca | 2026-12-08 | ~7d old | 32 | [apply](https://apply.workable.com/raveaerospace/j/8991373FD4/) | ok |
 | Trace3 | Software Engineer Intern | us co | 2026-12-08 | ~7d old | 32 | [apply](https://job-boards.greenhouse.io/trace3/jobs/8460690?gh_jid=8460690) | ok |
 | VIAVI | Summer Intern - Software Engineer - Full-Time | us in | 2026-12-08 | ~7d old | 32 | [apply](https://viavisolutions.wd1.myworkdayjobs.com/en-US/careers/job/Indianapolis-IN-USA/Summer-Intern--Software-Engineer--Full-Time-_260005464) | ok |
@@ -11743,7 +11743,7 @@ _120 of these carry a `~` age: the source states a whole day or a date, so membe
 | MORSE | Machine Learning Engineer Co-op | boston | 2026-08-25 | ~112d old | 31 | [apply](https://job-boards.greenhouse.io/morsecorpcoop/jobs/7968308003) | ok |
 | PathAI | Software Engineering - ML Ops Intern/Co-Op | boston | 2026-07-27 | ~141d old | 31 | [apply](https://www.pathai.com/careers/8651564002?gh_jid=8651564002) | ok |
 | Angi | Data Engineering Intern | denver | 2026-12-15 | ~just posted | 30 | [apply](https://jobs.ashbyhq.com/angi/e8e186ed-5d32-4783-9c6a-7d5ad706a531) | ok |
-| CSL | ECP Co-Op - Data Engineering | us pa | 2026-12-14 | ~23h old | 30 | [apply](https://csl.wd1.myworkdayjobs.com/en-US/csl_external/job/Americas-US-PA-King-of-Prussia-CSL-Behring/ECP-Co-Op---Data-Engineering_R-294916) | ok |
+| CSL | ECP Co-Op - Data Engineering | us pa | 2026-12-14 | ~1d old | 30 | [apply](https://csl.wd1.myworkdayjobs.com/en-US/csl_external/job/Americas-US-PA-King-of-Prussia-CSL-Behring/ECP-Co-Op---Data-Engineering_R-294916) | ok |
 | Axcelis | Data Scientist Co-op | us ma | 2026-12-08 | ~7d old | 30 | [apply](https://axcelis.wd1.myworkdayjobs.com/en-US/axcelis/job/Beverly-MA/Data-Scientist-Co-op_12184) | ok |
 | Aerospace | 2027 Data Engineer Undergrad Intern | dc metro | 2026-12-07 | ~8d old | 30 | [apply](https://aero.wd5.myworkdayjobs.com/en-US/external/job/Chantilly-VA/XMLNAME-2027-Data-Engineer-Undergrad-Intern_R017396) | ok |
 | TerraPower | Digital Twin Developer Intern | seattle | 2026-12-05 | ~10d old | 30 | [apply](https://job-boards.greenhouse.io/terrapowerllc/jobs/4535321009) | ok |
@@ -11901,7 +11901,7 @@ _120 of these carry a `~` age: the source states a whole day or a date, so membe
 | Allen Control Systems | Android Developer Intern - 2027 | austin | 2026-10-01 | ~75d old | 27 | [apply](https://jobs.ashbyhq.com/allen-control-systems/1cd2b432-9a01-4ae0-8eb2-6ebd9c278b94) | ok |
 | Audax Group | Data Engineer Co-Op - PD | boston | 2026-08-24 | ~113d old | 27 | [apply](https://job-boards.greenhouse.io/audaxgroup/jobs/4722770005) | ok |
 | Audax Group | Data Engineer CO-OP - PE | boston | 2026-08-24 | ~113d old | 27 | [apply](https://job-boards.greenhouse.io/audaxgroup/jobs/4722779005) | ok |
-| Lockheed Martin | Data Engineer- Intern | us co / remote | 2026-12-07 | ~7d old | 26 | [apply](https://lockheedmartin.eightfold.ai/careers/job/996478360115) | ok |
+| Lockheed Martin | Data Engineer- Intern | us co / remote | 2026-12-07 | ~8d old | 26 | [apply](https://lockheedmartin.eightfold.ai/careers/job/996478360115) | ok |
 | Bristol Myers Squibb | Quantitative Biology Intern: Target Discovery & Combination Assessment | san diego | 2026-12-07 | ~8d old | 26 | [apply](https://bristolmyerssquibb.wd5.myworkdayjobs.com/en-US/bms/job/San-Diego---CA---US/Quantitative-Biology-Intern--Target-Discovery---Combination-Assessment_R1609334) | ok |
 | Diamond Foundry | Front End Engineering Team Intern | us ca | 2026-12-03 | ~12d old | 26 | [apply](https://jobs.lever.co/diamondfoundry/dbc873fa-215c-4eaf-b571-49eb34f47a85) | ok |
 | FamFluence | Monetization & Data Analytics Intern | nyc | 2026-11-24 | ~21d old | 26 | [apply](https://famfluence.applytojob.com/apply/mL6D2DQ5Wm/Monetization-Data-Analytics-Intern) | ok |
@@ -12004,8 +12004,8 @@ _120 of these carry a `~` age: the source states a whole day or a date, so membe
 | Charles Schwab | 2027 Technology Intern - Site Reliability Engineering | austin | 2026-09-04 | ~102d old | 25 | [apply](https://career-schwab.icims.com/jobs/126229/2027-technology-intern---site-reliability-engineering/job) | ok |
 | FocusKPI | Data Science Intern | boston | 2026-08-29 | ~108d old | 25 | [apply](http://focuskpi.applytojob.com/apply/ITTf516vvQ/Data-Science-Intern) | ok |
 | Audax Group | Data Analytics Co-Op | boston | 2026-08-24 | ~113d old | 25 | [apply](https://job-boards.greenhouse.io/audaxgroup/jobs/4722880005) | ok |
-| Lockheed Martin | Software Engineer - Simulation - Intern | us fl | 2026-12-02 | ~12d old | 24 | [apply](https://lockheedmartin.eightfold.ai/careers/job/996478289395) | ok |
-| Lockheed Martin | Software Engineering Intern | us pa | 2026-12-01 | ~13d old | 24 | [apply](https://lockheedmartin.eightfold.ai/careers/job/996478257928) | ok |
+| Lockheed Martin | Software Engineer - Simulation - Intern | us fl | 2026-12-02 | ~13d old | 24 | [apply](https://lockheedmartin.eightfold.ai/careers/job/996478289395) | ok |
+| Lockheed Martin | Software Engineering Intern | us pa | 2026-12-01 | ~14d old | 24 | [apply](https://lockheedmartin.eightfold.ai/careers/job/996478257928) | ok |
 | TikTok | Data Science Intern - TikTok Product - 2027 Start - PhD | sf bay | 2026-12-01 | ~14d old | 24 | [apply](https://lifeattiktok.com/search/7714184011961010437) | ? |
 | Lockheed Martin | Software Engineer - OOP - Intern | us al | 2026-11-29 | ~16d old | 24 | [apply](https://lockheedmartin.eightfold.ai/careers/job/996478226317) | - |
 | Lockheed Martin | Software Engineer - Math/Physics - Intern | us al | 2026-11-24 | ~21d old | 24 | [apply](https://lockheedmartin.eightfold.ai/careers/job/996478147457) | ok |
@@ -12108,20 +12108,20 @@ _120 of these carry a `~` age: the source states a whole day or a date, so membe
 | MORSE | Embedded Software Engineer Co-op | boston | 2026-08-25 | ~112d old | 21 | [apply](https://job-boards.greenhouse.io/morsecorpcoop/jobs/7968523003) | - |
 | MORSE | Python Software Engineer Co-op | boston | 2026-08-25 | ~112d old | 21 | [apply](https://job-boards.greenhouse.io/morsecorpcoop/jobs/7968338003) | - |
 | MORSE Corp Co-op Opportunities | Front End Software Engineer Graduate Co-op | boston | 2026-08-25 | ~112d old | 21 | [apply](https://job-boards.greenhouse.io/morsecorpcoop/jobs/7968076003) | ok |
-| MORSE | Front End Software Engineer Graduate Co-op | boston | 2026-08-24 | ~112d old | 21 | [apply](https://job-boards.greenhouse.io/morsecorpcoop/jobs/7968076003) | ok |
+| MORSE | Front End Software Engineer Graduate Co-op | boston | 2026-08-24 | ~113d old | 21 | [apply](https://job-boards.greenhouse.io/morsecorpcoop/jobs/7968076003) | ok |
 | LPL Financial | Intern 2027- Software Engineer | austin | 2026-08-18 | ~119d old | 21 | [apply](https://lplfinancial.wd1.myworkdayjobs.com/en-US/university/job/Fort-MillCharlotte/Summer-Intern-2027--Software-Engineer_R-052921) | ok |
 | Airbus | Long-term Internship - Engineering Applications Developer | us ks | 2026-12-14 | ~1d old | 20 | [apply](https://ag.wd3.myworkdayjobs.com/en-US/airbus/job/Wichita-KS/Long-term-Internship---Engineering-Applications-Developer_JR10458337) | ok |
-| Legend Biotech | Process Data Analyst Intern | us nj | 2026-12-10 | ~4d old | 20 | [apply](https://job-boards.greenhouse.io/legendcareers/jobs/4762662005) | ok |
-| Legend Biotech | Translational Data Science Intern | us nj | 2026-12-10 | ~4d old | 20 | [apply](https://job-boards.greenhouse.io/legendcareers/jobs/4762580005) | ok |
-| Legend Biotech | Data Science - Omics Intern | us nj | 2026-12-10 | ~4d old | 20 | [apply](https://job-boards.greenhouse.io/legendcareers/jobs/4762567005) | ok |
-| Rivian | UIUC Research Park Intern - Data Analytics Intern | us il | 2026-12-10 | ~4d old | 20 | [apply](https://us-careers-rivian.icims.com/jobs/41266/job) | ok |
+| Legend Biotech | Process Data Analyst Intern | us nj | 2026-12-10 | ~5d old | 20 | [apply](https://job-boards.greenhouse.io/legendcareers/jobs/4762662005) | ok |
+| Legend Biotech | Translational Data Science Intern | us nj | 2026-12-10 | ~5d old | 20 | [apply](https://job-boards.greenhouse.io/legendcareers/jobs/4762580005) | ok |
+| Legend Biotech | Data Science - Omics Intern | us nj | 2026-12-10 | ~5d old | 20 | [apply](https://job-boards.greenhouse.io/legendcareers/jobs/4762567005) | ok |
+| Rivian | UIUC Research Park Intern - Data Analytics Intern | us il | 2026-12-10 | ~5d old | 20 | [apply](https://us-careers-rivian.icims.com/jobs/41266/job) | ok |
 | Lowes Foods | Internship - Merchandising - Data Analytics & Trend Development | us nc | 2026-12-09 | ~6d old | 20 | [apply](https://careers-lowesfoods.icims.com/jobs/144324/internship---merchandising-%28data-analytics-%26-trend-development%29/job) | ok |
-| Labcorp | Intern - Tax - Treasury & Risk Management Data Science & Analytics | us nc | 2026-12-09 | ~5d old | 20 | [apply](https://labcorp.wd1.myworkdayjobs.com/en-US/external/job/Burlington-NC/Intern---Tax--Treasury---Risk-Management-Data-Science---Analytics_2643722) | ok |
-| Trimble | DevOps Engineering Intern | us or | 2026-12-09 | ~5d old | 20 | [apply](https://trimble.wd1.myworkdayjobs.com/en-US/trimblecareers/job/US---OR-Lake-Oswego/DevOps-Engineering-Intern_R57844) | ok |
+| Labcorp | Intern - Tax - Treasury & Risk Management Data Science & Analytics | us nc | 2026-12-09 | ~6d old | 20 | [apply](https://labcorp.wd1.myworkdayjobs.com/en-US/external/job/Burlington-NC/Intern---Tax--Treasury---Risk-Management-Data-Science---Analytics_2643722) | ok |
+| Trimble | DevOps Engineering Intern | us or | 2026-12-09 | ~6d old | 20 | [apply](https://trimble.wd1.myworkdayjobs.com/en-US/trimblecareers/job/US---OR-Lake-Oswego/DevOps-Engineering-Intern_R57844) | ok |
 | Persona AI | Intern - Reinforcement Learning Engineer | us fl | 2026-12-09 | ~6d old | 20 | [apply](https://jobs.ashbyhq.com/persona.ai/2a136483-0d0c-4de3-a433-d4878b75dfcb) | ok |
-| Menasha Corporation | Data Analyst Intern | us wi | 2026-12-09 | ~5d old | 20 | [apply](https://menasha.wd12.myworkdayjobs.com/en-US/menashacorp/job/Neenah-Wisconsin/Data-Analyst-Intern_R16500) | ok |
+| Menasha Corporation | Data Analyst Intern | us wi | 2026-12-09 | ~6d old | 20 | [apply](https://menasha.wd12.myworkdayjobs.com/en-US/menashacorp/job/Neenah-Wisconsin/Data-Analyst-Intern_R16500) | ok |
 | Lowes Foods | Internship - Data Analytics & Analytics | us nc | 2026-12-09 | ~6d old | 20 | [apply](https://careers-lowesfoods.icims.com/jobs/144326/internship---data-analytics-%26-analytics/job) | ok |
-| Menasha Corporation | Data Analytics Intern | us wi | 2026-12-09 | ~5d old | 20 | [apply](https://menasha.wd12.myworkdayjobs.com/en-US/menashacorp/job/Neenah-Wisconsin/Data-Analytics-Intern_R16535) | ok |
+| Menasha Corporation | Data Analytics Intern | us wi | 2026-12-09 | ~6d old | 20 | [apply](https://menasha.wd12.myworkdayjobs.com/en-US/menashacorp/job/Neenah-Wisconsin/Data-Analytics-Intern_R16535) | ok |
 | Intel | Data Science and Analytics Graduate Intern New 2027 | portland | 2026-12-08 | ~7d old | 20 | [apply](https://intel.wd1.myworkdayjobs.com/en-US/external/job/US-Oregon-Hillsboro/Data-Science-and-Analytics-Graduate-Intern-New-2027_JR0287857) | ok |
 | EPRI | Energy Supply Student Internship: Data Analytics and Data Science | us nc | 2026-12-08 | ~7d old | 20 | [apply](https://vhr-epri.wd1.myworkdayjobs.com/en-US/epricareers/job/Charlotte-NC/Energy-Supply-Student-Internship--Data-Analytics-and-Data-Science--_REQ-4209) | ok |
 | MSD | 2027 Future Talent Program - Quantitative Pharmacology & Pharmacometrics - Intern | us nj | 2026-12-08 | ~7d old | 20 | [apply](https://msd.wd5.myworkdayjobs.com/en-US/searchjobs/job/USA---New-Jersey---Rahway/XMLNAME-2027-Future-Talent-Program---Quantitative-Pharmacology---Pharmacometrics---Intern_R412399) | ok |
@@ -12399,8 +12399,8 @@ _120 of these carry a `~` age: the source states a whole day or a date, so membe
 | Ameren | Crisis Management Data & Analytics Intern | us il | 2026-08-26 | ~111d old | 20 | [apply](https://ameren.wd1.myworkdayjobs.com/en-US/collegiate/job/Peoria-IL/Crisis-Management-Data---Analytics-Intern_033895) | - |
 | Fannie Mae | Campus - Treasury & Capital Markets Program Intern - Quantitative Research Track | dc metro | 2026-08-26 | ~111d old | 20 | [apply](https://fanniemae.wd1.myworkdayjobs.com/en-US/fanniemaecareers/job/Washington-DC/Campus---Treasury---Capital-Markets-Program-Intern--Quantitative-Research-Track-_JR2872) | ok |
 | MORSE Corp Co-op Opportunities | Aerospace Algorithms Engineer Co-op | dc metro | 2026-08-25 | ~112d old | 20 | [apply](https://job-boards.greenhouse.io/morsecorpcoop/jobs/7968522003) | - |
-| Jump Trading | Campus Quantitative Researcher (Intern) | hong kong shanghai | 2026-08-24 | 113d old | 20 | [apply](https://www.jumptrading.com/hr/job?gh_jid=8027900) | ok |
-| Jump Trading | Campus Quantitative Trader (Intern) | hong kong shanghai | 2026-08-24 | 113d old | 20 | [apply](https://www.jumptrading.com/hr/job?gh_jid=8027922) | ok |
+| Jump Trading | Campus Quantitative Researcher (Intern) | hong kong shanghai | 2026-08-24 | 114d old | 20 | [apply](https://www.jumptrading.com/hr/job?gh_jid=8027900) | ok |
+| Jump Trading | Campus Quantitative Trader (Intern) | hong kong shanghai | 2026-08-24 | 114d old | 20 | [apply](https://www.jumptrading.com/hr/job?gh_jid=8027922) | ok |
 | Daktronics | Firmware/Hardware Design Co-op Intern | us sd | 2026-08-24 | ~113d old | 20 | [apply](https://careers-daktronics.icims.com/jobs/7518/firmware-hardware-design-co-op-intern/job) | ok |
 | Jump Trading | Campus Quantitative Researcher, PhD (Full-Time) | chicago | 2026-08-24 | 113d old | 20 | [apply](https://www.jumptrading.com/hr/job?gh_jid=8125888) | ok |
 | Point72 | 2027 Point72 Academy Investment Analyst Summer Internship Program - Japan (BCF) | japan | 2026-08-23 | 114d old | 20 | [apply](https://boards.greenhouse.io/point72/jobs/8729717002?gh_jid=8729717002) | ok |
@@ -12425,7 +12425,7 @@ _120 of these carry a `~` age: the source states a whole day or a date, so membe
 | Security Risk Advisors | DevOps Engineering Generalist Co-op | us ny | 2026-08-12 | ~125d old | 20 | [apply](https://apply.workable.com/securityriskadvisors/j/3B23FB7BEB/) | ok |
 | SEL | Data Analyst Intern | dc metro | 2026-08-11 | ~126d old | 20 | [apply](https://selinc.wd1.myworkdayjobs.com/en-US/sel/job/Washington---Pullman/Data-Analyst-Intern_2026-21105) | ok |
 | Motorola Solutions | Supply Chain Data Analyst Internship 2027 | chicago | 2026-08-11 | ~126d old | 20 | [apply](https://motorolasolutions.wd5.myworkdayjobs.com/en-US/careers/job/Chicago-IL/Supply-Chain-Data-Analyst-Internship-2027_R68682) | - |
-| Microsoft | Research Intern - Firmware Security | dc metro | 2026-08-06 | ~131d old | 20 | [apply](https://apply.careers.microsoft.com/careers/job/1970393556955518) | blocked |
+| Microsoft | Research Intern - Firmware Security | dc metro | 2026-08-06 | ~132d old | 20 | [apply](https://apply.careers.microsoft.com/careers/job/1970393556955518) | blocked |
 | Leidos | Application Developer Intern | us in | 2026-08-06 | ~131d old | 20 | [apply](https://leidos.wd5.myworkdayjobs.com/en-US/external/job/Indianapolis-IN/Application-Developer-Intern_R-00188193-1) | ok |
 | T. Rowe Price | 2027 Quantitative Equity Investing Internship Program | us md | 2026-08-05 | ~132d old | 20 | [apply](https://troweprice.wd5.myworkdayjobs.com/en-US/troweprice/job/Baltimore-MD/XMLNAME-2027-Quantitative-Equity-Investing-Internship-Program_82699) | ok |
 | Morningstar | Morningstar Internship Program- Quantitative Research Intern 2027 - Partner Link | chicago | 2026-08-05 | ~132d old | 20 | [apply](https://morningstar.wd5.myworkdayjobs.com/en-US/confidential/job/Chicago/Morningstar-Internship-Program--Quantitative-Research-Intern-2027--Partner-Link-_REQ-057910-1) | ok |
@@ -12444,7 +12444,7 @@ _120 of these carry a `~` age: the source states a whole day or a date, so membe
 | Garmin | IT DevOps Administrator Intern | us ks | 2026-11-05 | ~40d old | 16 | [apply](https://careers-garmin.icims.com/jobs/21321/job) | ok |
 | Strada Education Network | Strada Education Foundation Internship: Clear Outcomes and Data Science Intern | dc metro | 2026-10-27 | ~49d old | 16 | [apply](https://jobs.lever.co/stradaeducation/d8109e92-5156-48e2-879f-c9ea299e971b) | ok |
 | Veterinary United | Data Analyst Internship - UNPAID | us mi | 2026-10-23 | ~53d old | 16 | [apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=53ad25cb-cc74-4ae1-87e3-8123a39f433c&jobId=592273) | ok |
-| Aptiv | Linux Software Development Intern - Hybrid San Antonio - TX | us wa | 2026-10-19 | ~56d old | 16 | [apply](https://aptiv.wd5.myworkdayjobs.com/en-US/aptiv_careers/job/USA-Home-Office---WR/Linux-Software-Development-Intern_J000704399) | ok |
+| Aptiv | Linux Software Development Intern - Hybrid San Antonio - TX | us wa | 2026-10-19 | ~57d old | 16 | [apply](https://aptiv.wd5.myworkdayjobs.com/en-US/aptiv_careers/job/USA-Home-Office---WR/Linux-Software-Development-Intern_J000704399) | ok |
 | Rockwell Automation | Intern - Firmware Engineering | us wi | 2026-10-16 | ~60d old | 16 | [apply](https://rockwellautomation.wd1.myworkdayjobs.com/en-US/external-rockwell-automation-early-careers/job/Mequon-Wisconsin-United-States/Firmware-Engineer-Intern_R26-8321-2) | - |
 | Zoetis | Chemistry Data Science Intern - Digital CMC Workflows | us mi | 2026-10-16 | ~60d old | 16 | [apply](https://zoetis.wd5.myworkdayjobs.com/en-US/broadbean_external/job/Kalamazoo---Downtown-Portage-Street/Chemistry-Data-Science-Intern---Digital-CMC-Workflows_JR00021822-1) | - |
 | Lennar | Intern - Software Engineering | miami | 2026-09-30 | ~76d old | 16 | [apply](https://lennar.wd1.myworkdayjobs.com/en-US/early_careers/job/Miami-FL-Job-Posting-Location/Intern---Software-Engineering_R26_0000004291) | ok |
@@ -12466,8 +12466,8 @@ _120 of these carry a `~` age: the source states a whole day or a date, so membe
 | National Information Solutions Cooperative | Intern - Software Development | us nd | 2026-09-02 | ~104d old | 16 | [apply](https://job-boards.greenhouse.io/testnisc/jobs/8174096) | ok |
 | West Monroe | 2027 Data & Analytics Consulting Intern | sf bay | 2026-08-28 | ~109d old | 16 | [apply](https://westmonroe.com/careers/job-details-students?gh_jid=6167569004) | ok |
 | MORSE | Python Software Engineer Graduate Co-op | dc metro | 2026-08-25 | ~112d old | 16 | [apply](https://job-boards.greenhouse.io/morsecorpcoop/jobs/7968485003) | - |
-| Jump Trading | Campus Quantitative Researcher (Intern) | hong kong | 2026-08-24 | 113d old | 16 | [apply](https://www.jumptrading.com/hr/job?gh_jid=8027900) | ok |
-| Jump Trading | Campus Quantitative Trader (Intern) | hong kong | 2026-08-24 | 113d old | 16 | [apply](https://www.jumptrading.com/hr/job?gh_jid=8027922) | ok |
+| Jump Trading | Campus Quantitative Researcher (Intern) | hong kong | 2026-08-24 | 114d old | 16 | [apply](https://www.jumptrading.com/hr/job?gh_jid=8027900) | ok |
+| Jump Trading | Campus Quantitative Trader (Intern) | hong kong | 2026-08-24 | 114d old | 16 | [apply](https://www.jumptrading.com/hr/job?gh_jid=8027922) | ok |
 | Interactive Brokers | Software Developer Summer Internship 2027 | us ct | 2026-08-19 | ~118d old | 16 | [apply](https://jobs.dayforcehcm.com/en-US/ibgllc/candidateportal/jobs/2135) | ok |
 | Waggoner Financial | Software Engineer Internship | us mi | 2026-08-19 | ~118d old | 16 | [apply](https://apply.workable.com/waggoner-financial/j/FA0B644142/) | ok |
 | IMC | Quantitative Trader Intern 2027 | hong kong hong kong | 2026-08-12 | 125d old | 16 | [apply](https://job-boards.eu.greenhouse.io/imc/jobs/4941205101) | ok |
@@ -12490,7 +12490,7 @@ _120 of these carry a `~` age: the source states a whole day or a date, so membe
 | Judi Health | Data Engineering Fall Intern - Part Time | denver | 2026-09-10 | ~96d old | 14 | [apply](https://job-boards.greenhouse.io/judihealth/jobs/5418671008) | ok |
 | MORSE | Data Scientist Graduate Co-op | dc metro | 2026-08-25 | ~112d old | 14 | [apply](https://job-boards.greenhouse.io/morsecorpcoop/jobs/7967776003) | - |
 | Campbell Soup | Data Engineer - Operational Support - Co-op | us nj | 2026-06-12 | ~186d old | 14 | [apply](https://campbellsoup.wd5.myworkdayjobs.com/en-US/externalcareers_globalsite/job/USA---NJ---Camden/Data-Engineer---Operational-Support--Co-op-_Req-65842) | ok |
-| Diamond Foundry | Engineering Intern | us ca | 2026-12-02 | ~12d old | 12 | [apply](https://jobs.lever.co/diamondfoundry/dbc873fa-215c-4eaf-b571-49eb34f47a85) | ok |
+| Diamond Foundry | Engineering Intern | us ca | 2026-12-02 | ~13d old | 12 | [apply](https://jobs.lever.co/diamondfoundry/dbc873fa-215c-4eaf-b571-49eb34f47a85) | ok |
 | Biodesix | Data Analytics & Business Intelligence Internship - Undergrad/Graduate | denver | 2026-11-09 | ~36d old | 12 | [apply](https://www.biodesix.com/careers/current-openings?gh_jid=4485182009) | ok |
 | KEEN Footwear | Associate Footwear Developer Intern | portland | 2026-11-04 | ~41d old | 12 | [apply](https://www.keenfootwear.com/careers-list.html?4750548005&gh_jid=4750548005) | ok |
 | KEEN Footwear | Junior Material Developer Intern | portland | 2026-11-02 | ~43d old | 12 | [apply](https://www.keenfootwear.com/careers-list.html?4749923005&gh_jid=4749923005) | ok |
@@ -12548,7 +12548,7 @@ _120 of these carry a `~` age: the source states a whole day or a date, so membe
 | Jane Street | Trading Desk Operations Engineer | hong kong hong kong | 2026-07-20 | 148d old | 4 | [apply](https://www.janestreet.com/join-jane-street/apply/8620505002?gh_jid=8620505002) | ok |
 | Lucid Motors | Data Analyst Intern | amsterdam | 2026-06-08 | 190d old | 4 | [apply](https://job-boards.greenhouse.io/lucidmotors/jobs/5156608007) | ok |
 | Anduril Industries | System Test Engineer - Imaging | denver | 2026-06-03 | 195d old | 4 | [apply](https://boards.greenhouse.io/andurilindustries/jobs/5147719007?gh_jid=5147719007) | ok |
-| Akuna Capital | Junior Developer - C++ | shanghai china | 2025-03-11 | 644d old | 4 | [apply](https://www.akunacapital.com/careers/job/6690496/?gh_jid=6690496) | ok |
+| Akuna Capital | Junior Developer - C++ | shanghai china | 2025-03-11 | 645d old | 4 | [apply](https://www.akunacapital.com/careers/job/6690496/?gh_jid=6690496) | ok |
 | Anduril Industries | Machine Learning Research Scientist, Battlespace Awareness | denver | 2026-12-07 | 8d old | 0 | [apply](https://boards.greenhouse.io/andurilindustries/jobs/5318860007?gh_jid=5318860007) | ok |
 | Anduril Industries | Machine Learning Research Scientist, Battlespace Awareness | boston | 2026-12-07 | 8d old | 0 | [apply](https://boards.greenhouse.io/andurilindustries/jobs/5318858007?gh_jid=5318858007) | ok |
 | Anduril Industries | Radar Research Scientist | denver | 2026-11-24 | 21d old | 0 | [apply](https://boards.greenhouse.io/andurilindustries/jobs/5308619007?gh_jid=5308619007) | ok |
