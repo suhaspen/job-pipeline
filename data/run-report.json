@@ -1,27 +1,27 @@
 {
-  "run_id": "20261215T225507Z",
-  "started_at": "2026-12-15T22:55:07.638225+00:00",
-  "duration_s": 66.26,
+  "run_id": "20261216T045316Z",
+  "started_at": "2026-12-16T04:53:16.935585+00:00",
+  "duration_s": 84.74,
   "sources": [
     {
       "name": "simplify-newgrad",
       "ok": true,
-      "fetched": 1708,
-      "raw_fetched": 2192,
-      "new": 14,
+      "fetched": 1717,
+      "raw_fetched": 2202,
+      "new": 10,
       "errors": [],
-      "latency_ms": 154,
+      "latency_ms": 162,
       "not_modified": false,
-      "filtered_out": 484,
+      "filtered_out": 485,
       "baselined": 271,
       "term_unknown_rate": 0.0,
       "responding": null,
       "units": null,
-      "dated": 1708,
-      "midnight": 458,
-      "midnight_share": 0.268,
+      "dated": 1717,
+      "midnight": 456,
+      "midnight_share": 0.266,
       "warnings": [
-        "17900 records, 14801 inactive, 907 off-category, 2192 kept"
+        "17923 records, 14815 inactive, 906 off-category, 2202 kept"
       ]
     },
     {
@@ -31,7 +31,7 @@
       "raw_fetched": 0,
       "new": 0,
       "errors": [],
-      "latency_ms": 23,
+      "latency_ms": 16,
       "not_modified": true,
       "filtered_out": 0,
       "baselined": 0,
@@ -50,7 +50,7 @@
       "raw_fetched": 0,
       "new": 0,
       "errors": [],
-      "latency_ms": 20,
+      "latency_ms": 63,
       "not_modified": true,
       "filtered_out": 0,
       "baselined": 0,
@@ -65,18 +65,18 @@
     {
       "name": "ats",
       "ok": true,
-      "fetched": 706,
-      "raw_fetched": 18588,
-      "new": 2,
+      "fetched": 646,
+      "raw_fetched": 18171,
+      "new": 3,
       "errors": [],
-      "latency_ms": 26018,
+      "latency_ms": 19014,
       "not_modified": false,
-      "filtered_out": 17882,
-      "baselined": 100,
-      "term_unknown_rate": 0.503,
+      "filtered_out": 17525,
+      "baselined": 99,
+      "term_unknown_rate": 0.466,
       "responding": 67,
       "units": 71,
-      "dated": 706,
+      "dated": 646,
       "midnight": 0,
       "midnight_share": 0.0,
       "warnings": [
@@ -84,51 +84,51 @@
       ]
     }
   ],
-  "deduped_out": 2027,
+  "deduped_out": 1980,
   "tiers": {
     "1": 0,
-    "2": 9,
-    "3": 7
+    "2": 7,
+    "3": 6
   },
   "notifications": {
     "sent": 0,
     "suppressed_rate_cap": 0,
     "suppressed_quiet_hours": 0,
-    "suppressed_backpressure": 9
+    "suppressed_backpressure": 7
   },
   "backlog_unapplied": 130,
   "warnings": [
-    "ats: term unknown for 50% of postings (>10%)"
+    "ats: term unknown for 47% of postings (>10%)"
   ],
   "dry_run": false,
-  "baseline_size": 2259,
-  "excluded_recorded": 18366,
-  "suppressed_by_baseline": 371,
+  "baseline_size": 2258,
+  "excluded_recorded": 18010,
+  "suppressed_by_baseline": 370,
   "expired": 0,
-  "retired": 1,
+  "retired": 0,
   "healthcheck_ok": true,
   "links": {
-    "blocked": 917,
+    "blocked": 923,
     "dead": 42,
-    "ok": 9673,
-    "unchecked": 1597,
+    "ok": 9679,
+    "unchecked": 1598,
     "unreachable": 99,
     "redirected_to_index": 19
   },
   "links_by_source": {
     "ats": {
-      "blocked": 10,
+      "blocked": 15,
       "dead": 9,
-      "ok": 1005,
+      "ok": 1006,
       "unchecked": 124,
       "unreachable": 18
     },
     "simplify-newgrad": {
-      "blocked": 236,
+      "blocked": 237,
       "dead": 1,
-      "ok": 3134,
+      "ok": 3139,
       "redirected_to_index": 5,
-      "unchecked": 433,
+      "unchecked": 434,
       "unreachable": 36
     },
     "speedyapply-ai": {
@@ -148,20 +148,20 @@
       "unreachable": 21
     }
   },
-  "url_upgrades": 200,
+  "url_upgrades": 206,
   "scorer": {
     "calls": 0,
     "cached": 0,
     "fallbacks": 0,
-    "heuristic_only": 14,
+    "heuristic_only": 12,
     "latency_ms_total": 0,
     "latency_ms_mean": 0,
     "errors": []
   },
   "sheets": {},
   "audit": {
-    "exclusions": 17571,
-    "suppressions": 331,
+    "exclusions": 17231,
+    "suppressions": 330,
     "collapse_flags": 5
   },
   "export_changed": true,
