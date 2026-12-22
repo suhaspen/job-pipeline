@@ -1,27 +1,27 @@
 {
-  "run_id": "20261221T232837Z",
-  "started_at": "2026-12-21T23:28:37.346081+00:00",
-  "duration_s": 70.81,
+  "run_id": "20261222T030714Z",
+  "started_at": "2026-12-22T03:07:14.506208+00:00",
+  "duration_s": 72.62,
   "sources": [
     {
       "name": "simplify-newgrad",
       "ok": true,
-      "fetched": 1678,
-      "raw_fetched": 2153,
-      "new": 0,
+      "fetched": 1686,
+      "raw_fetched": 2168,
+      "new": 9,
       "errors": [],
-      "latency_ms": 107,
+      "latency_ms": 218,
       "not_modified": false,
-      "filtered_out": 475,
+      "filtered_out": 482,
       "baselined": 256,
       "term_unknown_rate": 0.0,
       "responding": null,
       "units": null,
-      "dated": 1678,
+      "dated": 1686,
       "midnight": 425,
-      "midnight_share": 0.253,
+      "midnight_share": 0.252,
       "warnings": [
-        "17720 records, 14694 inactive, 873 off-category, 2153 kept"
+        "17742 records, 14700 inactive, 874 off-category, 2168 kept"
       ]
     },
     {
@@ -31,7 +31,7 @@
       "raw_fetched": 0,
       "new": 0,
       "errors": [],
-      "latency_ms": 166,
+      "latency_ms": 74,
       "not_modified": true,
       "filtered_out": 0,
       "baselined": 0,
@@ -50,7 +50,7 @@
       "raw_fetched": 0,
       "new": 0,
       "errors": [],
-      "latency_ms": 247,
+      "latency_ms": 148,
       "not_modified": true,
       "filtered_out": 0,
       "baselined": 0,
@@ -65,18 +65,18 @@
     {
       "name": "ats",
       "ok": true,
-      "fetched": 541,
-      "raw_fetched": 17287,
-      "new": 1,
+      "fetched": 542,
+      "raw_fetched": 17193,
+      "new": 0,
       "errors": [],
-      "latency_ms": 22429,
+      "latency_ms": 17500,
       "not_modified": false,
-      "filtered_out": 16746,
-      "baselined": 52,
-      "term_unknown_rate": 0.438,
+      "filtered_out": 16651,
+      "baselined": 54,
+      "term_unknown_rate": 0.441,
       "responding": 67,
       "units": 71,
-      "dated": 541,
+      "dated": 542,
       "midnight": 0,
       "midnight_share": 0.0,
       "warnings": [
@@ -84,17 +84,17 @@
       ]
     }
   ],
-  "deduped_out": 1910,
+  "deduped_out": 1909,
   "tiers": {
     "1": 0,
-    "2": 0,
-    "3": 1
+    "2": 4,
+    "3": 5
   },
   "notifications": {
     "sent": 0,
     "suppressed_rate_cap": 0,
     "suppressed_quiet_hours": 0,
-    "suppressed_backpressure": 0
+    "suppressed_backpressure": 4
   },
   "backlog_unapplied": 134,
   "warnings": [
@@ -102,15 +102,15 @@
   ],
   "dry_run": false,
   "baseline_size": 2256,
-  "excluded_recorded": 17221,
-  "suppressed_by_baseline": 308,
+  "excluded_recorded": 17133,
+  "suppressed_by_baseline": 310,
   "expired": 0,
   "retired": 0,
   "healthcheck_ok": true,
   "links": {
-    "blocked": 972,
+    "blocked": 973,
     "dead": 41,
-    "ok": 9947,
+    "ok": 9955,
     "unchecked": 1652,
     "unreachable": 102,
     "redirected_to_index": 19
@@ -124,9 +124,9 @@
       "unreachable": 18
     },
     "simplify-newgrad": {
-      "blocked": 248,
+      "blocked": 249,
       "dead": 1,
-      "ok": 3218,
+      "ok": 3226,
       "redirected_to_index": 5,
       "unchecked": 450,
       "unreachable": 36
@@ -148,20 +148,20 @@
       "unreachable": 22
     }
   },
-  "url_upgrades": 199,
+  "url_upgrades": 198,
   "scorer": {
     "calls": 0,
     "cached": 0,
     "fallbacks": 0,
-    "heuristic_only": 1,
+    "heuristic_only": 8,
     "latency_ms_total": 0,
     "latency_ms_mean": 0,
     "errors": []
   },
   "sheets": {},
   "audit": {
-    "exclusions": 16409,
-    "suppressions": 271,
+    "exclusions": 16324,
+    "suppressions": 273,
     "collapse_flags": 5
   },
   "export_changed": true,
