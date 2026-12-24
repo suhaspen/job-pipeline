@@ -1,16 +1,16 @@
 {
-  "run_id": "20261224T074532Z",
-  "started_at": "2026-12-24T07:45:32.301277+00:00",
-  "duration_s": 78.84,
+  "run_id": "20261224T100733Z",
+  "started_at": "2026-12-24T10:07:33.880397+00:00",
+  "duration_s": 79.33,
   "sources": [
     {
       "name": "simplify-newgrad",
       "ok": true,
       "fetched": 1683,
       "raw_fetched": 2156,
-      "new": 6,
+      "new": 0,
       "errors": [],
-      "latency_ms": 1322,
+      "latency_ms": 165,
       "not_modified": false,
       "filtered_out": 473,
       "baselined": 253,
@@ -21,7 +21,7 @@
       "midnight": 418,
       "midnight_share": 0.248,
       "warnings": [
-        "17721 records, 14704 inactive, 861 off-category, 2156 kept"
+        "17719 records, 14703 inactive, 860 off-category, 2156 kept"
       ]
     },
     {
@@ -31,7 +31,7 @@
       "raw_fetched": 0,
       "new": 0,
       "errors": [],
-      "latency_ms": 481,
+      "latency_ms": 14,
       "not_modified": true,
       "filtered_out": 0,
       "baselined": 0,
@@ -50,7 +50,7 @@
       "raw_fetched": 0,
       "new": 0,
       "errors": [],
-      "latency_ms": 508,
+      "latency_ms": 15,
       "not_modified": true,
       "filtered_out": 0,
       "baselined": 0,
@@ -65,18 +65,18 @@
     {
       "name": "ats",
       "ok": true,
-      "fetched": 487,
-      "raw_fetched": 16033,
+      "fetched": 468,
+      "raw_fetched": 15225,
       "new": 0,
       "errors": [],
-      "latency_ms": 24493,
+      "latency_ms": 18214,
       "not_modified": false,
-      "filtered_out": 15546,
+      "filtered_out": 14757,
       "baselined": 49,
-      "term_unknown_rate": 0.419,
+      "term_unknown_rate": 0.412,
       "responding": 67,
       "units": 71,
-      "dated": 487,
+      "dated": 468,
       "midnight": 0,
       "midnight_share": 0.0,
       "warnings": [
@@ -84,25 +84,25 @@
       ]
     }
   ],
-  "deduped_out": 1862,
+  "deduped_out": 1849,
   "tiers": {
     "1": 0,
-    "2": 4,
-    "3": 2
+    "2": 0,
+    "3": 0
   },
   "notifications": {
     "sent": 0,
     "suppressed_rate_cap": 0,
     "suppressed_quiet_hours": 0,
-    "suppressed_backpressure": 4
+    "suppressed_backpressure": 0
   },
   "backlog_unapplied": 135,
   "warnings": [
-    "ats: term unknown for 42% of postings (>10%)"
+    "ats: term unknown for 41% of postings (>10%)"
   ],
   "dry_run": false,
   "baseline_size": 2256,
-  "excluded_recorded": 16019,
+  "excluded_recorded": 15230,
   "suppressed_by_baseline": 302,
   "expired": 0,
   "retired": 0,
@@ -153,14 +153,14 @@
     "calls": 0,
     "cached": 0,
     "fallbacks": 0,
-    "heuristic_only": 6,
+    "heuristic_only": 0,
     "latency_ms_total": 0,
     "latency_ms_mean": 0,
     "errors": []
   },
   "sheets": {},
   "audit": {
-    "exclusions": 15219,
+    "exclusions": 14459,
     "suppressions": 265,
     "collapse_flags": 5
   },
