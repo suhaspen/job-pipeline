@@ -1,40 +1,38 @@
 {
-  "run_id": "20261225T215119Z",
-  "started_at": "2026-12-25T21:51:19.106892+00:00",
-  "duration_s": 33.89,
+  "run_id": "20261226T005823Z",
+  "started_at": "2026-12-26T00:58:23.080923+00:00",
+  "duration_s": 104.59,
   "sources": [
     {
       "name": "simplify-newgrad",
       "ok": true,
-      "fetched": 1750,
-      "raw_fetched": 2244,
-      "new": 26,
+      "fetched": 1751,
+      "raw_fetched": 2246,
+      "new": 1,
       "errors": [],
-      "latency_ms": 184,
+      "latency_ms": 180,
       "not_modified": false,
-      "filtered_out": 494,
+      "filtered_out": 495,
       "baselined": 254,
       "term_unknown_rate": 0.0,
       "responding": null,
       "units": null,
-      "dated": 1750,
+      "dated": 1751,
       "midnight": 425,
       "midnight_share": 0.243,
       "warnings": [
-        "17767 records, 14617 inactive, 906 off-category, 2244 kept"
+        "17721 records, 14569 inactive, 906 off-category, 2246 kept"
       ]
     },
     {
       "name": "speedyapply-swe",
-      "ok": false,
+      "ok": true,
       "fetched": 0,
       "raw_fetched": 0,
       "new": 0,
-      "errors": [
-        "README.md: 503 Server Error: Backend.max_conn reached for url: https://raw.githubusercontent.com/speedyapply/2027-SWE-College-Jobs/main/README.md"
-      ],
-      "latency_ms": 241,
-      "not_modified": false,
+      "errors": [],
+      "latency_ms": 31,
+      "not_modified": true,
       "filtered_out": 0,
       "baselined": 0,
       "term_unknown_rate": 0.0,
@@ -52,7 +50,7 @@
       "raw_fetched": 0,
       "new": 0,
       "errors": [],
-      "latency_ms": 221,
+      "latency_ms": 16,
       "not_modified": true,
       "filtered_out": 0,
       "baselined": 0,
@@ -67,18 +65,18 @@
     {
       "name": "ats",
       "ok": true,
-      "fetched": 14,
-      "raw_fetched": 566,
+      "fetched": 485,
+      "raw_fetched": 15357,
       "new": 0,
       "errors": [],
-      "latency_ms": 7026,
+      "latency_ms": 32054,
       "not_modified": false,
-      "filtered_out": 552,
-      "baselined": 1,
-      "term_unknown_rate": 0.286,
+      "filtered_out": 14872,
+      "baselined": 49,
+      "term_unknown_rate": 0.431,
       "responding": 67,
       "units": 71,
-      "dated": 14,
+      "dated": 485,
       "midnight": 0,
       "midnight_share": 0.0,
       "warnings": [
@@ -86,33 +84,33 @@
       ]
     }
   ],
-  "deduped_out": 1483,
+  "deduped_out": 1932,
   "tiers": {
     "1": 0,
-    "2": 6,
-    "3": 20
+    "2": 1,
+    "3": 0
   },
   "notifications": {
     "sent": 0,
     "suppressed_rate_cap": 0,
     "suppressed_quiet_hours": 0,
-    "suppressed_backpressure": 6
+    "suppressed_backpressure": 1
   },
   "backlog_unapplied": 135,
   "warnings": [
-    "ats: term unknown for 29% of postings (>10%)"
+    "ats: term unknown for 43% of postings (>10%)"
   ],
   "dry_run": false,
   "baseline_size": 2255,
-  "excluded_recorded": 1046,
-  "suppressed_by_baseline": 255,
+  "excluded_recorded": 15367,
+  "suppressed_by_baseline": 303,
   "expired": 0,
   "retired": 0,
   "healthcheck_ok": true,
   "links": {
     "blocked": 1002,
     "dead": 40,
-    "ok": 10239,
+    "ok": 10240,
     "unchecked": 1679,
     "unreachable": 102,
     "redirected_to_index": 19
@@ -128,7 +126,7 @@
     "simplify-newgrad": {
       "blocked": 253,
       "dead": 1,
-      "ok": 3345,
+      "ok": 3346,
       "redirected_to_index": 5,
       "unchecked": 456,
       "unreachable": 36
@@ -150,21 +148,21 @@
       "unreachable": 22
     }
   },
-  "url_upgrades": 187,
+  "url_upgrades": 193,
   "scorer": {
     "calls": 0,
     "cached": 0,
     "fallbacks": 0,
-    "heuristic_only": 26,
+    "heuristic_only": 1,
     "latency_ms_total": 0,
     "latency_ms_mean": 0,
     "errors": []
   },
   "sheets": {},
   "audit": {
-    "exclusions": 972,
-    "suppressions": 218,
-    "collapse_flags": 3
+    "exclusions": 14595,
+    "suppressions": 266,
+    "collapse_flags": 5
   },
   "export_changed": true,
   "scheduled_for": null,
