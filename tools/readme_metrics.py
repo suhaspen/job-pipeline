@@ -221,6 +221,8 @@ def measure(root: Path) -> dict[str, Any]:
 
     postings = [json.loads(x) for x in show(root, data["commit"], POSTINGS).splitlines() if x]
     window = timedelta(hours=SEEN_WINDOW_HOURS)
+    # A lower bound: a feed or board that answers "not modified" returns no rows,
+    # so `last_seen_at` does not move for postings that are still listed there.
     seen = sum(
         latest_start - datetime.fromisoformat(p["last_seen_at"]) <= window for p in postings
     )
@@ -317,7 +319,7 @@ def render(doc: dict[str, Any]) -> str:
     failing = ", ".join(s["boards_failing"])
     rows = [
         ("Postings stored",
-         f"**{p['stored']:,}**, of which {p[f'seen_last_{SEEN_WINDOW_HOURS}h']:,} appeared in a "
+         f"**{p['stored']:,}**, of which at least {p[f'seen_last_{SEEN_WINDOW_HOURS}h']:,} appeared in a "
          f"feed in the last {SEEN_WINDOW_HOURS} hours. Stored does not mean still open",
          f"`{POSTINGS}`"),
         ("Sources",

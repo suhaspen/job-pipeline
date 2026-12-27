@@ -17,7 +17,7 @@ Measured December 26, 2026, from data at commit `251c982` and code at commit `30
 
 | | Result | Source |
 |---|---|---|
-| Postings stored | **13,149**, of which 4,157 appeared in a feed in the last 48 hours. Stored does not mean still open | `data/postings.jsonl` |
+| Postings stored | **13,149**, of which at least 4,157 appeared in a feed in the last 48 hours. Stored does not mean still open | `data/postings.jsonl` |
 | Sources | **4 feeds**, one covering 71 company job boards. 67 boards answered in the latest run (failing: Amplitude, Chroma, Cursor, Plaid) | `data/run-report.json` |
 | Production runs | **979** since August 6, 2026 | `data/run-report.json` history |
 | Time per run | **median 71.5 s**, 90th percentile 105.3 s | `data/run-report.json` history |
