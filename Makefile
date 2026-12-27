@@ -2,7 +2,7 @@
 PY := .venv/bin/python
 SHELL := /bin/bash
 
-.PHONY: help install test test-v run dry-run stats recent eval feedback clean
+.PHONY: help install test test-v run dry-run stats recent eval feedback metrics check-readme clean
 
 help: ## Show this help
 	@grep -hE '^[a-z-]+:.*?## ' $(MAKEFILE_LIST) | \
@@ -53,6 +53,12 @@ feedback: ## Print the FEEDBACK.md copy-paste block plus the latest EVAL summary
 	else \
 		echo "(EVAL.md not generated yet - run \`make eval\` once there is run history.)"; \
 	fi
+
+metrics: ## Re-measure docs/metrics.json and the README results section
+	$(PY) tools/readme_metrics.py
+
+check-readme: ## Check the README results section matches docs/metrics.json
+	$(PY) tools/readme_metrics.py --check
 
 clean: ## Remove caches and build artifacts (never touches data/)
 	find . -name __pycache__ -type d -prune -exec rm -rf {} + 2>/dev/null || true
