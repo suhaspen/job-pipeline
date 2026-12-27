@@ -28,7 +28,7 @@ from datetime import timedelta
 from typing import Any, Iterator
 
 from jobpipe.models import PostedPrecision, RawPosting, utcnow
-from jobpipe.sources.base import FetchStats, HttpClient
+from jobpipe.sources.base import Answer, Endpoint, FetchStats, HttpClient
 
 RAW_BASE = "https://raw.githubusercontent.com/speedyapply/{repo}/main/{path}"
 
@@ -126,6 +126,7 @@ class SpeedyApplySource:
 
         for path, term_default in FILES:
             url = RAW_BASE.format(repo=self.repo, path=path)
+            endpoint = self.stats.endpoints[url] = Endpoint(Answer.FAILED)
             try:
                 text = self.http.get_text(url, conditional=True)
             except Exception as exc:  # one missing file must not lose the other
@@ -134,6 +135,7 @@ class SpeedyApplySource:
 
             if text is None:
                 unchanged += 1
+                endpoint.answer = Answer.UNCHANGED
                 continue
 
             self.raw_payload[path] = text
@@ -144,6 +146,10 @@ class SpeedyApplySource:
                 self.stats.warnings.append(
                     f"{path}: parsed 0 rows - table format may have changed"
                 )
+            else:
+                endpoint.answer = Answer.LISTED
+            for posting in out[before:]:
+                posting.endpoint = url
 
         # Every file 304'd: nothing to do, and not an error.
         if unchanged == len(FILES):

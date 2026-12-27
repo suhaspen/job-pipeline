@@ -32,6 +32,8 @@ INDEX_PATH = REPO_ROOT / "INDEX.md"
 INDEX_BY_SCORE_PATH = REPO_ROOT / "INDEX-by-score.md"
 # Committed source of truth. The SQLite file is a rebuildable cache.
 EXPORT_PATH = REPO_ROOT / "data" / "postings.jsonl"
+# What a run has to remember that is not a posting. See jobpipe/state.py.
+STATE_PATH = REPO_ROOT / "data" / "postings-state.jsonl"
 BASELINE_PATH = REPO_ROOT / "data" / "baseline.txt"
 CANDIDATE_COMPANIES_PATH = REPO_ROOT / "data" / "candidate-companies.csv"
 BACKLOG_CSV_PATH = REPO_ROOT / "data" / "backlog-review.csv"
@@ -135,6 +137,12 @@ class Config:
     sheet_key: str | None = None
 
     dry_run: bool = False
+
+    @property
+    def state_path(self) -> Path:
+        """Beside the export, always: the two are halves of one record, and a
+        test that redirects one must not write the other into the repo."""
+        return self.export_path.with_name(f"{self.export_path.stem}-state.jsonl")
 
     @property
     def target_companies(self) -> set[str]:

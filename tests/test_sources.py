@@ -333,7 +333,9 @@ class TestATS:
         # Lever returns a bare array; Greenhouse and Ashby wrap in {"jobs": []}.
         assert ats._rows([{"a": 1}], "lever") == [{"a": 1}]
         assert ats._rows({"jobs": [{"a": 1}]}, "greenhouse") == [{"a": 1}]
-        assert ats._rows([{"a": 1}], "greenhouse") == []
+        # Malformed is None, not []: an empty board is evidence its jobs closed.
+        assert ats._rows([{"a": 1}], "greenhouse") is None
+        assert ats._rows({"jobs": []}, "greenhouse") == []
 
     def test_lever_workplace_type_maps_to_remote(self):
         payload = [
