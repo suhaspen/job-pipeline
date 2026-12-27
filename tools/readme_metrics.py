@@ -329,7 +329,7 @@ def render(doc: dict[str, Any]) -> str:
          f"**{r['count']:,}** since {_day(r['first'])}",
          f"`{RUN_REPORT}` history"),
         ("Time per run",
-         f"**median {r['median_s']:.0f} s**, 90th percentile {r['p90_s']:.0f} s",
+         f"**median {r['median_s']:.1f} s**, 90th percentile {r['p90_s']:.1f} s",
          f"`{RUN_REPORT}` history"),
         ("Rows read per run",
          f"**{m['raw_rows'][f'median_last_{RAW_ROWS_RUNS}']:,}** median over the last "
