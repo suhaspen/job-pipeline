@@ -5,8 +5,8 @@
     "committed_at": "2026-12-26T14:40:53-08:00"
   },
   "code": {
-    "commit": "309092b4db9ef1d6cf0c1c7695edea9a4042c642",
-    "committed_at": "2026-12-26T17:51:16-08:00"
+    "commit": "737c0281751bb090383bf156e4230de8ad25ea5e",
+    "committed_at": "2026-12-26T18:13:00-08:00"
   },
   "metrics": {
     "postings": {
@@ -128,7 +128,7 @@
     },
     "tests": {
       "source": "pytest --collect-only",
-      "count": 688
+      "count": 713
     }
   }
 }

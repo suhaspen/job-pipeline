@@ -1,9 +1,7 @@
 # Design notes
 
 How the pipeline is built and why. Measured results are in the
-[README](../README.md#results) and [`metrics.json`](metrics.json). Several
-features here are affected by the state lost between runs; see
-[Known issues](../README.md#known-issues).
+[README](../README.md#results) and [`metrics.json`](metrics.json).
 
 ## Architecture
 
@@ -43,30 +41,48 @@ flowchart TD
 | Quiet hours and alert cap | `decide` in `notify/constraints.py` |
 | Feed health alarms | `evaluate_source` in `health.py` |
 | Export and rebuild | `write` and `restore` in `export.py` |
+| State carried between runs | `hydrate` and `write` in `state.py` |
+| Expiry | `_coverage` and `_update_sightings` in `runner.py` |
 | Secrets kept out of committed reports | `scrub.py`, `tests/test_scrub.py` |
 
 Paths are relative to `src/jobpipe/` unless they start elsewhere.
 
 ## Data model
 
-One SQLite file, rebuilt at the start of every production run. `data/postings.jsonl`
-and `data/baseline.txt` are the permanent record, because SQLite rewrites a large
-binary file for a one-row change and git cannot diff it.
+One SQLite file, rebuilt at the start of every production run. The permanent
+record is three text files in `data/`: `postings.jsonl`, `baseline.txt` and
+`postings-state.jsonl`. SQLite itself is not committed, because it rewrites a
+large binary file for a one-row change and git cannot diff it.
 
 | Table | Purpose | Kept between production runs |
 |---|---|---|
 | `postings` | One row per job. Keeps the link used to apply and the link the feed gave, because feeds often point to a careers page | Yes, from `postings.jsonl` |
 | `baseline` | Ids known before launch, never alerted on | Yes, from `baseline.txt` |
-| `suppressions` | New postings that matched a baseline id, to catch over-eager dedupe | No, but a sample goes to `data/audit/` |
-| `excluded` | What the filters rejected and why | No, but a sample goes to `data/audit/` |
-| `sightings` | When each posting was last missing from its feed, for expiry | No |
-| `runs` | Past run reports, for the health alarms | No, though each report is in git history |
-| `notifications` | Alerts sent, for the hourly cap | No |
-| `score_cache` | LLM scores, to avoid paying twice | No |
+| `suppressions` | New postings that matched a baseline id, to catch over-eager dedupe | No, on purpose. A sample goes to `data/audit/` |
+| `excluded` | What the filters rejected and why | No, on purpose. A sample goes to `data/audit/` |
+| `sightings` | When each posting was last missing from its feed, for expiry | Yes, from `postings-state.jsonl` |
+| `runs` | Past run reports, for the health alarms | Yes, the last eight days, from `postings-state.jsonl` |
+| `notifications` | Alerts sent, for the hourly cap | Yes, the last day, from `postings-state.jsonl` |
+| `score_cache` | LLM scores, to avoid paying twice | No, on purpose. Scores are in `postings.jsonl` |
 
 The validators for conditional requests live in a separate file,
-`data/http-cache.db`, which `actions/cache` carries between runs. How often each
-feed answered "not modified" is under `conditional_requests` in `metrics.json`.
+`data/http-cache.db`, which `actions/cache` carries between runs. Each one is
+stored with the postings its response listed. How often each feed answered "not
+modified" is under `conditional_requests` in `metrics.json`.
+
+## Expiry
+
+A job expires after 48 hours missing from its feed (`EXPIRY_ABSENT_HOURS`). Each
+company board is judged separately, because a whole feed can look healthy while
+some boards return nothing:
+
+- A board that answers "not modified" still lists what it listed last time.
+- A board that is gone no longer lists its jobs, so their clocks run.
+- A board that fails or blocks the request says nothing, so clocks stay put.
+
+`last_seen_at` moves only when a posting is returned in full, so open jobs on a
+quiet board can look old. Use `status` to tell whether a job is open. Sections H1
+to H4 of [`ASSUMPTIONS.md`](../ASSUMPTIONS.md) have the evidence.
 
 ## Schedule
 
