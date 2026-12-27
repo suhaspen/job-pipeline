@@ -31,9 +31,10 @@ from jobpipe.config import (
 )
 from jobpipe import audit
 from jobpipe.health import STALE_304_DAYS, evaluate_all
-from jobpipe.httpcache import HttpCache
+from jobpipe.httpcache import HttpCache, rules_version
 from jobpipe import export as jsonl_export
 from jobpipe import index_md
+from jobpipe import state
 from jobpipe.linkcheck import LinkResult, LinkStatus, check as check_link
 from jobpipe.logging_ import RunLogger
 from jobpipe.models import (
@@ -41,7 +42,8 @@ from jobpipe.models import (
 )
 from jobpipe.notify import NotifyContext, NtfyClient, gate, ping_healthcheck, redact
 from jobpipe import scrub
-from jobpipe.sources import HttpClient, build_sources
+from jobpipe.normalize import normalize_company
+from jobpipe.sources import Answer, FetchStats, HttpClient, build_sources
 from jobpipe.store import SqliteStore
 from jobpipe.triage import discipline, prefilter
 from jobpipe.triage.scorer import Scorer
@@ -150,6 +152,10 @@ class RunReport:
     excluded_recorded: int = 0
     suppressed_by_baseline: int = 0
     expired: int = 0
+    # Open postings no source listed this run, still inside the expiry window.
+    absent: int = 0
+    # Expired earlier, listed again now.
+    reopened: int = 0
     retired: int = 0
     healthcheck_ok: bool = False
     links: dict[str, int] = field(default_factory=dict)
@@ -182,6 +188,8 @@ class RunReport:
             "excluded_recorded": self.excluded_recorded,
             "suppressed_by_baseline": self.suppressed_by_baseline,
             "expired": self.expired,
+            "absent": self.absent,
+            "reopened": self.reopened,
             "retired": self.retired,
             "healthcheck_ok": self.healthcheck_ok,
             "links": self.links,
@@ -228,20 +236,27 @@ def run(
 
     log.info("run.start", dry_run=cfg.dry_run, ntfy=redact(cfg.ntfy_topic))
     store = SqliteStore(cfg.db_path)
-    # A CI container starts with no database; the committed JSONL is the record.
-    if not store.recent(limit=1) and not store.baseline_count():
-        restored = jsonl_export.restore(store, cfg.export_path, cfg.baseline_path)
-        if restored:
-            log.info("restore.from_jsonl", postings=restored)
+    # A CI container starts with no database; the committed files are the record.
+    restored = state.hydrate(store, cfg)
+    if restored is not None:
+        log.info("restore.from_jsonl", **restored.to_dict())
+        if restored.unreadable:
+            report.warnings.append(
+                f"{cfg.state_path.name}: {restored.unreadable} unreadable line(s) "
+                f"ignored - some expiry clocks restart"
+            )
     # Validators live outside the database precisely so they survive the
     # rebuild-from-JSONL above. See jobpipe/httpcache.py.
     http_cache = None if cfg.dry_run else HttpCache(cfg.http_cache_path)
+    rules = rules_version()
+    if http_cache is not None:
+        http_cache.forget_unlisted(rules)
     http = HttpClient(store=http_cache)
     profile = EligibilityProfile.load()
     baseline = store.baseline_ids()
     fresh_ids: list[str] = []
     raw_by_id: dict[str, RawPosting] = {}
-    seen_ids_by_source: dict[str, set[str]] = {}
+    coverage: dict[str, Coverage] = {}
     sheet_statuses: dict[str, Any] = {}
 
     try:
@@ -292,7 +307,8 @@ def run(
             if reasons:
                 log.info("source.prefilter", source=source.name, **reasons)
 
-            postings = _normalize(kept, log, source.name, raw_by_id)
+            ids_by_endpoint: dict[str | None, set[str]] = {}
+            postings = _normalize(kept, log, source.name, raw_by_id, ids_by_endpoint)
             sr.dated = sum(1 for p in postings if p.posted_at)
             sr.midnight = sum(1 for p in postings if is_midnight_utc(p.posted_at))
             if postings:
@@ -306,7 +322,10 @@ def run(
 
             accepted, baselined = _apply_cutover(postings, baseline, cfg, store, clock)
             sr.baselined = baselined
-            seen_ids_by_source[source.name] = {p.id for p in postings}
+            coverage[source.name] = _coverage(
+                stats, {p.id for p in postings}, ids_by_endpoint, http_cache, rules,
+                ok=sr.ok,
+            )
 
             new_ids = _persist(store, accepted, report, cfg, source, run_id, kept)
             sr.new = len(new_ids)
@@ -324,8 +343,11 @@ def run(
         if not cfg.dry_run:
             _triage(store, cfg, profile, fresh_ids, raw_by_id, report, log)
             _validate_links(store, fresh_ids, report, log, clock)
-            _update_sightings(store, report, seen_ids_by_source, run_id, clock)
-            report.expired = len(store.expire_stale(absent_hours=EXPIRY_ABSENT_HOURS, now=clock))
+            missing = _update_sightings(store, report, coverage, run_id, clock)
+            report.expired = len(store.expire_stale(
+                absent_hours=EXPIRY_ABSENT_HOURS, now=clock, among=missing
+            ))
+            report.absent = len(store.absences())
             report.retired = len(store.retire_long_expired(days=RETENTION_DAYS, now=clock))
             # Before the pruning below, which is what removes the evidence.
             report.audit = audit.write(store, run_id, cfg.audit_dir, now=clock)
@@ -361,6 +383,7 @@ def run(
             )
             store.prune_raw(keep_runs=3)
             store.record_run(report.to_dict())
+            state.write(store, cfg.state_path, now=clock)
             store.vacuum()
     finally:
         if http_cache is not None:
@@ -417,16 +440,22 @@ def _record_exclusions(
 def _normalize(
     raws: list[RawPosting], log: RunLogger, source_name: str,
     raw_by_id: dict[str, RawPosting] | None = None,
+    ids_by_endpoint: dict[str | None, set[str]] | None = None,
 ) -> list[Posting]:
     """Normalize a batch, recording id -> RawPosting so triage can reach the
     original description and structured fields. `Posting` is a slots dataclass,
-    so the mapping lives here rather than as an attribute on the row."""
+    so the mapping lives here rather than as an attribute on the row.
+
+    `ids_by_endpoint` collects which URL listed which id. One id can come from
+    several, so it is not derivable from `raw_by_id`."""
     out: list[Posting] = []
     for raw in raws:
         try:
             posting = raw.normalize()
             if raw_by_id is not None:
                 raw_by_id.setdefault(posting.id, raw)
+            if ids_by_endpoint is not None:
+                ids_by_endpoint.setdefault(raw.endpoint, set()).add(posting.id)
             out.append(posting)
         except Exception as exc:
             log.warn(
@@ -558,36 +587,92 @@ def _triage(
     )
 
 
-def _update_sightings(
-    store: SqliteStore, report: RunReport, seen_by_source: dict[str, set[str]],
-    run_id: str, clock: datetime,
-) -> None:
-    """Advance the expiry clock, but only for sources that actually succeeded.
+@dataclass
+class Coverage:
+    """What one source established this run about which jobs are still listed."""
 
-    The success qualifier is load-bearing. Counting a miss when a source
-    errored or 304'd would let one flaky feed expire its entire catalogue,
-    which then inflates the unapplied backlog and trips backpressure.
+    seen: set[str] = field(default_factory=set)
+    # Listed last time by an endpoint that failed this time. Not seen, and not
+    # missing either.
+    held: set[str] = field(default_factory=set)
+    held_companies: set[str] = field(default_factory=set)
+    # False when absence from this source means nothing this run.
+    conclusive: bool = False
+
+
+def _coverage(
+    stats: FetchStats, listed: set[str], ids_by_endpoint: dict[str | None, set[str]],
+    cache: HttpCache | None, rules: str, *, ok: bool,
+) -> Coverage:
+    """Work out which postings a source vouched for, endpoint by endpoint.
+
+    `ats` is ~70 boards behind one name and speedyapply is two files, and in
+    most runs some of them answer 304 with no rows. Judged as a whole, the
+    source "succeeded" and every job on its quiet boards looks deleted.
+    `scripts/replay_expiry.py` measures what that costs; see ASSUMPTIONS H2.
     """
-    healthy = {
-        s.name for s in report.sources
-        if s.ok and not s.not_modified and s.fetched > 0
-    }
-    if not healthy:
-        return
+    if not stats.endpoints:
+        return Coverage(seen=listed, conclusive=ok and not stats.not_modified and bool(listed))
 
-    all_seen: set[str] = set()
-    for name in healthy:
-        all_seen |= seen_by_source.get(name, set())
-    if all_seen:
-        store.mark_seen(all_seen, run_id)
+    out = Coverage(seen=set(listed))
+    blind = False
+    for url, endpoint in stats.endpoints.items():
+        if endpoint.answer is Answer.LISTED:
+            if cache is not None:
+                cache.record_listing(url, ids_by_endpoint.get(url, set()), rules)
+            continue
+        if endpoint.answer is Answer.GONE:
+            continue
+        known = cache.listing(url) if cache is not None else None
+        if endpoint.answer is Answer.UNCHANGED and known is not None:
+            out.seen |= known
+        elif known is not None:
+            out.held |= known
+        elif endpoint.company:
+            out.held_companies.add(normalize_company(endpoint.company))
+        else:
+            # Something failed and there is no telling which jobs were its.
+            blind = True
+    # A source listing nothing at all is broken, not empty.
+    out.conclusive = bool(out.seen) and not blind
+    return out
 
-    rows = store.conn.execute(
-        "SELECT id, source FROM postings WHERE status NOT IN (?, ?)",
+
+def _update_sightings(
+    store: SqliteStore, report: RunReport, coverage: dict[str, Coverage],
+    run_id: str, clock: datetime,
+) -> set[str]:
+    """Advance the expiry clock and return the postings found missing.
+
+    A posting is missing only when its own source was conclusive, no source
+    listed it, and no failed endpoint might have. Anything less lets one flaky
+    feed expire its entire catalogue.
+    """
+    seen: set[str] = set()
+    held: set[str] = set()
+    for c in coverage.values():
+        seen |= c.seen
+        held |= c.held
+    if seen:
+        with store.transaction():
+            store.mark_seen(seen, run_id)
+            report.reopened = len(store.reopen(seen))
+
+    missing: set[str] = set()
+    for row in store.conn.execute(
+        "SELECT id, source, company_norm FROM postings WHERE status NOT IN (?, ?)",
         (Status.APPLIED.value, Status.EXPIRED.value),
-    ).fetchall()
-    missing = [r["id"] for r in rows if r["source"] in healthy and r["id"] not in all_seen]
+    ).fetchall():
+        c = coverage.get(row["source"])
+        if c is None or not c.conclusive:
+            continue
+        if row["id"] in seen or row["id"] in held or row["company_norm"] in c.held_companies:
+            continue
+        missing.add(row["id"])
     if missing:
-        store.mark_missed(missing, now=clock)
+        with store.transaction():
+            store.mark_missed(missing, now=clock)
+    return missing
 
 
 def _notify(

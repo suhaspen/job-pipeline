@@ -12,6 +12,7 @@ converts a 404 into an exception loses the chance to explain itself.
 
 from __future__ import annotations
 
+import enum
 import html
 import re
 import time
@@ -27,6 +28,27 @@ from jobpipe.models import RawPosting
 
 class SourceError(Exception):
     """Raised for a genuinely unexpected failure. The runner logs and continues."""
+
+
+class Answer(str, enum.Enum):
+    """What one endpoint told us about the jobs it lists.
+
+    Expiry reads absence as evidence, and absence only means something when the
+    endpoint that would have listed the job actually answered.
+    """
+
+    LISTED = "listed"        # 200 with a usable body: this is everything it has
+    UNCHANGED = "unchanged"  # 304: the same jobs as last time, not zero jobs
+    GONE = "gone"            # 404/410: there is no such board any more
+    FAILED = "failed"        # anything else: says nothing about its jobs
+
+
+@dataclass(slots=True)
+class Endpoint:
+    answer: Answer
+    # Set for a company board, so its jobs can still be recognised when the
+    # board fails and there is no record of what it last listed.
+    company: str | None = None
 
 
 @dataclass(slots=True)
@@ -47,6 +69,9 @@ class FetchStats:
     # sources, where row volume is still the right signal.
     responding: int | None = None
     units: int | None = None
+    # URL -> what it answered. Empty for a source that does not report it, which
+    # is then judged as a whole.
+    endpoints: dict[str, Endpoint] = field(default_factory=dict)
 
 
 class Source(Protocol):

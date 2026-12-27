@@ -4,12 +4,14 @@ from __future__ import annotations
 
 from jobpipe.config import Config
 from jobpipe.sources.ats import ATSSource
-from jobpipe.sources.base import FetchStats, HttpClient, Source, SourceError
+from jobpipe.sources.base import Answer, Endpoint, FetchStats, HttpClient, Source, SourceError
 from jobpipe.sources.simplify import SimplifySource
 from jobpipe.sources.speedyapply import SpeedyApplySource, ai_source, swe_source
 
 __all__ = [
     "ATSSource",
+    "Answer",
+    "Endpoint",
     "FetchStats",
     "HttpClient",
     "SimplifySource",

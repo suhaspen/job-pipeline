@@ -214,7 +214,7 @@ class TestCommitCoverage:
             if "git add" in (s.get("run") or "")
         ][0]["run"]
         regenerated = [
-            cfg.EXPORT_PATH, cfg.BASELINE_PATH, cfg.RUN_REPORT_PATH,
+            cfg.EXPORT_PATH, cfg.STATE_PATH, cfg.BASELINE_PATH, cfg.RUN_REPORT_PATH,
             cfg.INDEX_PATH, cfg.INDEX_BY_SCORE_PATH, cfg.SHEET_STATUS_CACHE,
             cfg.AUDIT_DIR,
         ]

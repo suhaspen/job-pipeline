@@ -122,18 +122,29 @@ def _cmd_digest(args: argparse.Namespace) -> int:
     from datetime import timedelta
 
     from jobpipe.index_md import TERM_HEADING, TERM_ORDER
+    from jobpipe import state
     from jobpipe.models import Status, Tier, utcnow
     from jobpipe.notify import NtfyClient
 
     cfg = load_config()
     since = utcnow() - timedelta(hours=args.hours)
-    with SqliteStore(cfg.db_path) as store:
+    # The digest job is its own container and starts with no database, exactly
+    # like a poll. It reported "0 new" every day until it restored one. In
+    # memory, because a read-only command should not leave behind a database
+    # that a later local run would trust over newer committed files.
+    with SqliteStore(cfg.db_path if cfg.db_path.exists() else ":memory:") as store:
+        state.hydrate(store, cfg)
+        if not store.recent(limit=1) and not store.baseline_count():
+            # Before the healthcheck ping: an empty record is a fault, and a
+            # digest saying "nothing new" is how it went unnoticed.
+            print(f"no postings in {cfg.db_path} or {cfg.export_path}", file=sys.stderr)
+            return 1
         rows = [
             p for p in store.recent(limit=10**6, since=since)
             if p.status not in (Status.EXPIRED, Status.SKIPPED)
         ]
         backlog = store.backlog_unapplied()
-        report = (store.runs(since=since) or [{}])[-1]
+        reports = store.runs(since=since)
 
     by_tier: dict[int, list] = {1: [], 2: [], 3: []}
     for p in rows:
@@ -157,9 +168,11 @@ def _cmd_digest(args: argparse.Namespace) -> int:
         if len(group) > args.limit:
             lines.append(f"  ...and {len(group) - args.limit} more - see INDEX.md")
 
-    notif = report.get("notifications") or {}
-    suppressed = sum(v for k, v in notif.items() if k.startswith("suppressed"))
-    if suppressed:
+    notif: dict[str, int] = {}
+    for report in reports:
+        for key, n in (report.get("notifications") or {}).items():
+            notif[key] = notif.get(key, 0) + n
+    if any(n for key, n in notif.items() if key.startswith("suppressed")):
         lines.append(
             f"\nsuppressed: {notif.get('suppressed_rate_cap', 0)} rate-cap, "
             f"{notif.get('suppressed_quiet_hours', 0)} quiet-hours, "

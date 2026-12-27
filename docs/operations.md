@@ -190,7 +190,8 @@ Setup was never the problem. Two changes followed:
   started empty in CI — no request was ever conditional, so every run pulled
   ~12 MB of Simplify listings and all 71 boards in full and re-derived 16k
   exclusion rows from unchanged payloads. They now live in
-  `data/http-cache.db`, restored by `actions/cache`. **Do not cache
+  `data/http-cache.db`, restored by `actions/cache`, along with the posting ids
+  each one vouches for (ASSUMPTIONS H2). **Do not cache
   `postings.db` instead:** `run()` skips the restore-from-JSONL when the
   database is non-empty, so the cache would silently become the source of
   truth.
@@ -295,14 +296,16 @@ Confirm the schedule is live after the first hour:
 gh run list --workflow=poll.yml --limit 5
 ```
 
-**Keep the repo private.** It contains your application status, and the JSONL
-export is a live record of where you are applying.
+**The repo is public, so leave the two Google Sheets secrets unset.** With them
+set, every poll commits `data/sheet-status.json` and writes your applied and
+rejected statuses into the export.
 
 ## What is committed
 
 | Path | Why |
 |---|---|
 | `data/postings.jsonl` | Source of truth. Sorted by id, stable key order, diffs line-by-line |
+| `data/postings-state.jsonl` | What runs remember besides postings: when each absent job was first missed, the last day's pushes, eight days of run summaries |
 | `data/baseline.txt` | Ids seen before cutover; one per line |
 | `data/run-report.json` | Latest run outcome |
 | `INDEX.md` | Live postings, newest **date** first, then tier, then score |
@@ -318,6 +321,15 @@ Replay payloads and JSON logs go to **Actions artifacts, 30-day retention**,
 not to git.
 
 ## Runbook
+
+**Thousands of jobs expire in one run.** Expected once, on the first run at
+least 48 hours after the persistent expiry clock was merged: it clears months of
+jobs that were never closed. After that, `expired` in `data/run-report.json`
+should stay under about 100 a day. If not, check `sources` there. Jobs come back
+by themselves (`reopened`) once their source lists them again.
+
+**The digest job fails with "no postings".** The checkout had no export to
+restore. It fails rather than sending "0 new", which is what it used to do.
 
 **No notifications for a day.** Check the healthcheck first — if pings stopped,
 the workflow is not running (disabled schedule, or a failing job). If pings are
