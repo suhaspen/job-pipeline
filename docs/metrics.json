@@ -1,0 +1,134 @@
+{
+  "command": "make metrics",
+  "data": {
+    "commit": "251c982307cc56652811fd06c3c685268112e773",
+    "committed_at": "2026-12-26T14:40:53-08:00"
+  },
+  "code": {
+    "commit": "e23dd0ee6566f185b1bfa7fbe57e9c83436e5c53",
+    "committed_at": "2026-12-26T17:48:30-08:00"
+  },
+  "metrics": {
+    "postings": {
+      "source": "data/postings.jsonl",
+      "stored": 13149,
+      "seen_last_48h": 4157,
+      "term_unknown": 3334,
+      "tier_source": {
+        "disqualified": 442,
+        "heuristic": 12707
+      }
+    },
+    "sources": {
+      "source": "data/run-report.json, latest run",
+      "feeds": 4,
+      "boards": 71,
+      "boards_responding": 67,
+      "boards_failing": [
+        "Amplitude",
+        "Chroma",
+        "Cursor",
+        "Plaid"
+      ]
+    },
+    "runs": {
+      "source": "data/run-report.json in every `poll:` commit",
+      "count": 979,
+      "first": "2026-08-07T01:44:06.775045+00:00",
+      "last": "2026-12-26T22:39:26.897084+00:00",
+      "median_s": 71.5,
+      "p90_s": 105.3
+    },
+    "raw_rows": {
+      "source": "data/run-report.json in every `poll:` commit",
+      "latest": 20689,
+      "median_last_100": 17883
+    },
+    "delivery": {
+      "source": "data/run-report.json in every `poll:` commit, against the cron entries in .github/workflows/poll.yml. A run that failed before committing is not counted",
+      "recent": {
+        "from": "2026-11-30",
+        "to": "2026-12-25",
+        "weekdays": 20,
+        "delivered": 94,
+        "scheduled": 740,
+        "share": 0.127
+      },
+      "by_month": {
+        "2026-08": {
+          "from": "2026-08-10",
+          "to": "2026-08-31",
+          "weekdays": 16,
+          "delivered": 277,
+          "scheduled": 592,
+          "share": 0.468
+        },
+        "2026-09": {
+          "from": "2026-09-01",
+          "to": "2026-09-30",
+          "weekdays": 22,
+          "delivered": 165,
+          "scheduled": 814,
+          "share": 0.203
+        },
+        "2026-10": {
+          "from": "2026-10-01",
+          "to": "2026-10-30",
+          "weekdays": 22,
+          "delivered": 140,
+          "scheduled": 814,
+          "share": 0.172
+        },
+        "2026-11": {
+          "from": "2026-11-02",
+          "to": "2026-11-30",
+          "weekdays": 21,
+          "delivered": 112,
+          "scheduled": 777,
+          "share": 0.144
+        },
+        "2026-12": {
+          "from": "2026-12-01",
+          "to": "2026-12-25",
+          "weekdays": 19,
+          "delivered": 90,
+          "scheduled": 703,
+          "share": 0.128
+        }
+      }
+    },
+    "outcomes": {
+      "source": "data/run-report.json in every `poll:` commit",
+      "pushes_sent": 106,
+      "llm_calls": 0,
+      "rule_only_scores": 12623,
+      "expired_by_absence": 0,
+      "volume_alarms": 0
+    },
+    "conditional_requests": {
+      "source": "data/run-report.json in every `poll:` commit",
+      "by_feed": {
+        "ats": {
+          "not_modified": 0,
+          "runs": 979
+        },
+        "simplify-newgrad": {
+          "not_modified": 44,
+          "runs": 979
+        },
+        "speedyapply-ai": {
+          "not_modified": 836,
+          "runs": 979
+        },
+        "speedyapply-swe": {
+          "not_modified": 834,
+          "runs": 979
+        }
+      }
+    },
+    "tests": {
+      "source": "pytest --collect-only",
+      "count": 688
+    }
+  }
+}
