@@ -645,3 +645,68 @@ Re-enabling is the step that needs the warning. A disabled workflow produces no
 error, no failed run and no email — the same silent shape as the 60-day
 auto-disable and an exhausted minute allowance — and only the dead-man's switch
 notices, after its grace period.
+
+---
+
+## Phase H — state between runs
+
+### H1 — Rules that span runs get a committed file, `data/postings-state.jsonl`
+Every CI run rebuilds its database from the committed files, and those held only
+postings and the baseline. The absence clock, the push ledger and the run
+history were therefore empty at the start of every run: across 985 runs no job
+expired by absence, the hourly cap only counted pushes from the same run, and
+the health medians had no history. The digest had it worst. Its job never
+restored anything, so it read an empty database and said "0 new" every day.
+Each rule had passing tests, all of which kept one database across runs.
+`tests/test_state.py` deletes it between runs instead.
+
+A separate file rather than new fields in the export, because absence is not a
+property of a posting and a format change races the poll (G6). Committed rather
+than cached, because an evicted cache would restart every clock silently.
+
+**If lost or damaged:** clocks restart and jobs stay open up to 48 hours longer.
+
+**Still per-run in CI, on purpose:** the 14-day `excluded` and 30-day
+`suppressions` windows (about 15,000 rows a run, sampled in `data/audit`), and
+`score_cache`. A posting is scored only on the run that first stores it, and the
+score is in the export, so the cache only matters to a replay.
+
+### H2 — Absence is judged per endpoint, and a 304 repeats the last listing
+`ats` is 71 boards and speedyapply is two files. When some answer 304 they
+return no rows, and judging the source as a whole reads that as every job on
+them having closed. `scripts/replay_expiry.py` replays that rule over the
+committed history: 2,014 ATS jobs expired, and **1,310 (65%) were listed again**,
+against 19% for Simplify, which is a single file.
+
+`http-cache.db` now stores each validator with the posting ids its response
+contained. A 304 counts those ids as seen. A validator without ids, or whose ids
+came from older key or filter code, is dropped before fetching, so every 304 a
+run receives is one it can interpret.
+
+| Board answers | Its jobs |
+|---|---|
+| 200 | seen if listed, missing if not |
+| 304 | same as its last 200 |
+| 404, 410 | missing: the board is gone |
+| 403, 429, 5xx, timeout, malformed body | neither; their clocks do not move |
+
+403 is on the last row because runner IPs do get blocked (C7), and a block must
+not close a whole vendor's jobs.
+
+**If wrong:** a board that fails forever keeps its last jobs open forever. The
+run report names it on every run.
+
+### H3 — A job that is listed again reopens, silently
+About a fifth of the Simplify jobs in that replay came back after expiring, some
+relisted and some a new req with the same key. Status survives a re-sighting
+(A4), so they would have stayed hidden for good. They return as `new`, with no
+push and no digest entry, because `first_seen_at` is unchanged. A job expired
+for a dead link stays expired unless its URL changes.
+
+"Expired" means *no longer listed*, not *confirmed closed*. The aggregators drop
+rows for their own reasons.
+
+### H4 — `last_seen_at` does not move on a 304
+Moving it would rewrite thousands of export lines on runs where nothing changed.
+So it means "last returned in full", and a quiet board's open jobs can look old.
+Use `status` to ask whether a job is open.

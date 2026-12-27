@@ -211,6 +211,9 @@ class RawPosting:
     # its own: a closed-and-relisted req gets a fresh source id but is the same
     # job, and collapsing reposts is the entire point of the dedupe layer.
     source_id: str | None = None
+    # The URL this row was fetched from. A source can be many endpoints, and
+    # expiry has to know which of them answered before it can call a job gone.
+    endpoint: str | None = None
     raw: dict[str, Any] = field(default_factory=dict)
 
     def normalize(self) -> "Posting":

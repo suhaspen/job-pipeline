@@ -29,7 +29,7 @@ import requests
 
 from jobpipe.config import ATSCompany
 from jobpipe.models import PostedPrecision, RawPosting
-from jobpipe.sources.base import FetchStats, HttpClient, parse_timestamp, strip_html
+from jobpipe.sources.base import Answer, Endpoint, FetchStats, HttpClient, parse_timestamp, strip_html
 
 GREENHOUSE_URL = "https://boards-api.greenhouse.io/v1/boards/{token}/jobs?content=true"
 LEVER_URL = "https://api.lever.co/v0/postings/{token}?mode=json"
@@ -142,14 +142,16 @@ _PARSERS: dict[str, Callable[[dict[str, Any], ATSCompany, str], RawPosting | Non
 }
 
 
-def _rows(payload: Any, ats: str) -> list[dict[str, Any]]:
-    """Greenhouse and Ashby wrap the list in {"jobs": [...]}; Lever does not."""
-    if ats == "lever":
-        return payload if isinstance(payload, list) else []
-    if isinstance(payload, dict):
-        jobs = payload.get("jobs")
-        return jobs if isinstance(jobs, list) else []
-    return []
+def _rows(payload: Any, ats: str) -> list[dict[str, Any]] | None:
+    """Greenhouse and Ashby wrap the list in {"jobs": [...]}; Lever does not.
+
+    None when the payload is not the documented shape. That is different from
+    an empty list: a board with no openings says so, and its old jobs are gone.
+    """
+    rows = payload if ats == "lever" else (
+        payload.get("jobs") if isinstance(payload, dict) else None
+    )
+    return rows if isinstance(rows, list) else None
 
 
 class ATSSource:
@@ -182,11 +184,15 @@ class ATSSource:
         for i, company in enumerate(self.companies):
             if self.delay and i:
                 time.sleep(self.delay)
-            url = board_url(company)
             parser = _PARSERS.get(company.ats)
             if parser is None:
                 self.stats.errors.append(f"{company.name}: unsupported ats {company.ats!r}")
                 continue
+            url = board_url(company)
+            # Failed until it proves otherwise, so no path below can leave a
+            # board looking as though it had answered.
+            endpoint = Endpoint(Answer.FAILED, company=company.name)
+            self.stats.endpoints[url] = endpoint
 
             try:
                 payload = self.http.get_json(url, conditional=True)
@@ -196,6 +202,10 @@ class ATSSource:
                     # Wrong or retired slug. Expected; recorded, not raised.
                     dead.append(f"{company.name} ({company.ats}:{company.token})")
                     self.results[company.name] = str(status)
+                    # A 403 is a refusal, not an answer. Runner IPs do get
+                    # blocked, and that must not close every job on the board.
+                    if status != 403:
+                        endpoint.answer = Answer.GONE
                 else:
                     self.stats.errors.append(f"{company.name}: HTTP {status}")
                     self.results[company.name] = f"http-{status}"
@@ -207,17 +217,25 @@ class ATSSource:
 
             if payload is None:
                 self.results[company.name] = "304"
+                endpoint.answer = Answer.UNCHANGED
                 continue
 
             rows = _rows(payload, company.ats)
             if not rows:
                 self.results[company.name] = "empty"
+                if rows is not None:
+                    endpoint.answer = Answer.LISTED
                 continue
 
             self.raw_payload[company.name] = rows
             parsed = [p for p in (parser(r, company, self.name) for r in rows) if p]
+            for posting in parsed:
+                posting.endpoint = url
             out.extend(parsed)
             self.results[company.name] = f"ok:{len(parsed)}"
+            # Rows that all fail to parse are a schema change, not a closure.
+            if parsed:
+                endpoint.answer = Answer.LISTED
 
         if dead:
             self.stats.warnings.append(

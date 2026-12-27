@@ -21,7 +21,7 @@ from __future__ import annotations
 from typing import Any
 
 from jobpipe.models import RawPosting, precision_for
-from jobpipe.sources.base import FetchStats, HttpClient, parse_timestamp
+from jobpipe.sources.base import Answer, Endpoint, FetchStats, HttpClient, parse_timestamp
 
 LISTINGS_URL = (
     "https://raw.githubusercontent.com/SimplifyJobs/New-Grad-Positions/"
@@ -52,11 +52,13 @@ class SimplifySource:
         self.raw_payload: list[dict[str, Any]] = []
 
     def fetch(self) -> list[RawPosting]:
+        endpoint = self.stats.endpoints[LISTINGS_URL] = Endpoint(Answer.FAILED)
         data = self.http.get_json(LISTINGS_URL, conditional=True)
         if data is None:
             # 304 Not Modified: nothing has changed since the last run. This is
             # a successful no-op and must not be reported as an error.
             self.stats.not_modified = True
+            endpoint.answer = Answer.UNCHANGED
             return []
 
         if not isinstance(data, list):
@@ -105,6 +107,7 @@ class SimplifySource:
                     posted_precision=precision_for(SOURCE_NAME, posted),
                     description=None,
                     source_id=str(row.get("id") or "") or None,
+                    endpoint=LISTINGS_URL,
                     raw={
                         # Kept for triage: `sponsorship` and `degrees` map
                         # directly onto the citizenship and PhD disqualifiers.
@@ -118,6 +121,8 @@ class SimplifySource:
             )
 
         self.stats.fetched = len(out)
+        if out:
+            endpoint.answer = Answer.LISTED
         self.raw_payload = data
         if not out and data:
             self.stats.warnings.append(

@@ -15,9 +15,10 @@ from __future__ import annotations
 import json
 import sqlite3
 import zlib
+from contextlib import contextmanager
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
-from typing import Any, Iterable
+from typing import Any, Iterable, Iterator
 
 from jobpipe.models import Disqualifier, Posting, Status, Tier, iso, utcnow
 from jobpipe.linkcheck import prefer_url
@@ -240,6 +241,22 @@ class SqliteStore:
 
     def close(self) -> None:
         self.conn.close()
+
+    @contextmanager
+    def transaction(self) -> Iterator[None]:
+        """One commit for a batch of writes.
+
+        The connection autocommits, so an `executemany` outside this is one
+        fsync per row. Not reentrant: `upsert` and `demote_to_baseline` open
+        their own.
+        """
+        self.conn.execute("BEGIN")
+        try:
+            yield
+            self.conn.execute("COMMIT")
+        except BaseException:
+            self.conn.execute("ROLLBACK")
+            raise
 
     def __enter__(self) -> "SqliteStore":
         return self
@@ -731,12 +748,54 @@ class SqliteStore:
             [(i, stamp) for i in ids],
         )
 
-    def expire_stale(self, *, absent_hours: int = 48, now: datetime | None = None) -> list[str]:
+    def absences(self) -> dict[str, str]:
+        """id -> when it was first found missing, for postings still open."""
+        return {
+            r["id"]: r["first_missed_at"]
+            for r in self.conn.execute(
+                "SELECT s.id, s.first_missed_at FROM sightings s "
+                "JOIN postings p ON p.id = s.id "
+                "WHERE s.first_missed_at IS NOT NULL AND p.status NOT IN (?, ?)",
+                (Status.APPLIED.value, Status.EXPIRED.value),
+            )
+        }
+
+    def reopen(self, ids: Iterable[str]) -> list[str]:
+        """Undo an expiry for postings that are being listed again.
+
+        `upsert` preserves status, so without this a job that dropped off a
+        feed for two days would stay hidden for good. A dead link is its own
+        evidence and is not overruled by the feed still carrying the row.
+
+        They return as `new` and are never pushed: only ids first stored by
+        the current run reach the notifier.
+        """
+        wanted = set(ids)
+        back = [
+            r["id"]
+            for r in self.conn.execute(
+                "SELECT id FROM postings WHERE status = ? "
+                "AND link_status NOT IN ('dead', 'redirected_to_index')",
+                (Status.EXPIRED.value,),
+            )
+            if r["id"] in wanted
+        ]
+        self.conn.executemany(
+            "UPDATE postings SET status = ? WHERE id = ?",
+            [(Status.NEW.value, i) for i in back],
+        )
+        return back
+
+    def expire_stale(
+        self, *, absent_hours: int = 48, now: datetime | None = None,
+        among: Iterable[str] | None = None,
+    ) -> list[str]:
         """Mark postings expired after being absent for `absent_hours`.
 
-        The clock only advances on runs where the posting's source succeeded
-        and returned data - `mark_missed` is never called otherwise. Without
-        that qualifier a single flaky source would expire its whole catalogue.
+        `among` limits this to postings confirmed missing just now. The clock
+        is wall time from the first miss, so without it a job missed once, on a
+        source that then went down for two days, would expire on the strength
+        of a single observation.
         """
         now = now or utcnow()
         cutoff = iso(now - timedelta(hours=absent_hours))
@@ -747,6 +806,9 @@ class SqliteStore:
             (cutoff, Status.APPLIED.value, Status.EXPIRED.value),
         ).fetchall()
         ids = [r["id"] for r in rows]
+        if among is not None:
+            confirmed = set(among)
+            ids = [i for i in ids if i in confirmed]
         if ids:
             self.conn.executemany(
                 "UPDATE postings SET status = ? WHERE id = ?",
