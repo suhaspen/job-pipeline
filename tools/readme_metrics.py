@@ -43,7 +43,8 @@ POLL = ".github/workflows/poll.yml"
 CODE_PATHS = ["src", "tests", "conftest.py", "pyproject.toml", "companies.json", POLL]
 
 PACIFIC = ZoneInfo("America/Los_Angeles")
-SEEN_WINDOW_HOURS = 48
+# Matches what INDEX.md lists as open.
+NOT_OPEN = {"expired", "skipped"}
 DELIVERY_WEEKDAYS = 20
 RAW_ROWS_RUNS = 100
 
@@ -217,15 +218,8 @@ def measure(root: Path) -> dict[str, Any]:
     data, code = last_commit(root, RUN_REPORT, POSTINGS), last_commit(root, *CODE_PATHS)
     reports = production_reports(root)
     latest = reports[-1]
-    latest_start = datetime.fromisoformat(latest["started_at"])
 
     postings = [json.loads(x) for x in show(root, data["commit"], POSTINGS).splitlines() if x]
-    window = timedelta(hours=SEEN_WINDOW_HOURS)
-    # A lower bound: a feed or board that answers "not modified" returns no rows,
-    # so `last_seen_at` does not move for postings that are still listed there.
-    seen = sum(
-        latest_start - datetime.fromisoformat(p["last_seen_at"]) <= window for p in postings
-    )
 
     ats = next(s for s in latest["sources"] if s["name"] == "ats")
     failing = sorted(set(re.findall(
@@ -252,7 +246,8 @@ def measure(root: Path) -> dict[str, Any]:
             "postings": {
                 "source": POSTINGS,
                 "stored": len(postings),
-                f"seen_last_{SEEN_WINDOW_HOURS}h": seen,
+                "open": sum(p["status"] not in NOT_OPEN for p in postings),
+                "status": dict(sorted(Counter(p["status"] for p in postings).items())),
                 "term_unknown": sum(p["term"] == "unknown" for p in postings),
                 "tier_source": dict(sorted(Counter(p["tier_source"] for p in postings).items())),
             },
@@ -318,9 +313,9 @@ def render(doc: dict[str, Any]) -> str:
     first, last = date.fromisoformat(d["from"]), date.fromisoformat(d["to"])
     failing = ", ".join(s["boards_failing"])
     rows = [
-        ("Postings stored",
-         f"**{p['stored']:,}**, of which at least {p[f'seen_last_{SEEN_WINDOW_HOURS}h']:,} appeared in a "
-         f"feed in the last {SEEN_WINDOW_HOURS} hours. Stored does not mean still open",
+        ("Job postings",
+         f"**{p['open']:,} open**, of {p['stored']:,} stored. Open means still listed in a feed, "
+         "or missing for less than 48 hours",
          f"`{POSTINGS}`"),
         ("Sources",
          f"**{s['feeds']} feeds**, one covering {s['boards']} company job boards. "

@@ -61,11 +61,6 @@ each feature to its code.
 
 ## Known issues
 
-- **Old jobs are still being cleared out.** Until December 26, 2026, production
-  runs forgot when a job had left its feed, so closed jobs never expired. That is
-  [fixed](#what-went-wrong), but a job expires only after 48 hours missing from
-  its feed, counted from the first run with the fix. Counts measured before the
-  end of 2026 include many closed jobs.
 - **Expired means no longer listed, not confirmed closed.** Feeds drop jobs for
   their own reasons. A job that is listed again reopens without a new alert.
 - **GitHub skips most scheduled runs**, so new postings are found later than the
@@ -85,8 +80,10 @@ feed, the daily digest always reported nothing new, alarms for a shrinking feed
 could not fire, and the hourly alert limit applied only within one run. The tests
 missed it because they kept one database across runs. That state is now committed
 in `data/postings-state.jsonl`, and new tests delete the database between runs.
-<sub>Source: `outcomes` in [`docs/metrics.json`](docs/metrics.json), section H1 of
-[`ASSUMPTIONS.md`](ASSUMPTIONS.md), and `git show 937eaac`, December 26, 2026.</sub>
+Two days after the fix, one run expired 8,825 jobs that had left their feeds.
+<sub>Source: `outcomes` in `git show 830be2d:docs/metrics.json`, section H1 of
+[`ASSUMPTIONS.md`](ASSUMPTIONS.md) and `git show 937eaac`, December 26, 2026;
+`expired` in `git show b1c9f6b:data/run-report.json`, December 28, 2026.</sub>
 
 **Guessed board names failed silently.** I guessed the job-board identifiers for
 89 companies from their names. A live check found 32 were wrong: 14 could be
