@@ -79,8 +79,10 @@ def repo(tmp_path: Path) -> Path:
     for n in range(DAYS):
         when = START + timedelta(days=n)
         rows = [
-            {"last_seen_at": when.isoformat(), "term": "new-grad", "tier_source": "heuristic"},
-            {"last_seen_at": START.isoformat(), "term": "unknown", "tier_source": "heuristic"},
+            {"status": "new", "term": "new-grad", "tier_source": "heuristic"},
+            {"status": "notified", "term": "new-grad", "tier_source": "heuristic"},
+            {"status": "expired", "term": "unknown", "tier_source": "heuristic"},
+            {"status": "skipped", "term": "unknown", "tier_source": "heuristic"},
         ]
         _commit(root, f"poll: {when:%Y-%m-%dT%H:%MZ}", when, {
             "data/run-report.json": _report(when, 60 + n),
@@ -98,8 +100,7 @@ def test_measures_production_runs_only(repo):
     m = _metrics(repo)
     assert m["runs"]["count"] == DAYS
     assert (m["runs"]["median_s"], m["runs"]["p90_s"]) == (66, 71)
-    assert m["postings"]["stored"] == 2
-    assert m["postings"]["seen_last_48h"] == 1
+    assert (m["postings"]["stored"], m["postings"]["open"]) == (4, 2)
     assert m["sources"]["boards_failing"] == ["Acme", "Beta Co"]
     assert m["outcomes"]["pushes_sent"] == DAYS
     assert m["tests"]["count"] == 2
