@@ -138,6 +138,13 @@ def test_same_link_merges_count_as_duplicates_found():
     assert r["dedupe"]["precision_same_opening"]["value"] == 1.0
 
 
+def test_internships_are_a_miss_unless_asked_for():
+    k = key({"kept:tier3": 10}, {"a": "kept:tier3", "b": "kept:tier3"})
+    r = acc.measure(k, {"a": {"verdict": "eligible"}, "b": {"verdict": "intern"}})["filter"]
+    assert r["precision"]["value"] == 0.5
+    assert r["precision_with_internships"]["value"] == 1.0
+
+
 def test_unsure_is_reported_and_left_out():
     k = key({"kept:tier3": 10}, {"a": "kept:tier3", "b": "kept:tier3"})
     r = acc.measure(k, {"a": {"verdict": "eligible"}, "b": {"verdict": "unsure"}})

@@ -416,6 +416,9 @@ def measure(key: dict[str, Any], labels: dict[str, dict], split: str = "all") ->
     notes = key["notes"]
 
     fit = tally(lambda m: m["verdict"] == "eligible")
+    # Internships are kept on purpose but labeled apart: only permanent
+    # jobs count as hits. Both readings are reported.
+    fit_or_intern = tally(lambda m: m["verdict"] in ("eligible", "intern"))
     same = tally(lambda m: m["verdict"] == "same")
     alike = tally(lambda m: m["verdict"] in ("same", "same-role"))
     alert = tally(lambda m: m.get("reach") == "alert")
@@ -426,6 +429,9 @@ def measure(key: dict[str, Any], labels: dict[str, dict], split: str = "all") ->
         "filter": {
             "precision": fit.ratio(passed, passed, of_hits=False),
             "recall": fit.ratio(passed, kept + dropped, of_hits=True),
+            "precision_with_internships": fit_or_intern.ratio(passed, passed, of_hits=False),
+            "recall_with_internships": fit_or_intern.ratio(
+                passed, kept + dropped, of_hits=True),
         },
         "dedupe": {
             "precision_same_opening": same.ratio(["merged"], ["merged"], of_hits=False),
