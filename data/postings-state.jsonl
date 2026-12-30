@@ -4,6 +4,7 @@
 {"kind":"absent","id":"06fbfdfbe61ad88d","since":"2026-12-29T21:05:47.986216+00:00"}
 {"kind":"absent","id":"070fd95e79538e95","since":"2026-12-29T06:27:28.840058+00:00"}
 {"kind":"absent","id":"08cebda6dbd8aaab","since":"2026-12-28T23:41:29.114527+00:00"}
+{"kind":"absent","id":"09101f1c289d8c2c","since":"2026-12-30T09:13:07.395754+00:00"}
 {"kind":"absent","id":"093c8709dc6fcc6b","since":"2026-12-28T23:41:29.114527+00:00"}
 {"kind":"absent","id":"09f3a85ad270f85b","since":"2026-12-28T23:41:29.114527+00:00"}
 {"kind":"absent","id":"09f498456f9937a2","since":"2026-12-29T21:05:47.986216+00:00"}
@@ -18,6 +19,7 @@
 {"kind":"absent","id":"17aeb7c534d53688","since":"2026-12-29T21:05:47.986216+00:00"}
 {"kind":"absent","id":"195dafc1e087524c","since":"2026-12-29T21:05:47.986216+00:00"}
 {"kind":"absent","id":"1aeecbc0edae81bd","since":"2026-12-29T21:05:47.986216+00:00"}
+{"kind":"absent","id":"1bcc14d138822916","since":"2026-12-30T09:13:07.395754+00:00"}
 {"kind":"absent","id":"1e5bb390e5a0f400","since":"2026-12-29T10:45:56.546250+00:00"}
 {"kind":"absent","id":"20351244956160a3","since":"2026-12-28T23:41:29.114527+00:00"}
 {"kind":"absent","id":"210b251cf62b9f95","since":"2026-12-28T23:41:29.114527+00:00"}
@@ -46,6 +48,7 @@
 {"kind":"absent","id":"3ac098280d17563a","since":"2026-12-29T21:05:47.986216+00:00"}
 {"kind":"absent","id":"3c77d5a259122eca","since":"2026-12-28T23:41:29.114527+00:00"}
 {"kind":"absent","id":"3da439073aa0ac15","since":"2026-12-28T23:41:29.114527+00:00"}
+{"kind":"absent","id":"3e90f4736d9f1f1f","since":"2026-12-30T09:13:07.395754+00:00"}
 {"kind":"absent","id":"40716bf997c7f07c","since":"2026-12-28T23:41:29.114527+00:00"}
 {"kind":"absent","id":"4162d80b652ed14c","since":"2026-12-30T02:04:38.010135+00:00"}
 {"kind":"absent","id":"426fd66f60f09514","since":"2026-12-29T21:05:47.986216+00:00"}
@@ -80,6 +83,7 @@
 {"kind":"absent","id":"5f52ad68fd450b35","since":"2026-12-28T23:41:29.114527+00:00"}
 {"kind":"absent","id":"5fd3849dba3fc04c","since":"2026-12-29T21:05:47.986216+00:00"}
 {"kind":"absent","id":"5fea6d5ed6f0c618","since":"2026-12-28T23:41:29.114527+00:00"}
+{"kind":"absent","id":"619a0fd2019a2d6a","since":"2026-12-30T09:13:07.395754+00:00"}
 {"kind":"absent","id":"62d63d69c908f4fd","since":"2026-12-28T23:41:29.114527+00:00"}
 {"kind":"absent","id":"64c76a0f25aa9068","since":"2026-12-28T23:41:29.114527+00:00"}
 {"kind":"absent","id":"658429e64fa8c16e","since":"2026-12-28T21:14:43.445712+00:00"}
@@ -87,6 +91,7 @@
 {"kind":"absent","id":"6870871133696c2e","since":"2026-12-29T21:05:47.986216+00:00"}
 {"kind":"absent","id":"6917671b6f77ff26","since":"2026-12-28T23:41:29.114527+00:00"}
 {"kind":"absent","id":"69db202889d9480a","since":"2026-12-28T23:41:29.114527+00:00"}
+{"kind":"absent","id":"6a7aadcf894ff043","since":"2026-12-30T09:13:07.395754+00:00"}
 {"kind":"absent","id":"6d3aa75f28b0dde3","since":"2026-12-28T23:41:29.114527+00:00"}
 {"kind":"absent","id":"6d50476e374f2e6e","since":"2026-12-29T21:05:47.986216+00:00"}
 {"kind":"absent","id":"6ec5d57a7dc328e7","since":"2026-12-29T21:05:47.986216+00:00"}
@@ -187,6 +192,7 @@
 {"kind":"absent","id":"cf2d13cc0fd61d5f","since":"2026-12-29T21:05:47.986216+00:00"}
 {"kind":"absent","id":"d40220c254d76e0e","since":"2026-12-29T21:05:47.986216+00:00"}
 {"kind":"absent","id":"d56c33f7800eff9f","since":"2026-12-29T21:05:47.986216+00:00"}
+{"kind":"absent","id":"d63754848685758b","since":"2026-12-30T09:13:07.395754+00:00"}
 {"kind":"absent","id":"d68399da6febf9ca","since":"2026-12-28T21:14:43.445712+00:00"}
 {"kind":"absent","id":"d743a858b64e0ef9","since":"2026-12-28T23:41:29.114527+00:00"}
 {"kind":"absent","id":"d7f01d538c706687","since":"2026-12-29T21:05:47.986216+00:00"}
@@ -249,3 +255,4 @@
 {"kind":"run","run_id":"20261229T210547Z","started_at":"2026-12-29T21:05:47.986216+00:00","duration_s":0.0,"tiers":{"1":0,"2":8,"3":81},"notifications":{"sent":0,"suppressed_rate_cap":0,"suppressed_quiet_hours":0,"suppressed_backpressure":8},"sources":[{"name":"simplify-newgrad","ok":true,"raw_fetched":2411,"new":8,"not_modified":false,"responding":null,"dated":1856,"midnight":452},{"name":"speedyapply-swe","ok":true,"raw_fetched":1530,"new":50,"not_modified":false,"responding":null,"dated":1473,"midnight":0},{"name":"speedyapply-ai","ok":true,"raw_fetched":1316,"new":31,"not_modified":false,"responding":null,"dated":1129,"midnight":0},{"name":"ats","ok":true,"raw_fetched":15987,"new":0,"not_modified":false,"responding":67,"dated":496,"midnight":0}]}
 {"kind":"run","run_id":"20261229T223559Z","started_at":"2026-12-29T22:35:59.073485+00:00","duration_s":0.0,"tiers":{"1":0,"2":0,"3":1},"notifications":{"sent":0,"suppressed_rate_cap":0,"suppressed_quiet_hours":0,"suppressed_backpressure":0},"sources":[{"name":"simplify-newgrad","ok":true,"raw_fetched":2410,"new":0,"not_modified":false,"responding":null,"dated":1855,"midnight":451},{"name":"speedyapply-swe","ok":true,"raw_fetched":0,"new":0,"not_modified":true,"responding":null,"dated":0,"midnight":0},{"name":"speedyapply-ai","ok":true,"raw_fetched":0,"new":0,"not_modified":true,"responding":null,"dated":0,"midnight":0},{"name":"ats","ok":true,"raw_fetched":15294,"new":1,"not_modified":false,"responding":67,"dated":474,"midnight":0}]}
 {"kind":"run","run_id":"20261230T020438Z","started_at":"2026-12-30T02:04:38.010135+00:00","duration_s":0.0,"tiers":{"1":0,"2":2,"3":0},"notifications":{"sent":0,"suppressed_rate_cap":0,"suppressed_quiet_hours":0,"suppressed_backpressure":2},"sources":[{"name":"simplify-newgrad","ok":true,"raw_fetched":2413,"new":2,"not_modified":false,"responding":null,"dated":1857,"midnight":450},{"name":"speedyapply-swe","ok":true,"raw_fetched":0,"new":0,"not_modified":true,"responding":null,"dated":0,"midnight":0},{"name":"speedyapply-ai","ok":true,"raw_fetched":0,"new":0,"not_modified":true,"responding":null,"dated":0,"midnight":0},{"name":"ats","ok":true,"raw_fetched":11283,"new":0,"not_modified":false,"responding":67,"dated":300,"midnight":0}]}
+{"kind":"run","run_id":"20261230T091307Z","started_at":"2026-12-30T09:13:07.395754+00:00","duration_s":0.0,"tiers":{"1":0,"2":0,"3":0},"notifications":{"sent":0,"suppressed_rate_cap":0,"suppressed_quiet_hours":0,"suppressed_backpressure":0},"sources":[{"name":"simplify-newgrad","ok":true,"raw_fetched":2405,"new":0,"not_modified":false,"responding":null,"dated":1850,"midnight":448},{"name":"speedyapply-swe","ok":true,"raw_fetched":0,"new":0,"not_modified":true,"responding":null,"dated":0,"midnight":0},{"name":"speedyapply-ai","ok":true,"raw_fetched":0,"new":0,"not_modified":true,"responding":null,"dated":0,"midnight":0},{"name":"ats","ok":true,"raw_fetched":4082,"new":0,"not_modified":false,"responding":67,"dated":168,"midnight":0}]}
