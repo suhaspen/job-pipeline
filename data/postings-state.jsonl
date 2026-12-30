@@ -9,12 +9,10 @@
 {"kind":"absent","id":"09f498456f9937a2","since":"2026-12-29T21:05:47.986216+00:00"}
 {"kind":"absent","id":"0bb323f3d48f3168","since":"2026-12-28T23:41:29.114527+00:00"}
 {"kind":"absent","id":"0c575e2a5c336404","since":"2026-12-28T23:41:29.114527+00:00"}
-{"kind":"absent","id":"0e053941e828ce31","since":"2026-12-29T06:27:28.840058+00:00"}
 {"kind":"absent","id":"0f6bdbbf2c23059e","since":"2026-12-29T21:05:47.986216+00:00"}
 {"kind":"absent","id":"12021cd6b8321812","since":"2026-12-29T21:05:47.986216+00:00"}
 {"kind":"absent","id":"13efc46deee94da5","since":"2026-12-28T23:41:29.114527+00:00"}
 {"kind":"absent","id":"1492cdcd6725c348","since":"2026-12-28T23:41:29.114527+00:00"}
-{"kind":"absent","id":"14b3571de5290d66","since":"2026-12-27T22:48:48.576859+00:00"}
 {"kind":"absent","id":"153e891c2ff4e9eb","since":"2026-12-28T23:41:29.114527+00:00"}
 {"kind":"absent","id":"158add42c403f1a4","since":"2026-12-29T21:05:47.986216+00:00"}
 {"kind":"absent","id":"17aeb7c534d53688","since":"2026-12-29T21:05:47.986216+00:00"}
@@ -49,12 +47,14 @@
 {"kind":"absent","id":"3c77d5a259122eca","since":"2026-12-28T23:41:29.114527+00:00"}
 {"kind":"absent","id":"3da439073aa0ac15","since":"2026-12-28T23:41:29.114527+00:00"}
 {"kind":"absent","id":"40716bf997c7f07c","since":"2026-12-28T23:41:29.114527+00:00"}
+{"kind":"absent","id":"4162d80b652ed14c","since":"2026-12-30T02:04:38.010135+00:00"}
 {"kind":"absent","id":"426fd66f60f09514","since":"2026-12-29T21:05:47.986216+00:00"}
 {"kind":"absent","id":"435f55659d3fa852","since":"2026-12-28T23:41:29.114527+00:00"}
 {"kind":"absent","id":"43f1f356e4a5e557","since":"2026-12-29T21:05:47.986216+00:00"}
 {"kind":"absent","id":"442a13c0079327dc","since":"2026-12-29T21:05:47.986216+00:00"}
 {"kind":"absent","id":"4474d2b320c9d2ce","since":"2026-12-29T21:05:47.986216+00:00"}
 {"kind":"absent","id":"491b94aaf208af19","since":"2026-12-29T00:52:14.972255+00:00"}
+{"kind":"absent","id":"497bdf266b18b1d4","since":"2026-12-30T02:04:38.010135+00:00"}
 {"kind":"absent","id":"4ad9aef9a75cfe18","since":"2026-12-28T23:41:29.114527+00:00"}
 {"kind":"absent","id":"4aebe7ba19047004","since":"2026-12-29T21:05:47.986216+00:00"}
 {"kind":"absent","id":"4ba83b4a93a11c9e","since":"2026-12-28T23:41:29.114527+00:00"}
@@ -130,7 +130,6 @@
 {"kind":"absent","id":"9c8af604fc67d3c1","since":"2026-12-28T23:41:29.114527+00:00"}
 {"kind":"absent","id":"9cf3fae971040e1c","since":"2026-12-28T23:41:29.114527+00:00"}
 {"kind":"absent","id":"9f6ee36928a5a42e","since":"2026-12-28T23:41:29.114527+00:00"}
-{"kind":"absent","id":"a069737565aea25d","since":"2026-12-27T22:48:48.576859+00:00"}
 {"kind":"absent","id":"a0ffb40526f0fadb","since":"2026-12-28T21:14:43.445712+00:00"}
 {"kind":"absent","id":"a249d960f428a869","since":"2026-12-29T21:05:47.986216+00:00"}
 {"kind":"absent","id":"a3607aa6a27832aa","since":"2026-12-28T23:41:29.114527+00:00"}
@@ -174,7 +173,6 @@
 {"kind":"absent","id":"c1e107579447da29","since":"2026-12-29T21:05:47.986216+00:00"}
 {"kind":"absent","id":"c257c256c2712287","since":"2026-12-28T23:41:29.114527+00:00"}
 {"kind":"absent","id":"c357a8e6cf06d994","since":"2026-12-28T23:41:29.114527+00:00"}
-{"kind":"absent","id":"c4331b89cf24158c","since":"2026-12-27T22:48:48.576859+00:00"}
 {"kind":"absent","id":"c4b8052f0ddcdf27","since":"2026-12-29T21:05:47.986216+00:00"}
 {"kind":"absent","id":"c6174f8e1ce014e0","since":"2026-12-28T23:41:29.114527+00:00"}
 {"kind":"absent","id":"c642b02e84e97b78","since":"2026-12-29T21:05:47.986216+00:00"}
@@ -187,7 +185,6 @@
 {"kind":"absent","id":"cd05042a52e7e01a","since":"2026-12-28T23:41:29.114527+00:00"}
 {"kind":"absent","id":"cda8c0e9287b2616","since":"2026-12-29T21:05:47.986216+00:00"}
 {"kind":"absent","id":"cf2d13cc0fd61d5f","since":"2026-12-29T21:05:47.986216+00:00"}
-{"kind":"absent","id":"cf3ecba930aa68cb","since":"2026-12-27T22:48:48.576859+00:00"}
 {"kind":"absent","id":"d40220c254d76e0e","since":"2026-12-29T21:05:47.986216+00:00"}
 {"kind":"absent","id":"d56c33f7800eff9f","since":"2026-12-29T21:05:47.986216+00:00"}
 {"kind":"absent","id":"d68399da6febf9ca","since":"2026-12-28T21:14:43.445712+00:00"}
@@ -201,6 +198,7 @@
 {"kind":"absent","id":"de44b0829603ad21","since":"2026-12-29T21:05:47.986216+00:00"}
 {"kind":"absent","id":"e063f797c45fa2d9","since":"2026-12-28T23:41:29.114527+00:00"}
 {"kind":"absent","id":"e0bc42ec02ae4b0b","since":"2026-12-28T23:41:29.114527+00:00"}
+{"kind":"absent","id":"e2b53091976db14b","since":"2026-12-30T02:04:38.010135+00:00"}
 {"kind":"absent","id":"e2e4380a08def453","since":"2026-12-29T21:05:47.986216+00:00"}
 {"kind":"absent","id":"e31ac520f09739f1","since":"2026-12-29T21:05:47.986216+00:00"}
 {"kind":"absent","id":"e31f1d59f2d1c9fe","since":"2026-12-29T21:05:47.986216+00:00"}
@@ -227,12 +225,10 @@
 {"kind":"absent","id":"f34774a7a0414a45","since":"2026-12-28T23:41:29.114527+00:00"}
 {"kind":"absent","id":"f468ebac1f73a443","since":"2026-12-28T23:41:29.114527+00:00"}
 {"kind":"absent","id":"f4aa6ba4f1974890","since":"2026-12-28T23:41:29.114527+00:00"}
-{"kind":"absent","id":"f6e94aec0109480e","since":"2026-12-27T22:48:48.576859+00:00"}
 {"kind":"absent","id":"f7f93cc292c4cbe8","since":"2026-12-29T21:05:47.986216+00:00"}
 {"kind":"absent","id":"f81c27e9f890a949","since":"2026-12-28T23:41:29.114527+00:00"}
 {"kind":"absent","id":"f88735d6f7e3e98f","since":"2026-12-28T23:41:29.114527+00:00"}
 {"kind":"absent","id":"f8db62f88a44c581","since":"2026-12-29T21:05:47.986216+00:00"}
-{"kind":"absent","id":"f91bcad4938b9f1e","since":"2026-12-27T22:48:48.576859+00:00"}
 {"kind":"absent","id":"fb338c7cf6c268d0","since":"2026-12-28T23:41:29.114527+00:00"}
 {"kind":"absent","id":"fbeac6be039817cc","since":"2026-12-29T15:30:06.839568+00:00"}
 {"kind":"absent","id":"fdbcd8c2dcc6c665","since":"2026-12-29T21:05:47.986216+00:00"}
@@ -252,3 +248,4 @@
 {"kind":"run","run_id":"20261229T153006Z","started_at":"2026-12-29T15:30:06.839568+00:00","duration_s":0.0,"tiers":{"1":0,"2":0,"3":1},"notifications":{"sent":0,"suppressed_rate_cap":0,"suppressed_quiet_hours":0,"suppressed_backpressure":0},"sources":[{"name":"simplify-newgrad","ok":true,"raw_fetched":2403,"new":1,"not_modified":false,"responding":null,"dated":1848,"midnight":445},{"name":"speedyapply-swe","ok":true,"raw_fetched":0,"new":0,"not_modified":true,"responding":null,"dated":0,"midnight":0},{"name":"speedyapply-ai","ok":true,"raw_fetched":0,"new":0,"not_modified":true,"responding":null,"dated":0,"midnight":0},{"name":"ats","ok":true,"raw_fetched":8260,"new":0,"not_modified":false,"responding":67,"dated":199,"midnight":0}]}
 {"kind":"run","run_id":"20261229T210547Z","started_at":"2026-12-29T21:05:47.986216+00:00","duration_s":0.0,"tiers":{"1":0,"2":8,"3":81},"notifications":{"sent":0,"suppressed_rate_cap":0,"suppressed_quiet_hours":0,"suppressed_backpressure":8},"sources":[{"name":"simplify-newgrad","ok":true,"raw_fetched":2411,"new":8,"not_modified":false,"responding":null,"dated":1856,"midnight":452},{"name":"speedyapply-swe","ok":true,"raw_fetched":1530,"new":50,"not_modified":false,"responding":null,"dated":1473,"midnight":0},{"name":"speedyapply-ai","ok":true,"raw_fetched":1316,"new":31,"not_modified":false,"responding":null,"dated":1129,"midnight":0},{"name":"ats","ok":true,"raw_fetched":15987,"new":0,"not_modified":false,"responding":67,"dated":496,"midnight":0}]}
 {"kind":"run","run_id":"20261229T223559Z","started_at":"2026-12-29T22:35:59.073485+00:00","duration_s":0.0,"tiers":{"1":0,"2":0,"3":1},"notifications":{"sent":0,"suppressed_rate_cap":0,"suppressed_quiet_hours":0,"suppressed_backpressure":0},"sources":[{"name":"simplify-newgrad","ok":true,"raw_fetched":2410,"new":0,"not_modified":false,"responding":null,"dated":1855,"midnight":451},{"name":"speedyapply-swe","ok":true,"raw_fetched":0,"new":0,"not_modified":true,"responding":null,"dated":0,"midnight":0},{"name":"speedyapply-ai","ok":true,"raw_fetched":0,"new":0,"not_modified":true,"responding":null,"dated":0,"midnight":0},{"name":"ats","ok":true,"raw_fetched":15294,"new":1,"not_modified":false,"responding":67,"dated":474,"midnight":0}]}
+{"kind":"run","run_id":"20261230T020438Z","started_at":"2026-12-30T02:04:38.010135+00:00","duration_s":0.0,"tiers":{"1":0,"2":2,"3":0},"notifications":{"sent":0,"suppressed_rate_cap":0,"suppressed_quiet_hours":0,"suppressed_backpressure":2},"sources":[{"name":"simplify-newgrad","ok":true,"raw_fetched":2413,"new":2,"not_modified":false,"responding":null,"dated":1857,"midnight":450},{"name":"speedyapply-swe","ok":true,"raw_fetched":0,"new":0,"not_modified":true,"responding":null,"dated":0,"midnight":0},{"name":"speedyapply-ai","ok":true,"raw_fetched":0,"new":0,"not_modified":true,"responding":null,"dated":0,"midnight":0},{"name":"ats","ok":true,"raw_fetched":11283,"new":0,"not_modified":false,"responding":67,"dated":300,"midnight":0}]}
