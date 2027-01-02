@@ -1,27 +1,27 @@
 {
-  "run_id": "20270102T101117Z",
-  "started_at": "2027-01-02T10:11:17.313627+00:00",
-  "duration_s": 48.87,
+  "run_id": "20270102T140937Z",
+  "started_at": "2027-01-02T14:09:37.036597+00:00",
+  "duration_s": 54.2,
   "sources": [
     {
       "name": "simplify-newgrad",
       "ok": true,
-      "fetched": 1828,
-      "raw_fetched": 2365,
+      "fetched": 1826,
+      "raw_fetched": 2363,
       "new": 0,
       "errors": [],
-      "latency_ms": 151,
+      "latency_ms": 171,
       "not_modified": false,
       "filtered_out": 537,
       "baselined": 246,
       "term_unknown_rate": 0.0,
       "responding": null,
       "units": null,
-      "dated": 1828,
-      "midnight": 439,
+      "dated": 1826,
+      "midnight": 438,
       "midnight_share": 0.24,
       "warnings": [
-        "17761 records, 14357 inactive, 1039 off-category, 2365 kept"
+        "17753 records, 14351 inactive, 1039 off-category, 2363 kept"
       ]
     },
     {
@@ -31,7 +31,7 @@
       "raw_fetched": 0,
       "new": 0,
       "errors": [],
-      "latency_ms": 21,
+      "latency_ms": 16,
       "not_modified": true,
       "filtered_out": 0,
       "baselined": 0,
@@ -50,7 +50,7 @@
       "raw_fetched": 0,
       "new": 0,
       "errors": [],
-      "latency_ms": 22,
+      "latency_ms": 21,
       "not_modified": true,
       "filtered_out": 0,
       "baselined": 0,
@@ -66,12 +66,12 @@
       "name": "ats",
       "ok": true,
       "fetched": 461,
-      "raw_fetched": 15047,
+      "raw_fetched": 15052,
       "new": 0,
       "errors": [],
-      "latency_ms": 23438,
+      "latency_ms": 16155,
       "not_modified": false,
-      "filtered_out": 14586,
+      "filtered_out": 14591,
       "baselined": 50,
       "term_unknown_rate": 0.41,
       "responding": 67,
@@ -84,7 +84,7 @@
       ]
     }
   ],
-  "deduped_out": 1993,
+  "deduped_out": 1991,
   "tiers": {
     "1": 0,
     "2": 0,
@@ -102,11 +102,11 @@
   ],
   "dry_run": false,
   "baseline_size": 4387,
-  "excluded_recorded": 15123,
+  "excluded_recorded": 15128,
   "suppressed_by_baseline": 296,
   "expired": 0,
-  "absent": 175,
-  "reopened": 0,
+  "absent": 176,
+  "reopened": 1,
   "retired": 0,
   "healthcheck_ok": true,
   "links": {
@@ -150,7 +150,7 @@
       "unreachable": 21
     }
   },
-  "url_upgrades": 214,
+  "url_upgrades": 213,
   "scorer": {
     "calls": 0,
     "cached": 0,
@@ -162,7 +162,7 @@
   },
   "sheets": {},
   "audit": {
-    "exclusions": 14370,
+    "exclusions": 14375,
     "suppressions": 259,
     "collapse_flags": 5
   },
